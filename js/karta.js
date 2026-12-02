@@ -30,6 +30,9 @@
     var vis=markers.filter(function(m,i){return ok(i)});
     grupa.addLayers(vis);
     var f=!!(fg.value||ft.value||fq.value.trim());fr.hidden=!f;
+    var qq=fq.value.trim(),ak=[];if(fg.value)ak.push('Grad: '+fg.value);if(ft.value)ak.push('Trgovina: '+ft.value);if(qq)ak.push('Pretraga: „'+qq+'“');
+    var akEl=document.getElementById('f-aktivno');if(akEl){akEl.textContent=ak.join('  ·  ');akEl.hidden=!ak.length}
+    fr.textContent=(fg.value||ft.value)?(qq?'Očisti sve':'Očisti filtre'):'Očisti pretragu';
     var q=nz(fq.value.trim());
     function sv(n){return !fg.value&&(!ft.value||ft.value===n)&&(!q||nz(n).indexOf(q)>-1||(q.length>1&&nz(n).indexOf(q)===0))}
     var sparOn={Spar:sv('Spar'),Interspar:sv('Interspar')};var sparVis=sparOn.Spar||sparOn.Interspar;
