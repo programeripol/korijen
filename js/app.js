@@ -4,17 +4,33 @@
   if(sl){
     var seg=document.getElementById('segmenti'),n=sl.children.length,tr=0;
     var tipke=seg?seg.querySelectorAll('button'):[];
-    function ide(i){i=(i+n)%n;sl.scrollTo({left:i*sl.clientWidth,behavior:'smooth'})}
+    var prvi=sl.children[0],zadnji=sl.children[n-1];
+    var c1=zadnji.cloneNode(true),c2=prvi.cloneNode(true);
+    [c1,c2].forEach(function(c){c.setAttribute('aria-hidden','true');[].forEach.call(c.querySelectorAll('img'),function(im){im.removeAttribute('fetchpriority');im.setAttribute('alt','');im.setAttribute('loading','eager')})});
+    sl.insertBefore(c1,prvi);sl.appendChild(c2);
+    function poz(){return Math.round(sl.scrollLeft/sl.clientWidth)}
+    function skoci(p){var st=sl.style.scrollSnapType;sl.style.scrollSnapType='none';sl.style.scrollBehavior='auto';sl.scrollLeft=p*sl.clientWidth;sl.style.scrollSnapType=st}
+    function ide(i){sl.scrollTo({left:(i+1)*sl.clientWidth,behavior:'smooth'})}
     function oznaci(){
-      var t2=Math.round(sl.scrollLeft/sl.clientWidth);if(t2===tr&&sl._o)return;tr=t2;sl._o=1;
+      var p=poz();tr=((p-1)%n+n)%n;
       [].forEach.call(tipke,function(b,i){b.setAttribute('aria-current',i===tr?'true':'false')});
     }
+    function umiri(){
+      var p=poz();
+      if(p===0)skoci(n);else if(p===n+1)skoci(1);
+      oznaci();
+    }
     [].forEach.call(tipke,function(b,i){b.addEventListener('click',function(){ide(i)})});
-    var raf=0;sl.addEventListener('scroll',function(){if(raf)return;raf=window.requestAnimationFrame(function(){raf=0;oznaci()})},{passive:true});
-    var p=document.getElementById('sPrije'),q=document.getElementById('sPoslije');
-    if(p)p.onclick=function(){ide(tr-1)}; if(q)q.onclick=function(){ide(tr+1)};
+    var raf=0;
+    sl.addEventListener('scroll',function(){
+      if(!raf)raf=window.requestAnimationFrame(function(){raf=0;oznaci()});
+      window.clearTimeout(sl._t);sl._t=window.setTimeout(umiri,90);
+    },{passive:true});
+    var p0=document.getElementById('sPrije'),q0=document.getElementById('sPoslije');
+    if(p0)p0.onclick=function(){ide(tr-1)}; if(q0)q0.onclick=function(){ide(tr+1)};
     sl.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')ide(tr-1);if(e.key==='ArrowRight')ide(tr+1)});
-    oznaci();
+    window.addEventListener('resize',function(){skoci(tr+1)});
+    skoci(1);oznaci();
   }
 
   /* gumb na vrh: pojavi se kad se footer pokaže */
