@@ -79,10 +79,11 @@
   /* kontakt */
   var forma=document.getElementById('forma'),adr='korijenzdravlja@gmail.com';
   var kop=document.getElementById('kopiraj');
-  if(kop)kop.onclick=function(){
-    var b=this;
-    try{navigator.clipboard.writeText(adr).then(function(){b.textContent='Kopirano'},function(){b.textContent=adr})}catch(e){b.textContent=adr}
-  };
+  if(kop){var kopI=kop.innerHTML,kopOk='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  kop.onclick=function(){
+    var b=this,done=function(){b.innerHTML=kopOk;b.setAttribute('aria-label','Kopirano');setTimeout(function(){b.innerHTML=kopI;b.setAttribute('aria-label','Kopiraj adresu')},1800)};
+    try{navigator.clipboard.writeText(adr).then(done,function(){window.prompt('Kopiraj adresu:',adr)})}catch(e){window.prompt('Kopiraj adresu:',adr)}
+  }}
   if(forma)forma.addEventListener('submit',function(e){
     e.preventDefault();
     var javi=document.getElementById('javi');

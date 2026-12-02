@@ -1270,3 +1270,9 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-kartica:first-child .ko2-tekst{flex:1 1 calc(100% - 60px)}
 .ko2-tekst .adresa{overflow-wrap:normal;font-size:16px}
 .ko2-kop{margin-left:58px}
+.ko2-kartica:first-child{flex-wrap:nowrap}
+.ko2-kartica:first-child .ko2-tekst{flex:1}
+.ko2-kop{margin-left:0;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#f5f4ef}
+.ko2-kop svg{width:20px;height:20px;fill:none;stroke:#2b5c3e;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ko2-tekst .adresa{font-size:15px}
+.ko2-kartica:first-child .ko2-ikona{display:none}.ko2-kartica:first-child{padding-left:20px}
