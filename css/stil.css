@@ -1509,3 +1509,4 @@ html{overflow-anchor:none}
 html{background:#f5f4ef!important}
 .podnozje{box-shadow:0 100vh 0 0 #2b5c3e}
 .pn-gore{top:22px!important;right:22px!important;box-shadow:none!important}
+@media(max-width:859px){#recepti-naslovna .redGumba{margin-top:24px}#recepti-naslovna .redGumba .gumb{width:100%;display:flex;justify-content:center}}
