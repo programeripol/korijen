@@ -779,3 +779,10 @@ ul.pr-lista{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
 
 .bilj,.nema{background:#e9f1ea!important;color:var(--zelena-tamna)}
 .pr-spar{background:#e9f1ea}
+
+/* ===== tekst i naslovi u tamnozelenoj umjesto crne ===== */
+:root{--tinta:#1d3f2a;--tinta-meka:#4d6355}
+h1,h2,h3,h4{color:var(--zelena-tamna)}
+.vz-sto h3,.vz-kad h3,.vz-kad p,.pn-cta h2{color:#fff}
+.pn-donji h3,.podnozje h3{color:#fff}
+body{color:var(--tinta)}
