@@ -962,3 +962,13 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
   .benefiti{margin:44px -6px 0}
   .hero+.sekcija{padding-top:44px}
 }
+
+/* webshop: detalji kao harmonika */
+.sh-detalji{display:grid;grid-template-columns:1fr;gap:10px;margin-top:36px;max-width:760px}
+.sh-kart{background:#f4f7f3;border-radius:16px;padding:0}
+.sh-kart summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;font-weight:700;font-size:1.05rem;color:var(--zelena-tamna)}
+.sh-kart summary::-webkit-details-marker{display:none}
+.sh-kart summary::after{content:"";flex:none;width:20px;height:20px;background:var(--zelena);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s}
+.sh-kart[open] summary::after{transform:rotate(45deg)}
+.sh-kart p{margin:0;padding:0 20px 20px;color:var(--tinta-meka);line-height:1.65}
+@media(min-width:700px){.sh-detalji{grid-template-columns:1fr}}
