@@ -1344,3 +1344,4 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .zaglavlje.skriveno{transform:translateY(-100%)}
 .ko2-forma{gap:18px}
 .ko2-forma label{font-size:14px;font-weight:600;color:#2b5c3e;margin:0 0 8px 4px}
+.redGumba:has(>.gumb.insta){margin-top:52px}
