@@ -166,3 +166,16 @@
     crtaj2();
   }
 })();
+/* zaglavlje se sakrije pri skrolanju prema dolje, vrati pri skrolanju prema gore */
+(function(){
+  var z=document.querySelector('.zaglavlje');if(!z)return;
+  var zadnji=window.scrollY,cekaj=false;
+  function a(){
+    cekaj=false;var y=Math.max(0,window.scrollY),d=y-zadnji;
+    if(document.documentElement.classList.contains('meni-otv')||y<80){z.classList.remove('skriveno')}
+    else if(d>6){z.classList.add('skriveno')}
+    else if(d<-6){z.classList.remove('skriveno')}
+    if(Math.abs(d)>6)zadnji=y;
+  }
+  window.addEventListener('scroll',function(){if(!cekaj){cekaj=true;requestAnimationFrame(a)}},{passive:true});
+})();

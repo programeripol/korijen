@@ -1340,3 +1340,5 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .tg-tekst{position:relative!important;z-index:3}
 .tg .scene-wrap{margin-top:-60px}
 .ko2-mail{justify-content:flex-start}
+.zaglavlje{transition:transform .25s ease}
+.zaglavlje.skriveno{transform:translateY(-100%)}
