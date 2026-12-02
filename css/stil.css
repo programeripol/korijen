@@ -1230,3 +1230,16 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 @media(min-width:800px){.tg .scene-wrap{max-width:1000px}}
 @media(prefers-reduced-motion:reduce){.tg-story{height:auto}.tg-sticky{position:relative;height:calc(100svh - var(--zaglavlje))}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* pregled karte na početnoj */
+.mini-karta{position:relative;margin-top:22px;border-radius:22px;overflow:hidden;background:#e0e5dc;height:280px;isolation:isolate}
+#karta-pregled{position:absolute;inset:0;z-index:0;background:#e0e5dc}
+#karta-pregled .leaflet-control-attribution{font-size:10px}
+.mini-prekrivac{position:absolute;inset:0;z-index:1000;display:flex;align-items:flex-end;justify-content:center;padding:14px;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.mini-oznaka{display:inline-flex;align-items:center;gap:8px;background:#f5f4ef;color:#2b5c3e;font-weight:700;font-size:.95rem;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(43,92,62,.22);transition:transform .15s}
+.mini-oznaka::after{content:"→"}
+.mini-prekrivac:active .mini-oznaka{transform:scale(.97)}
+.pt-okvir{background:none;border:0}
+.pt{display:block;width:16px;height:16px;border-radius:50%;background:#2b5c3e;border:3px solid #f5f4ef;box-shadow:0 2px 6px rgba(43,92,62,.35)}
+#gdje-kupiti .redGumba{margin-top:20px}
+@media(max-width:859px){#gdje-kupiti .redGumba .gumb{width:100%}}
+@media(min-width:860px){.mini-karta{height:380px}}
