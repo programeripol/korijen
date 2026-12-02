@@ -1178,3 +1178,5 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .mozaik figure:nth-child(6){grid-column:3/5!important;grid-row:3!important}
 }
 .gumb.insta{background:#e0e5dc;color:#2b5c3e}
+.meni-dno{padding-left:20px}
+.meni-naruci .meni-tegl{mix-blend-mode:multiply}
