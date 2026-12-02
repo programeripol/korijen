@@ -25,6 +25,15 @@
     ft.addEventListener('submit',function(e){e.preventDefault();url();window.open(tz.href,'_blank')});
   }
 
+  var lok=document.getElementById('lokacija'),lj=document.getElementById('lok-javi');
+  if(lok){lok.addEventListener('click',function(){
+    if(!navigator.geolocation){lj.textContent='Preglednik ne daje lokaciju. Upiši grad pa pritisni Traži.';return}
+    lj.textContent='Tražim tvoju lokaciju…';
+    navigator.geolocation.getCurrentPosition(function(p){
+      lj.textContent='';
+      window.open('https://www.google.com/maps/search/Spar/@'+p.coords.latitude.toFixed(5)+','+p.coords.longitude.toFixed(5)+',14z','_blank');
+    },function(){lj.textContent='Nismo dobili lokaciju. Upiši grad pa pritisni Traži.'},{timeout:8000})})}
+
   /* kontakt */
   var forma=document.getElementById('forma'),adr='korijenzdravlja@gmail.com';
   var kop=document.getElementById('kopiraj');

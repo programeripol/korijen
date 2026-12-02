@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/leaflet.css">
 <link rel="stylesheet" href="css/stil.css">
 </head>
 <body>
@@ -27,31 +28,38 @@
 <main id="sadrzaj">
 <section class="sekcija pozadina" id="trgovine" aria-labelledby="trgovine-naslov">
     <div class="drzac">
-      <h1 id="trgovine-naslov">Pretraži najbližu trgovinu</h1>
-      <p class="uvod">Korijen možete kupiti u veleprodajnim lancima poput Spara, ali i u trgovinama zdrave hrane i manjim dućanima diljem Hrvatske.</p>
-      <form class="trazi" id="forma-trazi" autocomplete="off">
-        <input id="grad" type="text" placeholder="Grad" aria-label="Grad">
-        <a class="gumb glavni" id="trazi-gumb" href="https://www.google.com/maps/search/Spar" target="_blank" rel="noopener" style="min-width:104px">Traži</a>
-      </form>
-      <div class="lanci">
-        <div class="lanac"><b>SPAR</b><span>Supermarketi</span></div>
-        <div class="lanac"><b>INTERSPAR</b><span>Hipermarketi</span></div>
-        <div class="lanac siroki"><b>Trgovine zdrave hrane</b><span>i manji dućani diljem Hrvatske</span></div>
+      <h1 id="trgovine-naslov">Gdje kupiti Korijen</h1>
+      <p class="uvod">Korijen je na policama Sparova i Intersparovih centara diljem Hrvatske te u odabranim trgovinama zdrave hrane i manjim dućanima.</p>
+
+      <div class="spar">
+        <div class="spar-tekst"><b>Spar i Interspar</b><span>Većina centara u cijeloj Hrvatskoj. Nađi onaj najbliži tebi.</span></div>
+        <div class="spar-akcije">
+          <button type="button" class="gumb glavni" id="lokacija">Najbliži Spar</button>
+          <form class="trazi" id="forma-trazi" autocomplete="off">
+            <input id="grad" type="text" placeholder="ili upiši grad" aria-label="Grad">
+            <a class="gumb sporedni" id="trazi-gumb" href="https://www.google.com/maps/search/Spar" target="_blank" rel="noopener">Traži</a>
+          </form>
+        </div>
+        <p class="spar-javi" id="lok-javi" role="status"></p>
       </div>
-      <h3 class="kupi-naslov">Gdje možete kupiti Korijen?</h3>
-      <div class="kupi">
-        <div class="kupi-red"><b>Spar i Interspar</b><span>većina centara, cijela Hrvatska</span></div>
-        <div class="kupi-red"><b>Veronika delikatese</b><span>Zagreb, Jastrebarsko, Rijeka, Matulji, Split, Crikvenica, Marinići</span></div>
-        <div class="kupi-red"><b>Mrkvica dućani</b><span>Zagreb</span></div>
-        <div class="kupi-red"><b>Špeceraj</b><span>Zagreb</span></div>
-        <div class="kupi-red"><b>Friškoteka</b><span>Zagreb</span></div>
-        <div class="kupi-red"><b>Mesnica Kanurić</b><span>Zagreb</span></div>
-        <div class="kupi-red"><b>Bio Ragusa</b><span>Dubrovnik</span></div>
-        <div class="kupi-red"><b>Cibaria Sana</b><span>Metković</span></div>
-        <div class="kupi-red"><b>Fruta</b><span>Split</span></div>
-        <div class="kupi-red siroki"><b>Gastroribarnica Brač</b><ul><li>Poljud: VIII Mediteranskih Igara 9/1, Split</li><li>Belvedere: Vukovarska ulica 148b, Split</li><li>City Center One: Vukovarska ulica 207, Split</li><li>Solin: Ulica kralja Zvonimira 103, Solin</li><li>Kaštela: Dr. Franje Tuđmana 438 (u sklopu Ribole), Kaštel Gomilica</li><li>Strožanac: Strožanačka cesta 25 (u sklopu Ribole), Podstrana</li><li>Mall of Split: Josipa Jovića 93, Split</li><li>Kaufland: Poljička cesta 34, Split</li><li>Šolta: Put kućom 1A (u sklopu PC Studenac), Grohote, Šolta</li><li>Sv. Kaj: Ulica sv. Nikole 16a, Solin</li></ul></div>
+
+      <h3 class="kupi-naslov">Ostale trgovine na karti</h3>
+      <div class="chipovi" id="chipovi" role="group" aria-label="Područje"><button type="button" class="cip on" data-reg="sve" aria-pressed="true">Sve</button><button type="button" class="cip" data-reg="zagreb" aria-pressed="false">Zagreb</button><button type="button" class="cip" data-reg="kvarner" aria-pressed="false">Kvarner</button><button type="button" class="cip" data-reg="split" aria-pressed="false">Split i okolica</button><button type="button" class="cip" data-reg="jug" aria-pressed="false">Dubrovnik i Neretva</button></div>
+      <div class="karta-okvir"><div id="karta" class="karta" aria-label="Karta trgovina"></div><p class="karta-ne" id="karta-ne">Karta se učitava. Ako se ne pojavi, popis trgovina je ispod.</p></div>
+      <p class="karta-bilj">Oznake su po mjestima. Točne adrese i upute otvoriš na Google kartama.</p>
+
+      <div class="prodavci" id="prodavci">
+<article class="prodavac" data-reg="kvarner split zagreb"><h3>Veronika delikatese</h3><div class="mjesta"><button type="button" class="mjesto" data-p="zg">Zagreb</button><button type="button" class="mjesto" data-p="jas">Jastrebarsko</button><button type="button" class="mjesto" data-p="ri">Rijeka</button><button type="button" class="mjesto" data-p="mat">Matulji</button><button type="button" class="mjesto" data-p="st">Split</button><button type="button" class="mjesto" data-p="cri">Crikvenica</button><button type="button" class="mjesto" data-p="mar">Marinići</button></div><a class="upute" href="https://www.google.com/maps/search/Veronika%20delikatese" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="zagreb"><h3>Mrkvica dućani</h3><div class="mjesta"><button type="button" class="mjesto" data-p="zg">Zagreb</button></div><a class="upute" href="https://www.google.com/maps/search/Mrkvica%20du%C4%87ani%20Zagreb" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="zagreb"><h3>Špeceraj</h3><div class="mjesta"><button type="button" class="mjesto" data-p="zg">Zagreb</button></div><a class="upute" href="https://www.google.com/maps/search/%C5%A0peceraj%20Zagreb" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="zagreb"><h3>Friškoteka</h3><div class="mjesta"><button type="button" class="mjesto" data-p="zg">Zagreb</button></div><a class="upute" href="https://www.google.com/maps/search/Fri%C5%A1koteka%20Zagreb" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="zagreb"><h3>Mesnica Kanurić</h3><div class="mjesta"><button type="button" class="mjesto" data-p="zg">Zagreb</button></div><a class="upute" href="https://www.google.com/maps/search/Mesnica%20Kanuri%C4%87%20Zagreb" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="jug"><h3>Bio Ragusa</h3><div class="mjesta"><button type="button" class="mjesto" data-p="du">Dubrovnik</button></div><a class="upute" href="https://www.google.com/maps/search/Bio%20Ragusa%20Dubrovnik" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="jug"><h3>Cibaria Sana</h3><div class="mjesta"><button type="button" class="mjesto" data-p="met">Metković</button></div><a class="upute" href="https://www.google.com/maps/search/Cibaria%20Sana%20Metkovi%C4%87" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="split"><h3>Fruta</h3><div class="mjesta"><button type="button" class="mjesto" data-p="st">Split</button></div><a class="upute" href="https://www.google.com/maps/search/Fruta%20Split" target="_blank" rel="noopener">Upute u kartama</a></article>
+<article class="prodavac" data-reg="split"><h3>Gastroribarnica Brač</h3><div class="mjesta"><button type="button" class="mjesto" data-p="st">Split</button><button type="button" class="mjesto" data-p="sol">Solin</button><button type="button" class="mjesto" data-p="kas">Kaštel Gomilica</button><button type="button" class="mjesto" data-p="pod">Podstrana</button><button type="button" class="mjesto" data-p="sol2">Grohote, Šolta</button></div><ul><li>Poljud: VIII Mediteranskih Igara 9/1</li><li>Belvedere: Vukovarska ulica 148b</li><li>City Center One: Vukovarska ulica 207</li><li>Mall of Split: Josipa Jovića 93</li><li>Kaufland: Poljička cesta 34</li><li>Solin: Ulica kralja Zvonimira 103</li><li>Sv. Kaj: Ulica sv. Nikole 16a</li><li>Kaštela: Dr. Franje Tuđmana 438 (u sklopu Ribole), Kaštel Gomilica</li><li>Strožanac: Strožanačka cesta 25 (u sklopu Ribole), Podstrana</li><li>Šolta: Put kućom 1A (u sklopu PC Studenac), Grohote</li></ul><a class="upute" href="https://www.google.com/maps/search/Gastroribarnica%20Bra%C4%8D" target="_blank" rel="noopener">Upute u kartama</a></article>
       </div>
-      <p class="bilj">Traži otvara kartu s najbližim Sparovim trgovinama u tvom gradu. Ako ne nađeš Korijen na polici, pitaj u trgovini ili nam piši.</p>
+      <p class="bilj">Ako ne nađeš Korijen na polici, pitaj u trgovini ili nam piši.</p>
     </div>
   </section>
 </main>
@@ -116,6 +124,9 @@
   <a href="trgovine.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M12 21.3c-3.5-3.9-6.7-7.3-6.7-11.3a6.7 6.7 0 0113.4 0c0 4-3.2 7.4-6.7 11.3z"/><circle class="hole" cx="12" cy="10" r="2.5"/></svg>Trgovine</a>
 </nav>
 
+<script src="js/leaflet.js"></script>
+<script>window.TRG={"places": {"zg": {"n": "Zagreb", "lat": 45.815, "lng": 15.9819, "r": "zagreb", "s": [{"n": "Veronika delikatese", "a": []}, {"n": "Mrkvica dućani", "a": []}, {"n": "Špeceraj", "a": []}, {"n": "Friškoteka", "a": []}, {"n": "Mesnica Kanurić", "a": []}]}, "jas": {"n": "Jastrebarsko", "lat": 45.6711, "lng": 15.6489, "r": "zagreb", "s": [{"n": "Veronika delikatese", "a": []}]}, "ri": {"n": "Rijeka", "lat": 45.3271, "lng": 14.4422, "r": "kvarner", "s": [{"n": "Veronika delikatese", "a": []}]}, "mat": {"n": "Matulji", "lat": 45.3556, "lng": 14.317, "r": "kvarner", "s": [{"n": "Veronika delikatese", "a": []}]}, "mar": {"n": "Marinići", "lat": 45.3911, "lng": 14.3731, "r": "kvarner", "s": [{"n": "Veronika delikatese", "a": []}]}, "cri": {"n": "Crikvenica", "lat": 45.1769, "lng": 14.6917, "r": "kvarner", "s": [{"n": "Veronika delikatese", "a": []}]}, "st": {"n": "Split", "lat": 43.5081, "lng": 16.4402, "r": "split", "s": [{"n": "Veronika delikatese", "a": []}, {"n": "Fruta", "a": []}, {"n": "Gastroribarnica Brač", "a": ["Poljud: VIII Mediteranskih Igara 9/1", "Belvedere: Vukovarska ulica 148b", "City Center One: Vukovarska ulica 207", "Mall of Split: Josipa Jovića 93", "Kaufland: Poljička cesta 34"]}]}, "sol": {"n": "Solin", "lat": 43.543, "lng": 16.488, "r": "split", "s": [{"n": "Gastroribarnica Brač", "a": ["Solin: Ulica kralja Zvonimira 103", "Sv. Kaj: Ulica sv. Nikole 16a"]}]}, "kas": {"n": "Kaštel Gomilica", "lat": 43.5522, "lng": 16.4083, "r": "split", "s": [{"n": "Gastroribarnica Brač", "a": ["Kaštela: Dr. Franje Tuđmana 438 (u sklopu Ribole), Kaštel Gomilica"]}]}, "pod": {"n": "Podstrana", "lat": 43.4905, "lng": 16.553, "r": "split", "s": [{"n": "Gastroribarnica Brač", "a": ["Strožanac: Strožanačka cesta 25 (u sklopu Ribole), Podstrana"]}]}, "sol2": {"n": "Grohote, Šolta", "lat": 43.3917, "lng": 16.2917, "r": "split", "s": [{"n": "Gastroribarnica Brač", "a": ["Šolta: Put kućom 1A (u sklopu PC Studenac), Grohote"]}]}, "du": {"n": "Dubrovnik", "lat": 42.6507, "lng": 18.0944, "r": "jug", "s": [{"n": "Bio Ragusa", "a": []}]}, "met": {"n": "Metković", "lat": 43.0544, "lng": 17.649, "r": "jug", "s": [{"n": "Cibaria Sana", "a": []}]}}, "stores": []};</script>
+<script src="js/karta.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

@@ -413,3 +413,56 @@ h1,h2{margin-bottom:6px}
   .pn-cta .drzac{padding-top:72px;padding-bottom:72px}
   .pn-mreza{padding-top:92px;padding-bottom:72px;gap:56px}
 }
+
+/* ===== Trgovine: moderna stranica s kartom ===== */
+.spar{margin-top:30px;background:#fff;border:1.5px solid var(--linija);border-radius:24px;padding:26px 22px;display:grid;gap:22px}
+.spar-tekst b{display:block;font-size:1.35rem;color:var(--zelena);letter-spacing:.01em}
+.spar-tekst span{display:block;margin-top:6px;color:var(--tinta-meka)}
+.spar-akcije{display:grid;gap:14px}
+.spar-akcije .gumb{width:100%}
+.spar .trazi{margin:0;display:grid;grid-template-columns:1fr auto;gap:10px}
+.spar .trazi input{height:52px;min-width:0;border:1.5px solid var(--linija);border-radius:14px;padding:0 16px;font:inherit;font-size:16px;background:var(--papir);color:var(--tinta)}
+.spar .trazi input:focus{outline:2px solid var(--zelena);outline-offset:1px;border-color:transparent}
+.spar .trazi .gumb{width:auto;min-width:96px}
+.spar-javi{margin:0;min-height:0;font-size:.95rem;color:var(--tinta-meka)}
+.spar-javi:empty{display:none}
+.chipovi{display:flex;gap:10px;overflow-x:auto;margin:0 -22px;padding:4px 22px 8px;scrollbar-width:none}
+.chipovi::-webkit-scrollbar{display:none}
+.cip{flex:none;height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--linija);background:#fff;color:var(--zelena);font:inherit;font-weight:700;font-size:15px;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+.cip:hover{border-color:var(--zelena)}
+.cip.on{background:var(--zelena);border-color:var(--zelena);color:#fff}
+.karta-okvir{position:relative;margin-top:14px;border-radius:24px;overflow:hidden;border:1.5px solid var(--linija);background:#e8efe4}
+.karta{height:min(62svh,440px);min-height:340px;width:100%;z-index:0}
+.karta-ne{margin:0;padding:24px;text-align:center;color:var(--tinta-meka)}
+.karta-okvir .karta-ne{position:absolute;inset:auto 0 0 0;padding:10px;background:rgba(255,255,255,.8);font-size:.9rem}
+.karta-bilj{margin-top:12px;font-size:.9rem;color:var(--tinta-meka)}
+.pin-okvir{background:none;border:0}
+.pin{display:block;width:40px;height:40px;background:var(--zelena);border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 12px rgba(29,63,42,.35);position:relative}
+.pin b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transform:rotate(45deg);color:#fff;font-size:15px;font-weight:700}
+.leaflet-container{font-family:var(--tekst)}
+.leaflet-popup-content-wrapper{border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.leaflet-popup-content{margin:16px 18px;line-height:1.5}
+.skok h4{margin:0 0 8px;font-size:1.1rem;color:var(--zelena);font-family:var(--tekst);font-weight:700}
+.skok ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.skok li ul{margin:4px 0 0;gap:4px;font-size:.9rem}
+.skok a{color:var(--zelena);font-weight:700}
+.leaflet-control-zoom a{color:var(--zelena)!important}
+.prodavci{display:grid;gap:16px;margin-top:40px}
+.prodavac{background:#fff;border:1.5px solid var(--linija);border-radius:22px;padding:24px 22px;display:flex;flex-direction:column;gap:14px}
+.prodavac[hidden]{display:none}
+.prodavac h3{margin:0;font-size:1.2rem;color:var(--zelena);font-family:var(--tekst);font-weight:700}
+.mjesta{display:flex;flex-wrap:wrap;gap:8px}
+.mjesto{height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linija);background:var(--papir);color:var(--tinta);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.mjesto:hover{border-color:var(--zelena);color:var(--zelena)}
+.prodavac ul{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--tinta-meka);font-size:.95rem}
+.upute{margin-top:auto;align-self:flex-start;color:var(--zelena);font-weight:700;text-underline-offset:4px}
+@media (min-width:700px){.prodavci{grid-template-columns:1fr 1fr}.chipovi{margin:0;padding:4px 0 8px;flex-wrap:wrap;overflow:visible}}
+@media (min-width:860px){
+  .spar{grid-template-columns:1fr auto;align-items:center;padding:36px 44px;gap:44px;margin-top:44px}
+  .spar-akcije{grid-template-columns:auto auto;align-items:center}
+  .spar-akcije .gumb{width:auto}
+  .spar-javi{grid-column:1/-1}
+  .karta{height:560px}
+  .prodavci{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+}
+.prodavci{align-items:start}
