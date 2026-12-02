@@ -1338,7 +1338,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-mail{display:flex;align-items:center;gap:2px;margin:6px 0 18px}
 /* manje praznine iznad teglice: povrće izlazi iza teksta */
 .tg-tekst{position:relative!important;z-index:3}
-.tg .scene-wrap{margin-top:-60px}
+.tg .scene-wrap{margin-top:-100px}
 .ko2-mail{justify-content:flex-start}
 .zaglavlje{transition:transform .25s ease}
 .zaglavlje.skriveno{transform:translateY(-100%)}
