@@ -327,3 +327,15 @@ body{background:#fff}
 .tabbar .ik-a{display:none}
 .tabbar a[aria-current] .ik-a{display:block}
 .tabbar a[aria-current] .ik-n{display:none}
+
+/* donja traka: obris = neaktivno, puno = aktivno, bez crte */
+.tabbar a[aria-current]::after{display:none}
+.tabbar a{gap:4px;opacity:.6}
+.tabbar a[aria-current]{opacity:1}
+.tabbar svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tabbar .f{display:none}
+.tabbar a[aria-current] .f{display:inline}
+.tabbar a[aria-current] .o{display:none}
+.tabbar .f path:not(.b),.tabbar .f circle:not(.b){fill:currentColor}
+.tabbar .b{stroke:#fff;fill:none}
+.tabbar .f circle.b{fill:#fff;stroke:none}
