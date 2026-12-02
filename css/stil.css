@@ -307,3 +307,18 @@ body{background:#fff}
 }
 .sekcija h1{font-size:clamp(28px,5.5vw,44px)}
 @media (prefers-reduced-motion:reduce){.mini button,.vod a{transition:none}}
+
+/* benefiti: linijske ikone u stilu logotipa */
+.benefiti{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:26px 0 0}
+.benefiti li{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.benefiti i{width:60px;height:60px;border-radius:50%;background:#f1f6ee;display:grid;place-items:center;color:var(--zelena)}
+.benefiti svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.benefiti span{font-size:12.5px;font-weight:700;line-height:1.25;color:var(--zelena);text-wrap:balance}
+@media (max-width:859px){
+  .hero-tekst{text-align:center}
+  .hero-tekst .lead{margin-left:auto;margin-right:auto}
+}
+@media (min-width:860px){
+  .benefiti{grid-template-columns:repeat(5,minmax(0,92px));gap:14px;margin-top:30px;max-width:520px}
+  .benefiti span{font-size:13.5px}
+}
