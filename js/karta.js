@@ -2,7 +2,7 @@
   var D=window.TRG,el=document.getElementById('karta');
   if(!D||!el||!window.L)return;
   document.getElementById('karta-ne').style.display='none';
-  var map=L.map(el,{scrollWheelZoom:false}).setView([44.2,16.0],7);
+  var map=L.map(el,{scrollWheelZoom:false,dragging:!L.Browser.mobile}).setView([44.2,16.0],7);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
     maxZoom:19,
     attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
