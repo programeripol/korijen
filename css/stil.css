@@ -1045,7 +1045,8 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .meni-linkovi{margin-top:10px}
 .meni-linkovi a{margin:0;padding:13px 20px}
 .meni-linkovi a:focus{outline:0}
-.meni-linkovi a:focus-visible{outline:2px solid var(--zelena);outline-offset:-2px}
+.meni-linkovi a:focus-visible{outline:0;background:transparent}
+.meni-linkovi a[aria-current]:focus-visible{background:#e9f1ea}
 .meni-naruci{padding:16px 20px}
 .meni-dno a{width:50px;height:50px;padding:0;display:grid;place-items:center;border-radius:50%}
 .meni-dno svg{width:23px;height:23px;fill:none;stroke:var(--zelena-tamna);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
