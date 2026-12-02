@@ -918,7 +918,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .meni-linkovi{margin-top:20px;gap:4px}
 .meni-linkovi a{border:0;padding:14px 18px;margin:0 -18px;border-radius:18px;font-size:1.65rem;letter-spacing:-.01em;transition:background .15s}
 .meni-linkovi a::after{display:none}
-.meni-linkovi a:hover,.meni-linkovi a:active{background:#f4f7f3}
+@media(hover:hover){.meni-linkovi a:hover{background:#f4f7f3}}
 .meni-linkovi a[aria-current]{background:#e9f1ea;color:var(--zelena-tamna)}
 .meni-dno{display:flex;flex-wrap:wrap;gap:10px;padding-top:30px}
 .meni-dno a{border:1.5px solid #d7e4da;border-radius:999px;padding:11px 18px;font-size:.95rem;color:var(--zelena-tamna)}
@@ -1045,7 +1045,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .meni-linkovi{margin-top:10px}
 .meni-linkovi a{margin:0;padding:13px 20px}
 .meni-linkovi a:focus{outline:0}
-.meni-linkovi a:focus-visible{background:#e9f1ea}
+.meni-linkovi a:focus-visible{outline:2px solid var(--zelena);outline-offset:-2px}
 .meni-naruci{padding:16px 20px}
 .meni-dno a{width:50px;height:50px;padding:0;display:grid;place-items:center;border-radius:50%}
 .meni-dno svg{width:23px;height:23px;fill:none;stroke:var(--zelena-tamna);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -1066,3 +1066,10 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
   .hero-tekst .lead{margin-top:22px;line-height:1.75}
   .hero-tekst .redGumba{margin-top:36px}
 }
+
+/* meni: logo je veza, mala teglica u kartici */
+.meni-logo{display:block;line-height:0}
+.meni-naruci .meni-tegl{flex:none;width:56px;height:56px;border-radius:14px;object-fit:cover;display:block}
+.meni-naruci>span{flex:1 1 auto;min-width:0}
+.meni-linkovi a:active{background:transparent}
+.meni-linkovi a[aria-current]:active{background:#e9f1ea}
