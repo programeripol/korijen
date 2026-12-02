@@ -1488,3 +1488,15 @@ html{overflow-anchor:none}
 .pn-gore svg{stroke:#2b5c3e!important}
 .tg .lid-bottom3d{background:#141514!important}
 .tg .lid-bottom3d::after{display:none!important}
+/* naslovnica: jedan istaknuti recept */
+#recepti-naslovna{padding-top:76px!important}
+.rn{position:relative;display:block;margin-top:28px;border-radius:30px;overflow:hidden;text-decoration:none;color:#fff;aspect-ratio:4/5}
+.rn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rn::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,40,28,0) 45%,rgba(20,40,28,.82) 100%)}
+.rn-tekst{position:absolute;left:24px;right:24px;bottom:24px;z-index:1;display:flex;flex-direction:column;gap:8px}
+.rn-tekst small{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.rn-tekst b{font-size:1.6rem;line-height:1.2}
+.rn-svi{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-weight:700;font-size:1.1rem;color:#2b5c3e;text-decoration:none;border-bottom:2px solid #2b5c3e;padding-bottom:3px}
+.rn-svi svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:860px){.rn{aspect-ratio:16/9;max-width:860px}}
+@media(max-width:859px){#korijenizirajse{padding-top:64px!important}#recepti-naslovna+.sekcija{padding-top:56px}}
