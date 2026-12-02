@@ -1334,3 +1334,9 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .tg{margin-bottom:0!important;position:relative;z-index:0}
 .tg-story{padding-bottom:0}
 .tg{overflow-x:clip}.tg-story,.tg-sticky{overflow-x:clip!important}
+/* kontakt A: adresa s kopiranjem ispod uvoda, ikone samo u footeru */
+.ko2-mail{display:flex;align-items:center;gap:2px;margin:6px 0 18px}
+/* manje praznine iznad teglice: povrće izlazi iza teksta */
+.tg-tekst{position:relative!important;z-index:3}
+.tg .scene-wrap{margin-top:-60px}
+.ko2-mail{justify-content:flex-start}
