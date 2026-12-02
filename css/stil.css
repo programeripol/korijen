@@ -732,3 +732,5 @@ ul.pr-lista{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
   .lista-filtri{max-width:520px}
 }
 @media (min-width:860px){.lista{margin-top:64px}}
+.na-vrh{background:#fff;color:var(--zelena-tamna);border:0;box-shadow:0 6px 20px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+.na-vrh:hover{background:#f0f3ee}
