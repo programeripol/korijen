@@ -734,3 +734,45 @@ ul.pr-lista{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
 @media (min-width:860px){.lista{margin-top:64px}}
 .na-vrh{background:#fff;color:var(--zelena-tamna);border:0;box-shadow:0 6px 20px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
 .na-vrh:hover{background:#f0f3ee}
+
+/* ===== ujednačeni razmaci (mobitel prvo) ===== */
+.sekcija{padding:52px 0}
+.sekcija:not(.pozadina)+.sekcija:not(.pozadina){padding-top:0}
+.hero{padding-bottom:0}
+.hero-tekst{padding-bottom:30px}
+.hero-tekst .oznaka{margin-top:30px;margin-bottom:0}
+.benefiti span{margin-top:2px}
+.vod{gap:14px}
+.vod a{padding:16px 18px 16px 16px;gap:18px}
+.put{gap:14px;margin-top:26px}
+.put li{padding:20px 20px 22px;gap:8px}
+.put li b{margin-bottom:2px}
+.kupi-naslov{margin:44px 0 18px}
+.mediji{gap:12px}
+.kupi-red,.mediji a.kupi-red{padding:18px 20px;gap:6px}
+.kontakt{gap:44px}
+.kontakt-red{gap:14px;margin-top:18px}
+.kontakt-red+.kontakt-red{margin-top:14px!important}
+.kontakt h1+.kontakt-red{margin-top:20px}
+.polja{gap:20px;margin-top:24px}
+.polja label{margin-bottom:8px}
+.polja input,.polja textarea{border-color:#d5d9d1;padding:14px 16px}
+.polja input:focus,.polja textarea:focus{border-color:var(--zelena)}
+.polja textarea{height:180px}
+.javi{margin-top:14px}
+.zlica{margin-top:26px}
+.posalji{margin-top:36px}
+.prica{gap:44px}
+.pismo{padding:34px 24px 40px}
+.pismo p{margin-top:18px}
+.foto{margin:34px 0 22px}
+@media (min-width:860px){
+  .sekcija{padding:104px 0}
+  .put{gap:20px}
+  .put li{padding:26px 26px 28px}
+  .vod a{padding:18px 24px 18px 18px}
+  .kontakt{gap:110px}
+  .hero-tekst{padding-bottom:76px}
+}
+.sekcija{padding:44px 0}
+.hero-tekst{padding-bottom:22px}
