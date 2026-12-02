@@ -255,7 +255,7 @@ body{background:#fff}
 .preskoci:focus{top:10px}
 .hero{position:relative;padding:0 0 26px;overflow:hidden}
 .hero .drzac{display:flex;flex-direction:column;padding:0;max-width:none}
-.hero-slika{order:-1;position:relative;height:clamp(320px,54svh,520px);background:linear-gradient(160deg,#f4f7f3,#fdf0dc)}
+.hero-slika{order:-1;position:relative;height:clamp(320px,54svh,520px);background:#eee6d6}
 .slajder{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .slajder::-webkit-scrollbar{display:none}
 .slajd{flex:0 0 100%;min-width:0;scroll-snap-align:center}
