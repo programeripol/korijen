@@ -1368,3 +1368,8 @@ html{overflow-anchor:none}
 #gdje-kupiti{padding-top:20px}
 .zag-desno{gap:14px}
 .ko2{padding-bottom:96px}
+.lista-glava h3{align-items:center;line-height:1.2}
+.lista-glava em{background:#f5f4ef!important;color:#2b5c3e;font-size:14px;font-weight:700;line-height:1;padding:7px 12px;display:inline-flex;align-items:center}
+#trgovine .uvod{margin-bottom:0}
+#trgovine .trg-web{margin:22px 0 0;line-height:1.6}
+#trgovine .filtri{margin-top:30px}
