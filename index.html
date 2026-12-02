@@ -20,6 +20,8 @@
   --zelena-tamna:#1d3f2a;
   --narancasta:#f28c0f;
   --narancasta-tamna:#d97700;
+  --akcent-tekst:#a65300;   /* naranča za tekst na papiru, kontrast 5:1 */
+  --ploha:#c45f00;          /* naranča za pune plohe s bijelim tekstom, kontrast 4.8:1 */
   --papir:#fff8ec;
   --papir-tamni:#f6ead2;
   --kartica:#ffffff;
@@ -40,7 +42,7 @@ body{font-family:var(--tekst);color:var(--tinta);background:var(--papir);font-si
 img{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-:focus-visible{outline:3px solid var(--narancasta);outline-offset:3px;border-radius:8px}
+:focus-visible{outline:3px solid var(--zelena);outline-offset:3px;border-radius:10px}
 h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.25;color:var(--tinta);text-wrap:balance}
 h1{font-size:clamp(28px,7vw,52px)}
 h2{font-size:clamp(25px,5.5vw,38px)}
@@ -54,14 +56,19 @@ p{margin-top:12px;text-wrap:pretty}
 /* kariran rub */
 .rub{height:16px;background-color:#fff;background-image:repeating-linear-gradient(0deg,var(--kariran) 0 8px,transparent 8px 16px),repeating-linear-gradient(90deg,var(--kariran) 0 8px,transparent 8px 16px);border-top:1px solid var(--linija);border-bottom:1px solid var(--linija)}
 
-/* gumbi */
-.gumb{display:inline-flex;align-items:center;justify-content:center;height:50px;min-width:120px;padding:0 28px;border-radius:999px;font-weight:700;font-size:16px;letter-spacing:.05em;text-decoration:none;text-transform:uppercase;transition:transform .12s,box-shadow .12s}
-.gumb:hover{transform:translateY(-2px)}
-.gumb:active{transform:translateY(1px)}
-.gumb.glavni{background:var(--narancasta);color:#fff;box-shadow:0 5px 0 var(--narancasta-tamna)}
-.gumb.sporedni{background:#fff;color:var(--zelena);border:1.5px solid var(--linija);box-shadow:0 5px 0 var(--linija)}
-.gumb.mali{height:40px;min-width:0;padding:0 20px;font-size:14px;box-shadow:0 3px 0 var(--narancasta-tamna)}
-.redGumba{display:flex;flex-wrap:wrap;gap:16px;margin-top:26px}
+/* gumbi: ravni, bez 3D sjene, brend zelena je glavna radnja */
+.gumb{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;min-width:120px;padding:0 24px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:1.5px solid transparent;transition:background-color .15s,border-color .15s,color .15s,transform .1s;cursor:pointer}
+.gumb:active{transform:scale(.98)}
+.gumb.glavni{background:var(--zelena);color:#fff}
+.gumb.glavni:hover{background:var(--zelena-tamna)}
+.gumb.sporedni{background:transparent;color:var(--zelena);border-color:var(--zelena)}
+.gumb.sporedni:hover{background:rgba(43,92,62,.08)}
+.gumb.svijetli{background:var(--papir);color:var(--zelena-tamna)}
+.gumb.svijetli:hover{background:#fff}
+.gumb.mali{height:44px;min-width:0;padding:0 18px;font-size:15px}
+.gumb.sa-strelicom::after{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .15s}
+.gumb.sa-strelicom:hover::after{transform:translateX(3px)}
+.redGumba{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
 /* zaglavlje */
 .zaglavlje{position:sticky;top:0;z-index:20;background:rgba(255,248,236,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--linija);padding-top:env(safe-area-inset-top)}
@@ -70,7 +77,7 @@ p{margin-top:12px;text-wrap:pretty}
 .izbornik{display:none}
 .drustvene{display:flex;align-items:center;gap:4px}
 .ik{width:44px;height:44px;display:grid;place-items:center;color:var(--zelena);border-radius:14px;transition:color .15s,background .15s}
-.ik:hover{color:var(--narancasta);background:rgba(242,140,15,.12)}
+.ik:hover{color:var(--akcent-tekst);background:rgba(242,140,15,.12)}
 .ik svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 
 /* hero */
@@ -78,7 +85,7 @@ p{margin-top:12px;text-wrap:pretty}
 .hero .drzac{display:grid;gap:22px}
 .hero-tekst{text-align:center}
 .hero-tekst .lead{max-width:34ch;margin-left:auto;margin-right:auto;font-size:18px}
-.oznaka{display:inline-block;margin-top:16px;font-family:var(--display);color:var(--narancasta);font-size:22px;text-decoration:none}
+.oznaka{display:inline-block;margin-top:16px;font-family:var(--display);color:var(--akcent-tekst);font-size:22px;text-decoration:none}
 .hero-tekst .redGumba{justify-content:center}
 .hero-slika{position:relative}
 .slajder{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r);background:#fff;border:1.5px solid var(--linija);aspect-ratio:1/.8}
@@ -107,10 +114,10 @@ p{margin-top:12px;text-wrap:pretty}
 .kartica li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px dashed var(--linija);color:var(--zelena-tamna);font-weight:600}
 .kartica li:first-child{border-top:0}
 .kartica li::before{content:"";flex:0 0 22px;height:22px;margin-top:2px;border-radius:50%;background:var(--narancasta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
-.kartica.narancasta{background:var(--narancasta);border-color:var(--narancasta);padding-bottom:22px}
+.kartica.narancasta{background:var(--ploha);border-color:var(--ploha);padding-bottom:22px}
 .kartica.narancasta h3{color:#fff}
 .kartica.narancasta li{color:#fff;border-top-color:rgba(255,255,255,.45)}
-.kartica.narancasta li::before{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f28c0f' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+.kartica.narancasta li::before{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c45f00' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
 .kad{font-family:var(--display);font-size:30px;text-align:center;margin-top:14px;color:#fff;line-height:1.3}
 
 /* galerija */
@@ -139,11 +146,11 @@ p{margin-top:12px;text-wrap:pretty}
 .sastojci{list-style:none;margin-top:8px}
 .sastojci li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px dashed var(--linija);font-weight:600}
 .sastojci li:first-child{border-top:0}
-.sastojci li span:last-child{color:var(--narancasta-tamna);text-align:right}
+.sastojci li span:last-child{color:var(--akcent-tekst);text-align:right}
 .koraci{list-style:none;counter-reset:k;margin-top:8px}
 .koraci li{counter-increment:k;position:relative;padding:10px 0 10px 46px;min-height:46px}
 .koraci li::before{content:counter(k);position:absolute;left:0;top:8px;width:34px;height:34px;border-radius:50%;background:var(--zelena);color:#fff;font-family:var(--display);display:grid;place-items:center;font-size:16px;line-height:1;padding-top:3px}
-.dobar{font-family:var(--display);color:var(--narancasta);font-size:26px;text-align:right;margin-top:8px}
+.dobar{font-family:var(--display);color:var(--akcent-tekst);font-size:26px;text-align:right;margin-top:8px}
 .posalji{margin-top:22px;background:var(--zelena);color:#fff;border-radius:var(--r);padding:22px;display:grid;gap:10px;align-items:center}
 .posalji h3{color:#fff}
 .posalji p{margin:0}
@@ -172,17 +179,32 @@ p{margin-top:12px;text-wrap:pretty}
 .javi{margin-top:12px;font-size:15px;color:var(--zelena-tamna);min-height:48px}
 
 /* podnožje */
-.podnozje{background:var(--zelena-tamna);color:#f3ead6;padding:40px 0 30px}
-.podnozje .drzac{display:grid;gap:22px}
-.podnozje .logo img{height:44px}
-.podnozje .ik{color:#f3ead6}
-.podnozje .ik:hover{color:#ffb454;background:rgba(255,255,255,.08)}
-.podnozje nav{display:flex;flex-wrap:wrap;gap:6px 22px}
-.podnozje nav a{text-decoration:none;font-weight:600}
-.podnozje nav a:hover{color:#ffb454}
-.izradio{display:flex;align-items:center;gap:10px;font-size:14px;color:#d9ceb6;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.18);padding-top:20px}
-.izradio a{display:inline-flex;align-items:center;background:#fff;border-radius:10px;padding:5px 12px}
-.izradio img{height:22px;width:auto}
+.podnozje{background:var(--zelena-tamna);color:#e9e2cf;padding:0 0 28px}
+.podnozje a{color:inherit}
+.pn-cta{background:var(--zelena);border-bottom:1px solid rgba(255,255,255,.12)}
+.pn-cta .drzac{display:grid;gap:18px;padding-top:34px;padding-bottom:34px;align-items:center}
+.pn-cta h2{font-size:clamp(24px,5vw,34px);color:#fff}
+.pn-cta p{margin:6px 0 0;color:#d7e4da;max-width:48ch}
+.pn-mreza{display:grid;grid-template-columns:1fr 1fr;gap:34px 20px;padding-top:44px;padding-bottom:36px}
+.pn-brend{grid-column:1/-1}
+.pn-brend .logo img{height:46px}
+.pn-brend p{margin-top:14px;max-width:34ch;color:#cfd8cf;font-size:15px}
+.pn-drustvene{display:flex;gap:10px;margin-top:18px}
+.pn-drustvene a{width:46px;height:46px;border:1.5px solid rgba(255,255,255,.35);border-radius:50%;display:grid;place-items:center;color:#fff;transition:background .15s,border-color .15s,color .15s}
+.pn-drustvene a:hover{background:#fff;border-color:#fff;color:var(--zelena-tamna)}
+.pn-drustvene svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pn-stup h3{font-family:var(--tekst);font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#a9c0ae;margin-bottom:6px}
+.pn-stup ul{list-style:none}
+.pn-stup a{display:inline-block;padding:9px 0;text-decoration:none;font-weight:600;font-size:16px;border-bottom:1.5px solid transparent}
+.pn-stup a:hover{border-bottom-color:#ffb454}
+.pn-kontakt{grid-column:1/-1}
+.pn-donji{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:grid;gap:16px;font-size:14px;color:#b9c6bb}
+.pn-donji .izradio{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pn-donji .izradio a{display:inline-flex;align-items:center;background:#fff;border-radius:10px;padding:5px 12px}
+.pn-donji .izradio img{height:22px;width:auto}
+.pn-vrh{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;text-decoration:none;min-height:44px}
+.pn-vrh svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pn-vrh:hover{color:#ffb454}
 
 /* donja traka (mobitel) */
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(var(--tabbar) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid var(--linija)}
@@ -235,8 +257,10 @@ p{margin-top:12px;text-wrap:pretty}
   .lanac.siroki{grid-column:auto}
   .kontakt{grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
   .zlica{display:block;margin-top:28px;max-width:340px;border-radius:18px;border:6px solid #fff;box-shadow:0 3px 14px rgba(60,40,10,.18);transform:rotate(-2deg)}
-  .podnozje .drzac{grid-template-columns:auto 1fr auto;align-items:center;gap:40px}
-  .podnozje .izradio{grid-column:1/-1}
+  .pn-cta .drzac{grid-template-columns:1fr auto;gap:40px;padding-top:44px;padding-bottom:44px}
+  .pn-mreza{grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:48px;padding-top:60px;padding-bottom:48px}
+  .pn-brend,.pn-kontakt{grid-column:auto}
+  .pn-donji{grid-template-columns:1fr auto auto;align-items:center;gap:28px}
 }
 @media (min-width:1100px){
   .hero .drzac{gap:80px}
@@ -268,33 +292,6 @@ p{margin-top:12px;text-wrap:pretty}
 body{background:#fff}
 .zaglavlje{background:rgba(255,255,255,.92);border-bottom:0;box-shadow:none}
 .sekcija.pozadina{background:#fff}
-.podnozje{background:#fff;color:#f3ead6;padding:28px 12px calc(20px + 0px)}
-.pod-kartica{max-width:1100px;margin:0 auto;background:var(--zelena-tamna);border-radius:32px;padding:30px 22px 22px;display:grid;gap:28px}
-.pod-gore{display:grid;gap:12px;justify-items:start}
-.pod-gore .logo img{height:46px;width:auto}
-.pod-slogan{font-family:var(--display);font-size:1.5rem;line-height:1.25;color:#fff;margin:0;max-width:16ch}
-.pod-cta{display:inline-flex;align-items:center;height:48px;padding:0 26px;border-radius:999px;background:var(--narancasta);color:#fff;font-weight:700;text-decoration:none;margin-top:4px}
-.pod-cta:hover{background:var(--narancasta-tamna)}
-.pod-mreza{display:grid;gap:24px}
-.podnozje nav{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
-.podnozje nav a{padding:10px 0;font-weight:600;color:#f3ead6;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.12)}
-.pod-mreze{display:flex;flex-wrap:wrap;gap:10px}
-.pod-pilula{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px 0 14px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;transition:background .15s}
-.pod-pilula:hover{background:rgba(255,255,255,.2)}
-.pod-pilula svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.pod-dno{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding-top:6px;color:rgba(243,234,214,.75);font-size:.9rem}
-.pod-dno .oznaka{color:#ffb454}
-.pod-dno .izradio{display:flex;align-items:center;gap:8px;border-top:0;padding-top:0}
-@media(min-width:860px){
-.podnozje{padding:40px 24px 28px}
-.pod-kartica{padding:44px 48px 28px;gap:34px}
-.pod-gore{grid-template-columns:auto 1fr auto;align-items:center;gap:28px}
-.pod-slogan{max-width:none;font-size:1.7rem}
-.pod-mreza{grid-template-columns:1fr auto;align-items:start;gap:48px}
-.podnozje nav{grid-template-columns:repeat(3,auto);gap:4px 34px}
-.podnozje nav a{border-bottom:0}
-.pod-mreze{justify-content:flex-end}
-}
 </style>
 </head>
 <body>
@@ -323,7 +320,7 @@ body{background:#fff}
         <p class="lead">Bez aditiva i glutena, samo esencija domaćeg povrća pripremljena prema tajnoj bakinoj recepturi.</p>
         <a class="oznaka" href="https://www.instagram.com/explore/tags/korijenizirajse/" target="_blank" rel="noopener">#korijenizirajse</a>
         <div class="redGumba">
-          <a class="gumb glavni" href="#trgovine">Kupi</a>
+          <a class="gumb glavni sa-strelicom" href="#trgovine">Kupi</a>
           <a class="gumb sporedni" href="#vise">Više</a>
         </div>
       </div>
@@ -522,7 +519,7 @@ body{background:#fff}
       <p class="uvod">Korijen možete kupiti u veleprodajnim lancima poput Spara, ali i u trgovinama zdrave hrane i manjim dućanima diljem Hrvatske.</p>
       <form class="trazi" id="forma-trazi" autocomplete="off">
         <input id="grad" type="text" placeholder="Grad" aria-label="Grad">
-        <a class="gumb glavni" id="trazi-gumb" href="https://www.google.com/maps/search/Spar" target="_blank" rel="noopener" style="min-width:104px;padding:0 22px">Traži</a>
+        <a class="gumb glavni" id="trazi-gumb" href="https://www.google.com/maps/search/Spar" target="_blank" rel="noopener" style="min-width:104px">Traži</a>
       </form>
       <div class="lanci">
         <div class="lanac"><b>SPAR</b><span>Supermarketi</span></div>
@@ -552,7 +549,7 @@ body{background:#fff}
         <h2 id="kontakt-naslov">Kontaktirajte nas</h2>
         <div class="kontakt-red">
           <span class="adresa">korijenzdravlja@gmail.com</span>
-          <button class="gumb sporedni mali" id="kopiraj" type="button" style="box-shadow:0 3px 0 var(--linija)">Kopiraj</button>
+          <button class="gumb sporedni mali" id="kopiraj" type="button" >Kopiraj</button>
         </div>
         <div class="kontakt-red" style="gap:4px;margin-top:8px">
           <a class="ik" href="https://www.facebook.com/korijenzdravlja/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.5h2.5V21H14v-6.5h2.4L17 11h-3V9.2c0-.5.2-.7 1-.7z"/></svg></a>
@@ -577,30 +574,57 @@ body{background:#fff}
 </main>
 
 <footer class="podnozje">
-  <div class="pod-kartica">
-    <div class="pod-gore">
-      <a class="logo" href="#pocetna" aria-label="Korijen, na vrh"><img src="img/logo-bijeli.png" alt="Korijen" width="125" height="44"></a>
-      <p class="pod-slogan">Promjene počinju iz korijena.</p>
-      <a class="pod-cta" href="#trgovine">Gdje kupiti</a>
+  <div class="pn-cta">
+    <div class="drzac">
+      <div>
+        <h2>Promjene počinju iz korijena!</h2>
+        <p>Pronađi Korijen na polici u svom gradu i probaj prvi recept večeras.</p>
+      </div>
+      <a class="gumb svijetli sa-strelicom" href="#trgovine">Pronađi trgovinu</a>
     </div>
-    <div class="pod-mreza">
-      <nav aria-label="Podnožje">
-        <a href="#vise">Više o Korijenu</a>
-        <a href="#o-nama">O nama</a>
-        <a href="#recepti">Recepti</a>
-        <a href="#trgovine">Trgovine</a>
-        <a href="#kontakt">Kontakt</a>
-      </nav>
-      <div class="pod-mreze">
-        <a class="pod-pilula" href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg><span>Instagram</span></a>
-        <a class="pod-pilula" href="https://www.facebook.com/korijenzdravlja/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.5h2.5V21H14v-6.5h2.4L17 11h-3V9.2c0-.5.2-.7 1-.7z"/></svg><span>Facebook</span></a>
-        <a class="pod-pilula" href="#kontakt"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg><span>Piši nam</span></a>
+  </div>
+
+  <div class="drzac pn-mreza">
+    <div class="pn-brend">
+      <a class="logo" href="#pocetna" aria-label="Korijen, na vrh"><img src="img/logo-bijeli.png" alt="Korijen" width="130" height="46"></a>
+      <p>Domaći povrtni dodatak jelima po bakinom receptu. Od hrvatskog povrća, bez aditiva i glutena.</p>
+      <div class="pn-drustvene">
+        <a href="https://www.facebook.com/korijenzdravlja/" target="_blank" rel="noopener" aria-label="Korijen na Facebooku"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.5h2.5V21H14v-6.5h2.4L17 11h-3V9.2c0-.5.2-.7 1-.7z"/></svg></a>
+        <a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener" aria-label="Korijen na Instagramu"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></a>
+        <a href="#kontakt" aria-label="Piši nam"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></a>
       </div>
     </div>
-    <div class="pod-dno">
-      <a class="oznaka" href="https://www.instagram.com/explore/tags/korijenizirajse/" target="_blank" rel="noopener">#korijenizirajse</a>
-      <div class="izradio">Web izradio <a href="https://kuzis.hr" target="_blank" rel="noopener" aria-label="Kužiš"><img src="img/kuzis-logo.png" alt="Kužiš" width="52" height="22"></a></div>
+    <nav class="pn-stup" aria-labelledby="pn-h1">
+      <h3 id="pn-h1">Upoznaj Korijen</h3>
+      <ul>
+        <li><a href="#vise">Što je Korijen</a></li>
+        <li><a href="#o-nama">O nama</a></li>
+        <li><a href="#put">Put jedne teglice, od bakine kuhinje do police</a></li>
+        <li><a href="#recepti">Recepti</a></li>
+        <li><a href="#korijenizirajse">Korijeniziraj se</a></li>
+      </ul>
+    </nav>
+    <nav class="pn-stup" aria-labelledby="pn-h2">
+      <h3 id="pn-h2">Kupi</h3>
+      <ul>
+        <li><a href="#trgovine">Gdje kupiti</a></li>
+        <li><a href="https://www.google.com/maps/search/Spar" target="_blank" rel="noopener">Najbliži Spar</a></li>
+      </ul>
+    </nav>
+    <div class="pn-stup pn-kontakt">
+      <h3>Piši nam</h3>
+      <ul>
+        <li><a href="mailto:korijenzdravlja@gmail.com">korijenzdravlja@gmail.com</a></li>
+        <li><a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener">@korijen_zdravlja</a></li>
+        <li><a href="https://www.facebook.com/korijenzdravlja/" target="_blank" rel="noopener">Korijen na Facebooku</a></li>
+      </ul>
     </div>
+  </div>
+
+  <div class="drzac pn-donji">
+    <span>© 2026 Korijen. Sva prava pridržana.</span>
+    <span class="izradio">Web izradio <a href="https://kuzis.hr" target="_blank" rel="noopener" aria-label="Kužiš"><img src="img/kuzis-logo.png" alt="Kužiš" width="52" height="22"></a></span>
+    <a class="pn-vrh" href="#pocetna">Na vrh <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
   </div>
 </footer>
 
