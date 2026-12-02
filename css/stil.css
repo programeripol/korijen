@@ -466,3 +466,7 @@ h1,h2{margin-bottom:6px}
   .prodavci{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
 }
 .prodavci{align-items:start}
+.tabbar .ik{display:block;width:30px;height:30px;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.tabbar .ik-a{display:none}
+.tabbar a[aria-current] .ik-a{display:block}
+.tabbar a[aria-current] .ik-n{display:none}
