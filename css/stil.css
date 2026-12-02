@@ -1074,3 +1074,10 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .meni-naruci>span{flex:1 1 auto;min-width:0}
 .meni-linkovi a:active{background:transparent}
 .meni-linkovi a[aria-current]:active{background:#e9f1ea}
+
+/* meni kartica: bijela, s gumbom */
+.meni-naruci{background:#fff;color:var(--zelena-tamna);border:1px solid #d7e4da;box-shadow:none}
+.meni-naruci:hover{background:#fff}
+.meni-naruci small{color:var(--tinta-meka)}
+.meni-naruci .meni-gumb{flex:none;font-style:normal;font-weight:700;font-size:.95rem;background:var(--zelena);color:#fff;border-radius:12px;padding:11px 16px}
+.meni-naruci:hover .meni-gumb{background:var(--zelena-tamna)}
