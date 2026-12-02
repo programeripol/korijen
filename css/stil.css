@@ -1373,3 +1373,4 @@ html{overflow-anchor:none}
 #trgovine .uvod{margin-bottom:0}
 #trgovine .trg-web{margin:22px 0 0;line-height:1.6}
 #trgovine .filtri{margin-top:30px}
+.mob{display:inline}@media(min-width:700px){.mob{display:none}}
