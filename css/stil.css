@@ -1347,3 +1347,9 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .redGumba:has(>.gumb.insta){margin-top:52px}
 .tg-tekst{padding-top:52px!important}
 html{background:linear-gradient(#f5f4ef 50%,#2b5c3e 50%)}
+.ko2-cap{font-size:13px;font-weight:600;color:#6b7a6f;margin:0 0 2px;letter-spacing:.01em}
+.ko2-izravno{margin:22px 0 0;padding-bottom:26px;border-bottom:1px solid #d6dcd3}
+.ko2-izravno .ko2-mail{margin:0}
+.ko2-ili{margin:26px 0 16px}
+.ko2-forma label{margin-left:0}
+.ko2-forma{gap:20px}
