@@ -1195,3 +1195,38 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .uvod-link a:hover::after{transform:translateX(4px)}
 #start-naslov+.uvod+.uvod-link+.vod{margin-top:28px}
 @media(min-width:860px){.vod{grid-template-columns:repeat(3,1fr)}}
+
+/* animacija: što je u teglici */
+.tg{background:#f5f4ef;color:#2b5c3e}
+.tg *{box-sizing:border-box}
+.tg-story{height:340svh;position:relative}
+.tg-sticky{height:calc(100svh - var(--zaglavlje));position:sticky;top:var(--zaglavlje);overflow:hidden;display:flex;flex-direction:column;align-items:center}
+.tg-sticky h2{font-size:clamp(26px,6.4vw,40px);text-align:center;margin:0;padding:18px 16px 4px;line-height:1.2;flex:0 0 auto;color:#2b5c3e}
+.tg .scene-wrap{width:100%;flex:1;min-height:0;position:relative}
+.tg .scene{width:520px;height:930px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.65);transform-origin:center}
+.tg .sprite{position:absolute;overflow:hidden;will-change:transform,opacity}
+.tg .sprite img,.tg .mouth-front img{position:absolute;max-width:none;pointer-events:none}
+.tg .jar{left:120px;top:530px;width:280px;height:296px;z-index:10;clip-path:inset(48px 0 0)}
+.tg .jar-shadow{position:absolute;width:250px;height:18px;border-radius:50%;background:#46341b;filter:blur(16px);opacity:.14;left:135px;top:813px;z-index:0}
+.tg .mouth-front{position:absolute;left:151.1111px;top:582.8889px;width:217.7778px;height:28px;overflow:hidden;z-index:14;pointer-events:none}
+.tg .ingredient{z-index:12;transform-origin:center;opacity:0}
+.tg .salt-real{position:absolute;z-index:13;opacity:0;overflow:hidden;transform-origin:center;will-change:transform,opacity}
+.tg .lid3d{position:absolute;left:154px;top:467px;width:212px;height:212px;z-index:20;perspective:1600px;overflow:visible;will-change:transform}
+.tg .lid-cylinder{position:absolute;width:212px;height:212px;transform-style:preserve-3d;transform:rotateX(85deg);will-change:transform;--lid-half-depth:15px}
+.tg .lid-top3d,.tg .lid-bottom3d{position:absolute;inset:0;border-radius:50%;overflow:hidden;backface-visibility:hidden;background:#141514}
+.tg .lid-top3d{transform:translateZ(var(--lid-half-depth))}
+.tg .lid-bottom3d{transform:translateZ(calc(-1*var(--lid-half-depth))) rotateX(180deg);background:#e8dfc9}
+.tg .lid-side3d{position:absolute;left:100.7px;top:calc(106px - var(--lid-half-depth));width:10.6px;height:calc(2*var(--lid-half-depth));backface-visibility:visible}
+.tg .original-lid-label{position:absolute;left:17px;top:17px;width:178px;height:178px;overflow:hidden;border-radius:50%;z-index:3;background:#f0e8d6}
+.tg .lid-bottom3d::after{content:"";position:absolute;inset:0;border:3px solid #080908;border-radius:50%;box-shadow:inset 0 0 0 1px #080908;z-index:5;pointer-events:none}
+.tg .lid-top3d::after{content:"";position:absolute;inset:0;border:7px solid #080908;border-radius:50%;z-index:5;pointer-events:none}
+.tg .annotation{position:absolute;left:0;top:0;width:520px;height:930px;z-index:30;opacity:0;pointer-events:none;color:#2b5c3e;--draw:1}
+.tg .annotation span{position:absolute;display:block;width:max-content;font-family:"Bradley Hand","Chalkboard SE","Segoe Print",cursive;font-size:34px;font-style:italic;line-height:1.05}
+.tg .annotation svg{position:absolute;inset:0;display:block;width:520px;height:930px;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tg .annotation path{stroke-dasharray:240;stroke-dashoffset:calc(var(--draw)*240)}
+.tg .veg-note span{left:0;top:367px;transform:rotate(-5deg)}
+.tg .salt-note span{left:429px;top:585px;transform:rotate(5deg)}
+.tg .recipe-note span{left:125px;top:865px;transform:rotate(-3deg);white-space:nowrap}
+@media(min-width:800px){.tg .scene-wrap{max-width:1000px}}
+@media(prefers-reduced-motion:reduce){.tg-story{height:auto}.tg-sticky{position:relative;height:calc(100svh - var(--zaglavlje))}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
