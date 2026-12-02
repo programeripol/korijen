@@ -21,9 +21,17 @@
 <header class="zaglavlje">
   <div class="drzac">
     <a class="logo" href="index.html" aria-label="Korijen, početna"><img src="img/logo.png" alt="Korijen" width="150" height="53"></a>
-    <nav class="izbornik" aria-label="Glavni izbornik"><a href="vise.html">Više o Korijenu</a><a href="o-nama.html">O nama</a><a href="recepti.html">Recepti</a><a href="trgovine.html" aria-current="page">Trgovine</a><a href="kontakt.html">Kontakt</a></nav>
+    <button class="hamb" id="hamb" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="meni"><span></span><span></span><span></span></button>
   </div>
 </header>
+<div class="meni" id="meni" hidden>
+  <div class="meni-pozadina" data-zatvori></div>
+  <nav class="meni-ploca" aria-label="Glavni izbornik">
+    <div class="meni-gore"><img src="img/logo.png" alt="" width="120" height="42"><button class="hamb-x" type="button" aria-label="Zatvori izbornik" data-zatvori><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="meni-linkovi"><a href="index.html">Početna</a><a href="vise.html">Što je u teglici</a><a href="o-nama.html">O nama</a><a href="recepti.html">Recepti</a><a href="trgovine.html" aria-current="page">Trgovine</a><a href="kontakt.html">Kontakt</a></div>
+    <div class="meni-dno"><a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener">Instagram</a><a href="mailto:korijenzdravlja@gmail.com">korijenzdravlja@gmail.com</a></div>
+  </nav>
+</div>
 
 <main id="sadrzaj">
 <section class="sekcija pozadina" id="trgovine" aria-labelledby="trgovine-naslov">

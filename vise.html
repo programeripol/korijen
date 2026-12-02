@@ -20,49 +20,58 @@
 <header class="zaglavlje">
   <div class="drzac">
     <a class="logo" href="index.html" aria-label="Korijen, početna"><img src="img/logo.png" alt="Korijen" width="150" height="53"></a>
-    <nav class="izbornik" aria-label="Glavni izbornik"><a href="vise.html" aria-current="page">Više o Korijenu</a><a href="o-nama.html">O nama</a><a href="recepti.html">Recepti</a><a href="trgovine.html">Trgovine</a><a href="kontakt.html">Kontakt</a></nav>
+    <button class="hamb" id="hamb" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="meni"><span></span><span></span><span></span></button>
   </div>
 </header>
+<div class="meni" id="meni" hidden>
+  <div class="meni-pozadina" data-zatvori></div>
+  <nav class="meni-ploca" aria-label="Glavni izbornik">
+    <div class="meni-gore"><img src="img/logo.png" alt="" width="120" height="42"><button class="hamb-x" type="button" aria-label="Zatvori izbornik" data-zatvori><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="meni-linkovi"><a href="index.html">Početna</a><a href="vise.html" aria-current="page">Što je u teglici</a><a href="o-nama.html">O nama</a><a href="recepti.html">Recepti</a><a href="trgovine.html">Trgovine</a><a href="kontakt.html">Kontakt</a></div>
+    <div class="meni-dno"><a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener">Instagram</a><a href="mailto:korijenzdravlja@gmail.com">korijenzdravlja@gmail.com</a></div>
+  </nav>
+</div>
 
 <main id="sadrzaj">
-<section class="sekcija" id="vise" aria-labelledby="vise-naslov">
+<section class="sekcija vz" id="vise" aria-labelledby="vise-naslov">
     <div class="drzac">
-      <h1 id="vise-naslov">Sve o Korijenu</h1>
-      <div class="mreza4">
-        <article class="kartica narancasta">
-          <h3>Što</h3>
-          <ul>
-            <li>100% domaće</li>
-            <li>od hrvatskog povrća</li>
-            <li>prema bakinom tajnom receptu</li>
-            <li>bez aditiva i štetnih konzervansa</li>
-            <li>bez glutena</li>
-            <li>konzervirano samo uz pomoć soli</li>
-          </ul>
-        </article>
-        <article class="kartica">
-          <h3>Zašto</h3>
-          <ul>
-            <li>umjesto sušenog povrća jedete svježe</li>
-            <li>začin za juhe i variva i marinada za meso i ribu</li>
-            <li>za bake i unuke</li>
-            <li>za vegane i mesojede</li>
-            <li>za one koji paze na zdravlje, ali i one koji ne paze :)</li>
-          </ul>
-        </article>
-        <article class="kartica">
-          <h3>Kako</h3>
-          <ul>
-            <li>dodavati po malo i prilagoditi vlastitom ukusu</li>
-            <li><b>1 L hrane = 1 jušna žlica Korijena</b></li>
-            <li>za marinadu: meso premazati s 1/2 čajne žličice Korijena</li>
-            <li>nakon otvaranja čuvati u hladnjaku</li>
-          </ul>
-        </article>
-        <article class="kartica narancasta">
-          <h3>Kad</h3>
-          <p class="kad">baš uvijek :)</p>
-        </article>
+      <div class="vz-uvod">
+        <div class="vz-tekst">
+          <p class="vz-nadnaslov">Domaći povrtni dodatak jelima</p>
+          <h1 id="vise-naslov">Što je u teglici</h1>
+          <p class="uvod">Svježe povrće, sol i bakina receptura. Ništa više. Evo sve što trebaš znati: što je unutra, zašto ga koristiti, kako ga doziraš i kad.</p>
+          <div class="redGumba"><a class="gumb glavni" href="recepti.html">Pogledaj recepte</a><a class="gumb sporedni" href="trgovine.html">Gdje kupiti</a></div>
+        </div>
+        <div class="vz-slika"><img src="img/staklenka-zlica.webp" alt="Teglica Korijena sa žlicom povrtnog dodatka" width="1000" height="750" fetchpriority="high"></div>
+      </div>
+
+      <div class="vz-blok vz-sto">
+        <div class="vz-glava"><span class="vz-br">1</span><h3>Što</h3></div>
+        <ul class="vz-provjere"><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>100% domaće</span></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>od hrvatskog povrća</span></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>prema bakinom tajnom receptu</span></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>bez aditiva i štetnih konzervansa</span></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>bez glutena</span></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>konzervirano samo uz pomoć soli</span></li></ul>
+      </div>
+
+      <div class="vz-blok vz-zasto">
+        <div class="vz-glava"><span class="vz-br">2</span><h3>Zašto</h3></div>
+        <div class="vz-razlozi"><div class="vz-razlog"><b>Svježe umjesto sušenog</b><span>umjesto sušenog povrća jedete svježe</span></div><div class="vz-razlog"><b>Za juhe, variva i marinade</b><span>začin za juhe i variva i marinada za meso i ribu</span></div><div class="vz-razlog"><b>Za bake i unuke</b><span>jedan okus za cijelu obitelj</span></div><div class="vz-razlog"><b>Za vegane i mesojede</b><span>na stolu ga vole svi</span></div><div class="vz-razlog"><b>Za one koji paze na zdravlje</b><span>ali i za one koji ne paze :)</span></div></div>
+      </div>
+
+      <div class="vz-blok vz-kako">
+        <div class="vz-glava"><span class="vz-br">3</span><h3>Kako</h3></div>
+        <div class="vz-doza" role="img" aria-label="1 litra hrane je 1 jušna žlica Korijena">
+          <div><b>1 L</b><span>hrane</span></div>
+          <em>=</em>
+          <div><b>1</b><span>jušna žlica Korijena</span></div>
+        </div>
+        <ul class="vz-savjeti">
+          <li><b>Dodaj po malo</b><span>pa prilagodi vlastitom ukusu.</span></li>
+          <li><b>Za marinadu</b><span>premaži meso s pola čajne žličice Korijena.</span></li>
+          <li><b>Nakon otvaranja</b><span>čuvaj u hladnjaku.</span></li>
+        </ul>
+      </div>
+
+      <div class="vz-kad">
+        <div class="vz-glava"><span class="vz-br">4</span><h3>Kad</h3></div>
+        <p>baš uvijek :)</p>
       </div>
     </div>
   </section>

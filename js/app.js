@@ -17,6 +17,21 @@
     oznaci();
   }
 
+  /* hamburger izbornik */
+  var hb=document.getElementById('hamb'),mn=document.getElementById('meni');
+  if(hb&&mn){
+    var otv=function(o){
+      mn.hidden=false;
+      requestAnimationFrame(function(){mn.classList.toggle('otvoren',o)});
+      hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Zatvori izbornik':'Otvori izbornik');
+      document.documentElement.classList.toggle('meni-otv',o);
+      if(o){var f=mn.querySelector('.meni-linkovi a');f&&f.focus()}else{setTimeout(function(){if(!mn.classList.contains('otvoren'))mn.hidden=true},300);hb.focus()}
+    };
+    hb.addEventListener('click',function(){otv(!mn.classList.contains('otvoren'))});
+    mn.addEventListener('click',function(e){if(e.target.closest('[data-zatvori]')||e.target.closest('.meni-linkovi a'))otv(false)});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mn.classList.contains('otvoren'))otv(false)});
+  }
+
   /* trgovine */
   var grad=document.getElementById('grad'),tz=document.getElementById('trazi-gumb'),ft=document.getElementById('forma-trazi');
   if(grad&&tz&&ft){
