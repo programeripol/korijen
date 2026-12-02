@@ -1338,7 +1338,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-mail{display:flex;align-items:center;gap:2px;margin:6px 0 18px}
 /* manje praznine iznad teglice: povrće izlazi iza teksta */
 .tg-tekst{position:relative!important;z-index:3}
-.tg .scene-wrap{margin-top:-100px}
+.tg .scene-wrap{margin-top:8px}
 .ko2-mail{justify-content:flex-start}
 .zaglavlje{transition:transform .25s ease}
 .zaglavlje.skriveno{transform:translateY(-100%)}
@@ -1357,3 +1357,6 @@ html{background:linear-gradient(#f5f4ef 50%,#2b5c3e 50%)}
 .ko2-izravno{padding-bottom:34px}
 .ko2-ili{margin:34px 0 24px}
 .ko2-forma{gap:26px}
+html{overflow-anchor:none}
+.trg-web{margin:-6px 0 22px;font-size:16px;color:#4d6355}
+.trg-web a{color:#2b5c3e;font-weight:700;text-decoration:underline;text-underline-offset:3px}
