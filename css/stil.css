@@ -1412,3 +1412,5 @@ html{overflow-anchor:none}
   .pr-spar:last-of-type,.pr-spar+.pr-red:not(.pr-spar){margin-top:28px}
   #trg-lista>.pr-spar+.pr-red:not(.pr-spar){margin-top:28px}
 }
+#na-vrh{display:none!important}
+.pr-red.pr-spar{padding-left:0;padding-right:0}
