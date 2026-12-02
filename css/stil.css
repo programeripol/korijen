@@ -944,3 +944,10 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
   .benefiti span{font-size:12px;line-height:1.25}
   .hero-tekst .oznaka{display:none}
 }
+
+/* webshop: manji razmak ispod zaglavlja */
+.sh.sekcija{padding-top:14px}
+.sh .mrvice{margin-bottom:16px}
+@media(min-width:860px){.sh.sekcija{padding-top:28px}}
+/* naslov naslovnice u jednom redu na mobitelu */
+@media(max-width:859px){.hero-tekst h1{font-size:min(25px,5.7vw);white-space:nowrap;letter-spacing:-.015em}}
