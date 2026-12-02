@@ -129,7 +129,7 @@ function render(){
 framePending=false;
 var rect=story.getBoundingClientRect();
 var travel=story.offsetHeight-sticky.offsetHeight;
-var T0=444,wr=wrapEl.getBoundingClientRect();var jarY=wr.top+(678-T0)*S;var raw=window.TG_RAW!=null?window.TG_RAW:(reducedMotion.matches?1:clamp((innerHeight*.8-jarY)/(innerHeight*.59)));
+var T0=444,wr=wrapEl.getBoundingClientRect();var jarY=wr.top+(678-T0)*S;var rawIn=window.TG_RAW!=null?window.TG_RAW:(reducedMotion.matches?1:clamp((innerHeight*.8-jarY)/(innerHeight*.59)));var HE=.2,H0=.431,HA=.106;var raw=window.TG_RAW!=null?rawIn:(rawIn<=H0?rawIn:(rawIn<=H0+HE?H0+(rawIn-H0)*HA/HE:rawIn-HE+HA));
 var envK=smooth((raw-.14)/.20)*(1-smooth((raw-.70)/.14));var TOPCUT=T0-300*envK;
 wrapEl.style.height=((885-TOPCUT)*S)+"px";
 progress=reducedMotion.matches?.4:clamp((raw-.03)/1.18);
