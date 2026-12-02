@@ -1374,3 +1374,12 @@ html{overflow-anchor:none}
 #trgovine .trg-web{margin:22px 0 0;line-height:1.6}
 #trgovine .filtri{margin-top:30px}
 .mob{display:inline}@media(min-width:700px){.mob{display:none}}
+.pr-red{grid-template-columns:1fr auto;grid-template-areas:"tekst akc";column-gap:12px;padding:16px 16px 16px 20px}
+.pr-red.pr-spar{grid-template-columns:1fr;grid-template-areas:"tekst" "akc"}
+.pr-akc{gap:8px}
+.pr-gumb.pr-krug{flex:none;width:42px;height:42px;padding:0;border:0;background:#e0e5dc;color:#2b5c3e;display:flex;align-items:center;justify-content:center}
+.pr-krug svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pr-krug:hover{background:#d3dacf}
+/* animacija: natpis Bakina receptura unutar okvira */
+.tg .recipe-note span{top:838px}
+#gdje-kupiti{padding-top:0}

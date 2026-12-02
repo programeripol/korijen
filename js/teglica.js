@@ -131,7 +131,7 @@ var rect=story.getBoundingClientRect();
 var travel=story.offsetHeight-sticky.offsetHeight;
 var T0=444,wr=wrapEl.getBoundingClientRect();var jarY=wr.top+(678-T0)*S;var raw=window.TG_RAW!=null?window.TG_RAW:(reducedMotion.matches?1:clamp((innerHeight*.8-jarY)/(innerHeight*.59)));
 var envK=smooth((raw-.14)/.20)*(1-smooth((raw-.70)/.14));var TOPCUT=T0-300*envK;
-wrapEl.style.height=((860-TOPCUT)*S)+"px";
+wrapEl.style.height=((885-TOPCUT)*S)+"px";
 progress=reducedMotion.matches?.4:clamp((raw-.03)/1.18);
 var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.55)/.145);
 var drop=0;
