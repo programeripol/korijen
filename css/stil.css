@@ -1247,3 +1247,26 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .tg{margin-bottom:-3svh;position:relative;z-index:0}
 .tg-sticky{pointer-events:none}
 #gdje-kupiti{position:relative;z-index:1;background:#f5f4ef}
+/* kontakt 2 */
+.ko2 h1{margin:0 0 10px}
+.ko2 .uvod{margin:0 0 22px}
+.ko2-kartice{display:grid;gap:10px}
+.ko2-kartica{display:flex;align-items:center;gap:14px;background:#e0e5dc;border-radius:20px;padding:14px 16px;color:var(--zelena);text-decoration:none;min-width:0}
+.ko2-ikona{flex:none;width:44px;height:44px;border-radius:50%;background:#f5f4ef;display:grid;place-items:center}
+.ko2-ikona svg{width:22px;height:22px;fill:none;stroke:#2b5c3e;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ko2-kartica:nth-child(3) .ko2-ikona svg{fill:#2b5c3e;stroke:none}
+.ko2-tekst{display:flex;flex-direction:column;min-width:0;flex:1}
+.ko2-tekst small{font-size:13px;font-weight:600;color:#4d6355;letter-spacing:.02em}
+.ko2-tekst a,.ko2-tekst span{font-size:16px;font-weight:700;color:#2b5c3e;text-decoration:none;overflow-wrap:anywhere}
+.ko2-kop{flex:none;border:0;background:#2b5c3e;color:#f5f4ef;font:inherit;font-size:14px;font-weight:700;border-radius:999px;padding:9px 16px;cursor:pointer}
+.ko2-h{margin:36px 0 14px}
+.ko2-forma{display:grid;gap:16px}
+.ko2-forma label{display:block;font-size:14px;font-weight:700;color:#2b5c3e;margin-bottom:6px}
+.ko2-forma input,.ko2-forma textarea{width:100%;box-sizing:border-box;border:0;background:#e0e5dc;border-radius:16px;padding:15px 18px;font:inherit;font-size:16px;color:#2b5c3e}
+.ko2-forma textarea{height:160px;resize:vertical}
+.ko2-forma .gumb{justify-self:stretch;margin-top:4px}
+@media(min-width:900px){.ko2 .drzac{max-width:640px}}
+.ko2-kartica:first-child{flex-wrap:wrap}
+.ko2-kartica:first-child .ko2-tekst{flex:1 1 calc(100% - 60px)}
+.ko2-tekst .adresa{overflow-wrap:normal;font-size:16px}
+.ko2-kop{margin-left:58px}
