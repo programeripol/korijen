@@ -592,3 +592,34 @@ html.meni-otv{overflow:hidden}
   .rd-kolone{grid-template-columns:1fr 1.25fr;gap:30px;margin-top:56px}
   .rd-kartica{padding:40px 40px 30px}
 }
+
+/* ===== karta: pojedinačne trgovine i klasteri ===== */
+.pin-okvir,.klaster-okvir{background:none;border:0}
+.pin{display:block;width:34px;height:34px;background:var(--zelena);border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 12px rgba(29,63,42,.35);position:relative}
+.pin i{position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff}
+.klaster{width:44px;height:44px;border-radius:50%;background:var(--zelena);color:#fff;border:3px solid #fff;box-shadow:0 4px 14px rgba(29,63,42,.4);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.skok p{margin:0 0 8px;font-weight:600}
+.skok small{font-weight:400;color:var(--tinta-meka)}
+.popis{margin-top:30px;background:#fff;border:1.5px solid var(--linija);border-radius:24px;overflow:hidden}
+.popis summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:22px 24px;font-weight:700;font-size:1.15rem;color:var(--zelena-tamna)}
+.popis summary::-webkit-details-marker{display:none}
+.popis summary span{flex:1}
+.popis summary em{font-style:normal;background:#e9f1ea;color:var(--zelena);border-radius:999px;padding:4px 12px;font-size:.9rem}
+.popis summary::after{content:"";width:22px;height:22px;background:var(--zelena);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s}
+.popis[open] summary::after{transform:rotate(180deg)}
+.popis[open] summary{border-bottom:1.5px solid var(--linija)}
+.pr-lista{display:grid}
+.pr-red{padding:22px 24px;border-bottom:1px solid var(--linija);display:flex;flex-direction:column;gap:12px}
+.pr-red:last-child{border-bottom:0}
+.pr-red[hidden]{display:none}
+.pr-red h3{margin:0;font-family:var(--tekst);font-weight:700;font-size:1.1rem;color:var(--zelena)}
+.pr-adrese{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pr-adrese li{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.pr-adrese span{font-size:.92rem;color:var(--tinta-meka)}
+.pr-red .upute{margin-top:0}
+@media (min-width:860px){
+  .pr-lista{grid-template-columns:1fr 1fr}
+  .pr-red{padding:26px 36px}
+  .pr-red:nth-child(odd){border-right:1px solid var(--linija)}
+  .popis summary{padding:26px 36px}
+}
