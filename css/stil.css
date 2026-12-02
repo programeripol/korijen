@@ -339,3 +339,9 @@ body{background:#fff}
 .tabbar .f path:not(.b),.tabbar .f circle:not(.b){fill:currentColor}
 .tabbar .b{stroke:#fff;fill:none}
 .tabbar .f circle.b{fill:#fff;stroke:none}
+
+/* jednaka geometrija: aktivno samo puni isti oblik */
+.tabbar .b{display:none}
+.tabbar a[aria-current] .b{display:inline;stroke:#fff;fill:none}
+.tabbar a[aria-current] .sh{fill:currentColor}
+.tabbar a[aria-current] .hole{fill:#fff;stroke:#fff}
