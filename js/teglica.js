@@ -130,7 +130,7 @@ var raw=reducedMotion.matches?1:clamp((headerH()+Math.min(250,innerHeight*.3)-re
 progress=reducedMotion.matches?.62:raw;
 var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.85)/.145);
 var drop=0;
-scene.style.transform="translate(-50%, calc(-50% + 50px - "+(sticky.offsetHeight*.2*(1-drop))+"px)) scale("+S+")";
+scene.style.transform="translate(-50%, calc(-50% + 50px - "+(sticky.offsetHeight*.27*(1-drop))+"px)) scale("+S+")";
 jar.style.clipPath="inset("+(60*(1-interval(lidPhase,.18,.205)))+"px 0 0)";
 var unscrew=interval(lidPhase,0,.18);
 var lift=1-Math.pow(1-clamp((lidPhase-.18)/.14),2);
@@ -197,7 +197,7 @@ note.style.setProperty("--draw",String(1-visible));
 function schedule(){if(!framePending){framePending=true;requestAnimationFrame(render)}}
 function resize(){
 var wrap=story.querySelector(".scene-wrap");
-S=Math.min(wrap.clientWidth/540,wrap.clientHeight/950,1);
+S=Math.min(wrap.clientWidth/500,wrap.clientHeight/870,1);
 schedule();
 }
 addEventListener("scroll",schedule,{passive:true});
