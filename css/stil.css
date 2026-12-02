@@ -1225,7 +1225,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .tg .annotation span{position:absolute;display:block;width:max-content;font-family:"Bradley Hand","Chalkboard SE","Segoe Print",cursive;font-size:34px;font-style:italic;line-height:1.05}
 .tg .annotation svg{position:absolute;inset:0;display:block;width:520px;height:930px;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .tg .annotation path{stroke-dasharray:240;stroke-dashoffset:calc(var(--draw)*240)}
-.tg .veg-note span{left:0;top:367px;transform:rotate(-5deg)}
+.tg .veg-note span{left:30px;top:367px;transform:rotate(-5deg)}
 .tg .salt-note span{left:429px;top:585px;transform:rotate(5deg)}
 .tg .recipe-note span{left:125px;top:865px;transform:rotate(-3deg);white-space:nowrap}
 @media(min-width:800px){.tg .scene-wrap{max-width:1000px}}
@@ -1365,3 +1365,4 @@ html{overflow-anchor:none}
 .f-aktivno{margin:-4px 0 12px;font-size:14px;font-weight:600;color:#4d6355}
 .f-aktivno[hidden]{display:none}
 .bilj{background:transparent!important;border-radius:0;padding:0 8px;margin-top:40px;text-align:center;max-width:none;font-size:17px;line-height:1.7;color:#4d6355}
+#gdje-kupiti{padding-top:20px}
