@@ -1285,3 +1285,21 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-druztva{display:flex;gap:10px}
 .ko2-druztva .ko2-ikona{width:44px;height:44px;border-radius:50%;background:#e0e5dc;display:grid;place-items:center}
 .ko2-druztva .fb svg{fill:#2b5c3e;stroke:none}
+/* kontakt 4: rub, placeholderi, uskladene ikone */
+.ko2-forma{gap:12px}
+.ko2-forma input,.ko2-forma textarea{background:transparent;border:1.5px solid #c9d1c6;border-radius:16px;padding:0 18px;height:56px;color:#2b5c3e;transition:border-color .15s}
+.ko2-forma textarea{height:170px;padding:16px 18px}
+.ko2-forma input::placeholder,.ko2-forma textarea::placeholder{color:#7d8b80;opacity:1;font-weight:500}
+.ko2-forma input:focus,.ko2-forma textarea:focus{border-color:#2b5c3e!important;box-shadow:none!important;outline:none!important}
+.ko2-forma .gumb{height:56px}
+.ko2-dno{display:grid;gap:12px;border-top:0;padding-top:0;margin-top:28px}
+.ko2-mail,.ko2-druztva a{height:56px;border:1.5px solid #c9d1c6;border-radius:16px;display:flex;align-items:center;box-sizing:border-box}
+.ko2-mail{justify-content:space-between;padding:0 8px 0 18px}
+.ko2-mail .adresa{font-size:15px;min-width:0;overflow-wrap:anywhere}
+.ko2-mail .ko2-kop{width:40px;height:40px;background:transparent;border-radius:12px}
+.ko2-druztva{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ko2-druztva a{justify-content:center}
+.ko2-druztva svg,.ko2-mail .ko2-kop svg{width:22px;height:22px;fill:none;stroke:#2b5c3e;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ko2-druztva a:active,.ko2-mail .ko2-kop:active{background:#e0e5dc}
+.ko2-dno{display:grid!important}.ko2-mail{width:100%;box-sizing:border-box}.ko2-forma input:focus,.ko2-forma textarea:focus{border-color:#2b5c3e!important;border-width:2px}
+.ko2-dno{grid-template-columns:minmax(0,1fr);justify-content:stretch!important}.ko2 .javi:empty{display:none}.ko2 .javi{margin:12px 0 0}.ko2-dno{margin-top:24px}
