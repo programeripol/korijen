@@ -1098,45 +1098,45 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .podnozje{background:#2b5c3e}
 
 /* svijetlozelena pozadina vraćena */
-.benefiti i{background:#e2ede4}
-.karta-okvir{background:#e2ede4}
-.vz-zasto .vz-br{background:#e2ede4}
-.vz-kako{background:#e2ede4}
-.rc-uskoro .rc-slika{background:#e2ede4}
-.rd-meta li{background:#e2ede4}
-.popis summary em{background:#e2ede4}
-.sug li:hover,.sug li.akt{background:#e2ede4}
-.lista-glava em{background:#e2ede4}
-.pr-ik{background:#e2ede4}
-.pr-ikona{background:#e2ede4}
-.pr-ikona:hover{background:#e2ede4}
-.pr-spar{background:#e2ede4;border-color:#e2ede4}
-.na-vrh:hover{background:#e2ede4}
-.bilj,.nema{background:#e2ede4}
-.pr-spar{background:#e2ede4}
-.shop-traka{background:#e2ede4}
-.sh-znacke li{background:#e2ede4}
-.sh-min{background:#e2ede4}
-.kol button:hover{background:#e2ede4}
-.ko-ukloni:hover{background:#e2ede4}
-.opc:has(input:checked){background:#e2ede4}
-.meni-linkovi a[aria-current]{background:#e2ede4}
-.sh-kart{background:#e2ede4}
-.sh-obecanja{background:#e2ede4}
-.sh-obecanja li+li{border-top:1px solid #e2ede4}
-.meni-linkovi a[aria-current]:focus-visible{background:#e2ede4}
-.sekcija.pozadina{background:#e2ede4}
-.galerija a{background:#e2ede4}
-.meni-linkovi a[aria-current]:active{background:#e2ede4}
+.benefiti i{background:#e0e5dc}
+.karta-okvir{background:#e0e5dc}
+.vz-zasto .vz-br{background:#e0e5dc}
+.vz-kako{background:#e0e5dc}
+.rc-uskoro .rc-slika{background:#e0e5dc}
+.rd-meta li{background:#e0e5dc}
+.popis summary em{background:#e0e5dc}
+.sug li:hover,.sug li.akt{background:#e0e5dc}
+.lista-glava em{background:#e0e5dc}
+.pr-ik{background:#e0e5dc}
+.pr-ikona{background:#e0e5dc}
+.pr-ikona:hover{background:#e0e5dc}
+.pr-spar{background:#e0e5dc;border-color:#e0e5dc}
+.na-vrh:hover{background:#e0e5dc}
+.bilj,.nema{background:#e0e5dc}
+.pr-spar{background:#e0e5dc}
+.shop-traka{background:#e0e5dc}
+.sh-znacke li{background:#e0e5dc}
+.sh-min{background:#e0e5dc}
+.kol button:hover{background:#e0e5dc}
+.ko-ukloni:hover{background:#e0e5dc}
+.opc:has(input:checked){background:#e0e5dc}
+.meni-linkovi a[aria-current]{background:#e0e5dc}
+.sh-kart{background:#e0e5dc}
+.sh-obecanja{background:#e0e5dc}
+.sh-obecanja li+li{border-top:1px solid #e0e5dc}
+.meni-linkovi a[aria-current]:focus-visible{background:#e0e5dc}
+.sekcija.pozadina{background:#e0e5dc}
+.galerija a{background:#e0e5dc}
+.meni-linkovi a[aria-current]:active{background:#e0e5dc}
 
 @media(hover:hover){
-.meni-linkovi a:hover{background:#e2ede4}
+.meni-linkovi a:hover{background:#e0e5dc}
 }
 
 /* karta: boje iz palete */
 .leaflet-container a,.leaflet-popup-content a{color:#2b5c3e}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#f5f4ef;color:#2b5c3e}
 .leaflet-bar a{background:#f5f4ef;color:#2b5c3e;border-color:#d7e4da}
-.leaflet-bar a:hover{background:#e2ede4}
+.leaflet-bar a:hover{background:#e0e5dc}
 .leaflet-control-attribution{background:rgba(245,244,239,.85)!important;color:#4d6355}
 .leaflet-control-attribution a{color:#2b5c3e}
