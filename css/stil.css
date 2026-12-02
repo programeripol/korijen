@@ -1510,3 +1510,6 @@ html{background:#f5f4ef!important}
 .podnozje{box-shadow:0 100vh 0 0 #2b5c3e}
 .pn-gore{top:22px!important;right:22px!important;box-shadow:none!important}
 @media(max-width:859px){#recepti-naslovna .redGumba{margin-top:24px}#recepti-naslovna .redGumba .gumb{width:100%;display:flex;justify-content:center}}
+.podnozje{overflow:visible}
+.pn-gore{position:sticky!important;top:calc(18px + env(safe-area-inset-top))!important;right:auto!important;margin:0 0 -52px auto;float:none;width:52px;height:52px;z-index:5}
+.pn-gore{margin-right:22px!important}
