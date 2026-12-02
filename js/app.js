@@ -182,4 +182,4 @@
 
 (function(){var o=document.getElementById('pn-okret');if(!o)return;var l=o.querySelector('.pn-lice');
 function t(v){o.classList.toggle('okrenuto',v);l.setAttribute('aria-expanded',v)}
-l.addEventListener('click',function(){t(true)});o.querySelector('.pn-nazad').addEventListener('click',function(){t(false)});})();
+l.addEventListener('click',function(){t(true)});var n=o.querySelector('.pn-nalicje');n.addEventListener('click',function(e){if(!e.target.closest('a'))t(false)});n.setAttribute('role','button');n.setAttribute('tabindex','0');n.setAttribute('aria-label','Okreni fotografiju natrag');n.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target===n){e.preventDefault();t(false)}});})();
