@@ -659,3 +659,7 @@ body{padding-bottom:0}
 .na-vrh[hidden]{display:none}
 .na-vrh svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 @media (min-width:860px){.na-vrh{right:28px;bottom:28px}}
+
+/* fokus polja: jedan obrub, bez dvostrukog */
+.filtri select:focus,.filtri select:focus-visible,.filtri input[type=search]:focus,.filtri input[type=search]:focus-visible,
+input:focus,input:focus-visible,select:focus,select:focus-visible,textarea:focus,textarea:focus-visible{outline:none!important;border-color:var(--zelena)!important;box-shadow:0 0 0 3px rgba(43,92,62,.16)}
