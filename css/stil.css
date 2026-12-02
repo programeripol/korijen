@@ -1383,3 +1383,5 @@ html{overflow-anchor:none}
 /* animacija: natpis Bakina receptura unutar okvira */
 .tg .recipe-note span{top:838px}
 #gdje-kupiti{padding-top:0}
+.pr-gumb.pr-krug{background:#2b5c3e;color:#fff}
+.pr-gumb.pr-krug:hover{background:#244d34}
