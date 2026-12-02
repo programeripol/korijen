@@ -242,6 +242,14 @@ p{margin-top:12px;text-wrap:pretty}
   .hero .drzac{gap:80px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gumb{transition:none}}
+
+.kupi-naslov{margin:34px 0 14px;font-size:1.35rem;color:var(--zelena)}
+.kupi{display:grid;grid-template-columns:1fr;gap:10px}
+.kupi-red{background:var(--kartica);border:1.5px solid var(--linija);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:3px;text-align:left}
+.kupi-red b{color:var(--zelena)}
+.kupi-red span{color:var(--tinta-meka);font-size:.95rem}
+.kupi-red ul{margin:6px 0 0;padding-left:18px;color:var(--tinta-meka);font-size:.95rem;display:grid;gap:4px}
+@media(min-width:700px){.kupi{grid-template-columns:1fr 1fr}.kupi-red.siroki{grid-column:1/-1}.kupi-red ul{grid-template-columns:1fr 1fr;column-gap:28px}}
 </style>
 </head>
 <body>
@@ -283,6 +291,8 @@ p{margin-top:12px;text-wrap:pretty}
           <div class="slajd"><img src="img/staklenka-akvarel.webp" alt="Staklenka Korijena okružena akvarelom povrća" width="720" height="681"></div>
           <div class="slajd puni"><img src="img/staklenka-zlica.webp" alt="Korijen na žlici iznad otvorene staklenke, uz peršin i papriku" width="720" height="506" loading="lazy"></div>
           <div class="slajd puni"><img src="img/staklenka-kosara.webp" alt="Staklenka Korijena ispred košare s povrćem" width="720" height="506" loading="lazy"></div>
+          <div class="slajd puni"><img src="img/korijen-piramida.webp" alt="Piramida teglica Korijena među svježim povrćem" width="1000" height="646" loading="lazy"></div>
+          <div class="slajd puni"><img src="img/tina-vaga.webp" alt="Autorica Korijena u kuhinji uz vagu, svježe povrće i teglice" width="900" height="1040" loading="lazy" style="object-position:50% 22%"></div>
         </div>
         <button class="strelica l" id="sPrije" type="button" aria-label="Prethodna slika"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="strelica d" id="sPoslije" type="button" aria-label="Sljedeća slika"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -448,6 +458,19 @@ p{margin-top:12px;text-wrap:pretty}
         <div class="lanac"><b>SPAR</b><span>Supermarketi</span></div>
         <div class="lanac"><b>INTERSPAR</b><span>Hipermarketi</span></div>
         <div class="lanac siroki"><b>Trgovine zdrave hrane</b><span>i manji dućani diljem Hrvatske</span></div>
+      </div>
+      <h3 class="kupi-naslov">Gdje možete kupiti Korijen?</h3>
+      <div class="kupi">
+        <div class="kupi-red"><b>Spar i Interspar</b><span>većina centara, cijela Hrvatska</span></div>
+        <div class="kupi-red"><b>Veronika delikatese</b><span>Zagreb, Jastrebarsko, Rijeka, Matulji, Split, Crikvenica, Marinići</span></div>
+        <div class="kupi-red"><b>Mrkvica dućani</b><span>Zagreb</span></div>
+        <div class="kupi-red"><b>Špeceraj</b><span>Zagreb</span></div>
+        <div class="kupi-red"><b>Friškoteka</b><span>Zagreb</span></div>
+        <div class="kupi-red"><b>Mesnica Kanurić</b><span>Zagreb</span></div>
+        <div class="kupi-red"><b>Bio Ragusa</b><span>Dubrovnik</span></div>
+        <div class="kupi-red"><b>Cibaria Sana</b><span>Metković</span></div>
+        <div class="kupi-red"><b>Fruta</b><span>Split</span></div>
+        <div class="kupi-red siroki"><b>Gastroribarnica Brač</b><ul><li>Poljud: VIII Mediteranskih Igara 9/1, Split</li><li>Belvedere: Vukovarska ulica 148b, Split</li><li>City Center One: Vukovarska ulica 207, Split</li><li>Solin: Ulica kralja Zvonimira 103, Solin</li><li>Kaštela: Dr. Franje Tuđmana 438 (u sklopu Ribole), Kaštel Gomilica</li><li>Strožanac: Strožanačka cesta 25 (u sklopu Ribole), Podstrana</li><li>Mall of Split: Josipa Jovića 93, Split</li><li>Kaufland: Poljička cesta 34, Split</li><li>Šolta: Put kućom 1A (u sklopu PC Studenac), Grohote, Šolta</li><li>Sv. Kaj: Ulica sv. Nikole 16a, Solin</li></ul></div>
       </div>
       <p class="bilj">Traži otvara kartu s najbližim Sparovim trgovinama u tvom gradu. Ako ne nađeš Korijen na polici, pitaj u trgovini ili nam piši.</p>
     </div>
