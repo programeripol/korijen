@@ -1556,3 +1556,17 @@ html{background:#f5f4ef!important}
 .pn-okret:not(.okrenuto) .pn-nalicje{visibility:hidden;transition:transform .7s cubic-bezier(.4,.1,.2,1),visibility 0s .35s}
 @media(max-width:380px){.pn-nalicje{padding:20px 18px;gap:14px}.pn-nalicje p{font-size:1rem;line-height:1.5}}
 @media(prefers-reduced-motion:reduce){.pn-lice,.pn-nalicje{transition:none!important}}
+
+/* papirnati rub poput stare razglednice + lagano lebdenje */
+.pn-lice,.pn-nalicje{background:transparent!important;box-shadow:none!important;border-radius:0}
+.pn-lice::before,.pn-nalicje::before{content:"";position:absolute;inset:4px;background:#f3efe4;filter:url(#pn-rub);box-shadow:0 0 0 1px rgba(0,0,0,.06);z-index:0}
+.pn-lice::before{filter:url(#pn-rub) drop-shadow(0 6px 10px rgba(30,40,30,.28))}
+.pn-lice .pn-foto{position:absolute!important;inset:14px;width:auto;height:auto!important;aspect-ratio:auto!important;border-radius:2px!important;z-index:1}
+.pn-nalicje{padding:34px 30px!important}
+.pn-nalicje>*{position:relative;z-index:1}
+.pn-nalicje::before{background:#efe8d6}
+@keyframes pn-lebdi{0%,100%{transform:translateY(0) rotate(-.7deg)}33%{transform:translateY(-5px) rotate(.8deg)}66%{transform:translateY(2px) rotate(-.2deg)}}
+.pn-okret{animation:pn-lebdi 6.5s ease-in-out infinite;transform-origin:50% 60%}
+.pn-okret.okrenuto{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.pn-okret{animation:none}}
+@media(max-width:380px){.pn-nalicje{padding:26px 22px!important}}
