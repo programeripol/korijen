@@ -930,3 +930,17 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .pn-cta p{color:var(--tinta-meka)}
 .pn-cta .gumb{background:var(--zelena);color:#fff}
 .pn-cta .gumb:hover{background:var(--zelena-tamna)}
+
+/* naslovnica na mobitelu: kompaktnije */
+@media(max-width:859px){
+  .hero-tekst{padding:26px 22px 6px}
+  .hero-tekst .lead{margin-top:10px;font-size:16.5px;line-height:1.6}
+  .hero-tekst .lead .lead-vise{display:none}
+  .hero-tekst .redGumba{margin-top:22px}
+  .benefiti{margin:26px -6px 0}
+  .benefiti li{gap:8px}
+  .benefiti i{width:50px;height:50px}
+  .benefiti svg{width:28px;height:28px}
+  .benefiti span{font-size:12px;line-height:1.25}
+  .hero-tekst .oznaka{display:none}
+}
