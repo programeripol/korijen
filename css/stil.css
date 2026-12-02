@@ -910,3 +910,6 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .meni-naruci b{display:block;font-size:1.3rem;line-height:1.2}
 .meni-naruci small{display:block;margin-top:3px;font-size:.9rem;color:#cfe0d3;font-weight:600}
 .meni-naruci svg{flex:none;width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sh-znacke{gap:10px 18px;margin:20px 0}
+.sh-znacke li{display:flex;align-items:center;gap:10px;background:none;padding:0;border-radius:0;font-size:15px;color:var(--zelena-tamna)}
+.sh-znacke svg{width:34px;height:34px;flex:none;fill:none;stroke:var(--zelena);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
