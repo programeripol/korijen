@@ -1023,3 +1023,13 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko-raspored{margin-top:12px;gap:22px}
 .sh.sekcija h1{margin-bottom:0}
 .ko-natrag{color:var(--zelena-tamna);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+/* ručno crtane ikone (maske) */
+.ik{display:block;flex:none;width:28px;height:28px;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.kosarica-ik .ik{width:30px;height:30px}
+.sh-znacke .ik{width:30px;height:30px;color:var(--zelena)}
+.sh-obecanja .ik{width:30px;height:30px;color:var(--zelena)}
+.sh-obecanja i{width:48px;height:48px}
+.kosarica-ik .ik{width:36px;height:36px}
+.sh-znacke .ik{width:34px;height:34px}
+.sh-obecanja i{width:54px;height:54px}.sh-obecanja .ik{width:38px;height:38px}
