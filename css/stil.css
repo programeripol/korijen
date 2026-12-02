@@ -1414,3 +1414,5 @@ html{overflow-anchor:none}
 }
 #na-vrh{display:none!important}
 .pr-red.pr-spar{padding-left:0;padding-right:0}
+.rd-bez{display:grid;place-items:center;background:#e0e5dc;border-radius:28px;min-height:220px}
+.rc-pravi .rc-slika:has(>.rc-ik:only-child){display:grid;place-items:center;background:#e0e5dc}
