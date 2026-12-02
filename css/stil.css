@@ -1319,3 +1319,10 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-mail .ko2-kop{width:44px;height:44px;border-radius:50%;background:#e0e5dc!important}
 .mini-karta{height:340px}
 @media(min-width:860px){.mini-karta{height:420px}}
+/* kontakt 7: tri okrugle ikone, ispod adresa s ikonom za kopiranje */
+.ko2-dno{align-items:flex-start;gap:6px;padding-bottom:70px}
+.ko2-druztva{margin-bottom:10px}
+.ko2-mail{display:flex;align-items:center;gap:0}
+.ko2-mail .adresa{font-size:15px;font-weight:600;color:#4d6355}
+.ko2-mail .ko2-kop{width:44px;height:44px;background:transparent!important;border-radius:50%;margin-left:2px}
+.ko2-mail .ko2-kop svg{width:20px;height:20px;stroke:#4d6355}
