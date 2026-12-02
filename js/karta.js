@@ -3,9 +3,9 @@
   if(!D||!el||!window.L)return;
   document.getElementById('karta-ne').style.display='none';
   var map=L.map(el,{scrollWheelZoom:false}).setView([44.2,16.0],7);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{
-    maxZoom:18,subdomains:'abcd',
-    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+    maxZoom:19,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
   map.on('click',function(){map.scrollWheelZoom.enable()});
   map.on('mouseout',function(){map.scrollWheelZoom.disable()});
@@ -20,15 +20,22 @@
     var m=L.marker([p.lat,p.lng],{icon:icon,title:p.s+', '+p.m,keyboard:true}).bindPopup(html,{maxWidth:280,autoPanPadding:[24,24]});
     m._r=p.r;return m});
   map.addLayer(grupa);
+  var fq=document.getElementById('f-q');
+  function nz(t){return String(t||'').toLowerCase().replace(/đ/g,'d').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+  var blob=D.map(function(p){return nz(p.s+' '+p.m+' '+p.a+' '+p.g)});
   var fg=document.getElementById('f-grad'),ft=document.getElementById('f-trg'),fr=document.getElementById('f-reset');
-  function ok(i){var p=D[i];return (!fg.value||p.g===fg.value)&&(!ft.value||p.s===ft.value)}
+  function ok(i){var p=D[i];var q=nz(fq.value.trim());return (!fg.value||p.g===fg.value)&&(!ft.value||p.s===ft.value)&&(!q||blob[i].indexOf(q)>-1)}
   function show(){
     grupa.clearLayers();
     var vis=markers.filter(function(m,i){return ok(i)});
     grupa.addLayers(vis);
-    var f=!!(fg.value||ft.value);fr.hidden=!f;
-    document.getElementById('nema').hidden=vis.length>0;
+    var f=!!(fg.value||ft.value||fq.value.trim());fr.hidden=!f;
+    var q=nz(fq.value.trim());
+    var sparVis=!fg.value&&!ft.value&&(!q||'spar interspar'.indexOf(q)>-1||q.length&&'spar'.indexOf(q)===0);
+    document.getElementById('nema').hidden=vis.length>0||sparVis;
+    if(f&&q)document.getElementById('popis').open=true;
     document.querySelectorAll('.pr-red').forEach(function(c){
+      if(c.dataset.spar){c.hidden=!sparVis;return}
       var any=false;
       c.querySelectorAll('.mjesto').forEach(function(b){var o=ok(+b.dataset.i);var host=b.closest('li')||b;host.hidden=!o;if(o)any=true});
       c.hidden=!any;
@@ -38,10 +45,11 @@
     if(vis.length===1||bb.getSouthWest().equals(bb.getNorthEast()))map.setView(bb.getCenter(),f?12:11);else map.fitBounds(bb,{padding:[40,40],maxZoom:12});
   }
   [fg,ft].forEach(function(s){s.addEventListener('change',show)});
-  fr.addEventListener('click',function(){fg.value='';ft.value='';show()});
+  fq.addEventListener('input',show);
+  fr.addEventListener('click',function(){fg.value='';ft.value='';fq.value='';show()});
   document.getElementById('prodavci').addEventListener('click',function(e){
     var b=e.target.closest('.mjesto');if(!b)return;var m=markers[+b.dataset.i];if(!m)return;
-    if(!ok(+b.dataset.i)){fg.value='';ft.value='';show()}
+    if(!ok(+b.dataset.i)){fg.value='';ft.value='';fq.value='';show()}
     document.querySelector('.karta-okvir').scrollIntoView({behavior:'smooth',block:'center'});
     setTimeout(function(){grupa.zoomToShowLayer(m,function(){m.openPopup()})},350);
   });
