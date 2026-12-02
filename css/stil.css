@@ -635,3 +635,6 @@ html.meni-otv{overflow:hidden}
 .nema[hidden]{display:none}
 .pr-adrese li[hidden],.mjesto[hidden]{display:none}
 @media (min-width:700px){.filtri{grid-template-columns:1fr 1fr auto;align-items:end}.filtri-reset{align-self:end;height:52px}}
+:root{--tabbar:0px}
+body{padding-bottom:0}
+.tabbar{display:none!important}
