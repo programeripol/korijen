@@ -1132,3 +1132,11 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 @media(hover:hover){
 .meni-linkovi a:hover{background:#e2ede4}
 }
+
+/* karta: boje iz palete */
+.leaflet-container a,.leaflet-popup-content a{color:#2b5c3e}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#f5f4ef;color:#2b5c3e}
+.leaflet-bar a{background:#f5f4ef;color:#2b5c3e;border-color:#d7e4da}
+.leaflet-bar a:hover{background:#e2ede4}
+.leaflet-control-attribution{background:rgba(245,244,239,.85)!important;color:#4d6355}
+.leaflet-control-attribution a{color:#2b5c3e}
