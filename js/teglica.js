@@ -121,16 +121,19 @@ var clamp=function(v){return Math.max(0,Math.min(1,v))};
 var smooth=function(v){var t=clamp(v);return t*t*(3-2*t)};
 var interval=function(v,s,e){return smooth((v-s)/(e-s))};
 var framePending=false,progress=0,S=1;
+var TG_KF=window.TG_KF||[];
+function kfOffset(r){var k=window.TG_KF||TG_KF;if(!k.length)return 0;if(r<=k[0][0])return k[0][1];for(var i=1;i<k.length;i++){if(r<=k[i][0]){var a=k[i-1],b=k[i],t=(r-a[0])/(b[0]-a[0]);t=t*t*(3-2*t);return a[1]+(b[1]-a[1])*t}}return k[k.length-1][1]}
+window.TG_RENDER=function(){schedule()};
 function headerH(){var h=document.querySelector(".zaglavlje");return h?h.getBoundingClientRect().height:0}
 function render(){
 framePending=false;
 var rect=story.getBoundingClientRect();
 var travel=story.offsetHeight-sticky.offsetHeight;
-var raw=reducedMotion.matches?1:clamp((headerH()-rect.top)/travel);
+var raw=window.TG_RAW!=null?window.TG_RAW:(reducedMotion.matches?1:clamp((headerH()-rect.top)/travel));
 progress=reducedMotion.matches?.4:clamp((raw-.03)/1.18);
 var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.55)/.145);
 var drop=0;
-scene.style.transform="translate(-50%, calc(-50% + 50px - "+(sticky.offsetHeight*.23*(1-drop))+"px)) scale("+S+")";
+scene.style.transform="translate(-50%, calc(-50% + 50px - "+(sticky.offsetHeight*.23*(1-drop))+"px + "+kfOffset(raw)+"px)) scale("+S+")";
 jar.style.clipPath="inset("+(60*(1-interval(lidPhase,.18,.205)))+"px 0 0)";
 var unscrew=interval(lidPhase,0,.18);
 var lift=1-Math.pow(1-clamp((lidPhase-.18)/.14),2);
