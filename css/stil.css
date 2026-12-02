@@ -5,7 +5,7 @@
   --narancasta:#f28c0f;
   --narancasta-tamna:#d97700;
   --akcent-tekst:#a65300;   /* naranča za tekst na papiru, kontrast 5:1 */
-  --ploha:#c45f00;          /* naranča za pune plohe s bijelim tekstom, kontrast 4.8:1 */
+  --ploha:#a65300;          /* naranča za pune plohe s bijelim tekstom, kontrast 4.8:1 */
   --papir:#fff8ec;
   --papir-tamni:#f6ead2;
   --kartica:#ffffff;
@@ -82,7 +82,7 @@ p{margin-top:12px;text-wrap:pretty}
 .kartica.narancasta{background:var(--ploha);border-color:var(--ploha);padding-bottom:22px}
 .kartica.narancasta h3{color:#fff}
 .kartica.narancasta li{color:#fff;border-top-color:rgba(255,255,255,.45)}
-.kartica.narancasta li::before{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c45f00' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+.kartica.narancasta li::before{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a65300' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
 .kad{font-family:var(--display);font-size:30px;text-align:center;margin-top:14px;color:#fff;line-height:1.3}
 
 /* galerija */
@@ -161,7 +161,7 @@ p{margin-top:12px;text-wrap:pretty}
 .pn-stup h3{font-family:var(--tekst);font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#a9c0ae;margin-bottom:6px}
 .pn-stup ul{list-style:none}
 .pn-stup a{display:inline-block;padding:9px 0;text-decoration:none;font-weight:600;font-size:16px;border-bottom:1.5px solid transparent}
-.pn-stup a:hover{border-bottom-color:#ffb454}
+.pn-stup a:hover{border-bottom-color:#f28c0f}
 .pn-kontakt{grid-column:1/-1}
 .pn-donji{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:grid;gap:16px;font-size:14px;color:#b9c6bb}
 .pn-donji .izradio{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -169,7 +169,7 @@ p{margin-top:12px;text-wrap:pretty}
 .pn-donji .izradio img{height:22px;width:auto}
 .pn-vrh{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;text-decoration:none;min-height:44px}
 .pn-vrh svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.pn-vrh:hover{color:#ffb454}
+.pn-vrh:hover{color:#f28c0f}
 
 /* donja traka (mobitel) */
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(var(--tabbar) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid var(--linija)}
