@@ -691,3 +691,4 @@ input:focus,input:focus-visible,select:focus,select:focus-visible,textarea:focus
 .leaflet-popup-content-wrapper{border-radius:10px}
 .leaflet-popup-tip{border-radius:2px}
 .karta-ne{border:0}
+.sug li em{color:var(--zelena);opacity:.7}

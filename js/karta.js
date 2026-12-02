@@ -49,27 +49,35 @@
   var sug=document.getElementById('f-sug'),items=[],act=-1;
   var uni={};
   D.forEach(function(p){
-    uni['g|'+p.g]={t:'Grad',l:p.g,k:'g',v:p.g};
-    uni['s|'+p.s]={t:'Trgovina',l:p.s,k:'s',v:p.s};
-    if(p.a)uni['a|'+p.a]={t:'Adresa',l:p.a,k:'a',v:p.a,s:p.s};
+    uni['g|'+p.g]={t:'Grad',l:p.g,sub:'Sve trgovine u gradu',k:'g',v:p.g};
+    uni['s|'+p.s]={t:'Trgovina',l:p.s,sub:'Sve lokacije',k:'s',v:p.s};
   });
-  var all=Object.keys(uni).map(function(k){var u=uni[k];u.n=nz(u.l+' '+(u.s||''));return u});
+  var heads=Object.keys(uni).map(function(k){var u=uni[k];u.n=nz(u.l);return u});
+  var locs=D.map(function(p,i){return {t:'Dućan',l:p.s,sub:(p.a||p.m),k:'l',i:i,n:nz(p.s+' '+p.m+' '+p.a+' '+p.g)}});
+  var spar={t:'Lanac',l:'Spar i Interspar',sub:'Većina centara u Hrvatskoj',k:'p',n:'spar interspar'};
+  var all=heads.concat([spar]).concat(locs);
   function close(){sug.hidden=true;fq.setAttribute('aria-expanded','false');act=-1}
   function draw(){
     var q=nz(fq.value.trim());
     if(!q){close();return}
-    items=all.filter(function(u){return u.n.indexOf(q)>-1}).sort(function(a,b){
-      var A=a.n.indexOf(q)===0?0:1,B=b.n.indexOf(q)===0?0:1;return A-B||(a.t<b.t?-1:1)}).slice(0,8);
+    var rank={g:0,s:1,p:2,l:3};
+    items=all.filter(function(u){return u.n.indexOf(q)>-1}).sort(function(x,y){
+      var A=x.n.indexOf(q)===0?0:1,B=y.n.indexOf(q)===0?0:1;
+      return (rank[x.k]-rank[y.k])||(A-B)||(x.l<y.l?-1:x.l>y.l?1:0)}).slice(0,12);
     if(!items.length){close();return}
-    sug.innerHTML=items.map(function(u,i){return '<li role="option" id="sug'+i+'" data-i="'+i+'"><span>'+esc(u.l)+(u.s?'<small>'+esc(u.s)+'</small>':'')+'</span><em>'+u.t+'</em></li>'}).join('');
+    sug.innerHTML=items.map(function(u,i){return '<li role="option" id="sug'+i+'" data-i="'+i+'"><span>'+esc(u.l)+(u.sub?'<small>'+esc(u.sub)+'</small>':'')+'</span><em>'+u.t+'</em></li>'}).join('');
     sug.hidden=false;fq.setAttribute('aria-expanded','true');act=-1;
   }
   function pick(i){
     var u=items[i];if(!u)return;
-    if(u.k==='g'){fg.value=u.v;fq.value=''}
-    else if(u.k==='s'){ft.value=u.v;fq.value=''}
-    else{fq.value=u.v}
+    if(u.k==='g'){fg.value=u.v;ft.value='';fq.value=''}
+    else if(u.k==='s'){ft.value=u.v;fg.value='';fq.value=''}
+    else if(u.k==='p'){fg.value='';ft.value='';fq.value='spar';document.getElementById('popis').open=true}
+    else{var p=D[u.i];fg.value=p.g;ft.value=p.s;fq.value=''}
     close();show();
+    if(u.k==='l'){var m=markers[u.i];
+      document.querySelector('.karta-okvir').scrollIntoView({behavior:'smooth',block:'center'});
+      setTimeout(function(){grupa.zoomToShowLayer(m,function(){m.openPopup()})},450)}
   }
   function mark(){[].forEach.call(sug.children,function(li,i){li.classList.toggle('akt',i===act)});
     if(act>-1)fq.setAttribute('aria-activedescendant','sug'+act);else fq.removeAttribute('aria-activedescendant')}
