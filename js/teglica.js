@@ -101,7 +101,7 @@ Object.assign(topFace.style,{position:"absolute",width:"464.31px",height:"232.16
 story.querySelector("#tg-lid-top3d").append(topFace);
 var innerFace=new Image();
 innerFace.src=lidTexture;innerFace.alt="";
-Object.assign(innerFace.style,{position:"absolute",width:"200%",height:"100%",left:"-100%",top:"0",maxWidth:"none"});
+Object.assign(innerFace.style,{position:"absolute",width:"219%",height:"114.2%",left:"-114.2%",top:"-4.9%",maxWidth:"none"});
 story.querySelector("#tg-lid-bottom3d").append(innerFace);
 var originalLabel=new Image();
 originalLabel.src=jarSrc;originalLabel.alt="Korijen";

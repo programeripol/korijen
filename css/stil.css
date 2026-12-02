@@ -1486,3 +1486,5 @@ html{overflow-anchor:none}
 .pn-gore svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .podnozje a.pn-gore{color:#2b5c3e!important;opacity:1!important}
 .pn-gore svg{stroke:#2b5c3e!important}
+.tg .lid-bottom3d{background:#141514!important}
+.tg .lid-bottom3d::after{display:none!important}
