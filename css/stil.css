@@ -786,3 +786,6 @@ h1,h2,h3,h4{color:var(--zelena-tamna)}
 .vz-sto h3,.vz-kad h3,.vz-kad p,.pn-cta h2{color:#fff}
 .pn-donji h3,.podnozje h3{color:#fff}
 body{color:var(--tinta)}
+
+/* pinovi i klasteri: tamnozelena kao ostatak weba */
+.pin,.klaster{background:var(--zelena-tamna)}
