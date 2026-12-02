@@ -1199,7 +1199,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 /* animacija: što je u teglici */
 .tg{background:#f5f4ef;color:#2b5c3e}
 .tg *{box-sizing:border-box}
-.tg-story{height:340svh;position:relative}
+.tg-story{height:420svh;position:relative}
 .tg-sticky{height:calc(100svh - var(--zaglavlje));position:sticky;top:var(--zaglavlje);overflow:hidden;display:flex;flex-direction:column;align-items:center}
 .tg-tekst{position:absolute;left:0;right:0;top:0;z-index:5;padding-top:44px}
 @media(min-width:860px){.tg-tekst{padding-top:104px}}

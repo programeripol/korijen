@@ -126,9 +126,10 @@ function render(){
 framePending=false;
 var rect=story.getBoundingClientRect();
 var travel=story.offsetHeight-sticky.offsetHeight;
-progress=reducedMotion.matches?.62:clamp((headerH()-rect.top)/travel);
+var raw=reducedMotion.matches?1:clamp((headerH()-rect.top)/travel);
+progress=reducedMotion.matches?.62:clamp((raw-.12)/.88);
 var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.85)/.145);
-var drop=interval(progress,0,.1);
+var drop=interval(raw,.0,.12);
 scene.style.transform="translate(-50%, calc(-50% + 50px - "+(sticky.offsetHeight*.2*(1-drop))+"px)) scale("+S+")";
 jar.style.clipPath="inset("+(48*(1-interval(lidPhase,.18,.205)))+"px 0 0)";
 var unscrew=interval(lidPhase,.06,.18);
