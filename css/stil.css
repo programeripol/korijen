@@ -1181,3 +1181,11 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .meni-dno{padding-left:20px}
 .meni-naruci .meni-tegl{mix-blend-mode:multiply}
 .meni-dno{padding-left:0}
+/* završni poziv: dio zelenog podnožja */
+.podnozje .pn-cta{background:#2b5c3e;border-bottom:1px solid rgba(245,244,239,.18)}
+.podnozje .pn-cta h2{color:#f5f4ef}
+.podnozje .pn-cta p{color:rgba(245,244,239,.85)}
+.podnozje .pn-cta .gumb{background:#f5f4ef;color:#2b5c3e}
+.podnozje .pn-cta .gumb:hover{background:#e0e5dc}
+.pn-cta .drzac{padding-top:44px;padding-bottom:44px}
+@media(max-width:859px){.pn-cta .drzac{display:flex;flex-direction:column;align-items:stretch;gap:22px}.pn-cta .gumb{width:100%;justify-content:center}.pn-cta h2{margin-bottom:10px}}
