@@ -1385,3 +1385,19 @@ html{overflow-anchor:none}
 #gdje-kupiti{padding-top:0}
 .pr-gumb.pr-krug{background:#2b5c3e;color:#fff}
 .pr-gumb.pr-krug:hover{background:#244d34}
+/* ujednačeni razmaci (mobitel): sekcije 56, naslov-uvod 16, uvod-sadržaj 28, sadržaj-gumb 24 */
+@media(max-width:859px){
+  .sekcija{padding-top:28px;padding-bottom:28px}
+  main>.sekcija:first-child,main>.sekcija.sh:first-child{padding-top:44px}
+  main>.sekcija:last-child{padding-bottom:72px}
+  .ko2{padding-bottom:72px}
+  .sekcija h2,.sekcija h1{margin-bottom:0}
+  .sekcija .uvod{margin-top:16px;margin-bottom:0}
+  .sekcija .uvod+*:not(.trg-web):not(.ko2-izravno){margin-top:28px}
+  .sekcija .redGumba,#gdje-kupiti .redGumba{margin-top:24px}
+  .kupi-naslov{margin:48px 0 18px}
+}
+#gdje-kupiti{padding-top:0}
+@media(max-width:859px){
+  .sekcija .uvod+.redGumba:has(>.gumb.insta),.sekcija .redGumba:has(>.gumb.insta),main .redGumba:has(>.gumb.insta){margin-top:52px!important}
+}
