@@ -1310,3 +1310,12 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-mail,.ko2-druztva a{background:#e0e5dc;border-color:transparent}
 .ko2-mail .ko2-kop{background:transparent}
 .ko2-druztva a:active,.ko2-mail .ko2-kop:active{background:#d3dacf}
+/* kontakt 6: okrugle ikone, e-pošta kao tekst */
+.ko2-dno{display:flex!important;flex-direction:column;align-items:flex-start;gap:16px;margin-top:28px;padding-bottom:70px}
+.ko2-druztva{display:flex!important;gap:12px}
+.ko2-druztva a{width:48px;height:48px;border-radius:50%;background:#e0e5dc;border:0;display:grid;place-items:center;box-sizing:border-box}
+.ko2-mail{background:transparent!important;border:0!important;height:auto;padding:0;width:auto;gap:6px}
+.ko2-mail .adresa{font-size:16px}
+.ko2-mail .ko2-kop{width:44px;height:44px;border-radius:50%;background:#e0e5dc!important}
+.mini-karta{height:340px}
+@media(min-width:860px){.mini-karta{height:420px}}
