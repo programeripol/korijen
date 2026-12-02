@@ -1276,3 +1276,12 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-kop svg{width:20px;height:20px;fill:none;stroke:#2b5c3e;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ko2-tekst .adresa{font-size:15px}
 .ko2-kartica:first-child .ko2-ikona{display:none}.ko2-kartica:first-child{padding-left:20px}
+/* kontakt 3: forma pa ikone */
+.ko2 .ko2-forma{margin-top:4px}
+.ko2-dno{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:34px;padding-top:24px;border-top:1.5px solid #e0e5dc;flex-wrap:wrap}
+.ko2-mail{display:flex;align-items:center;gap:8px;min-width:0}
+.ko2-mail .adresa{font-size:15px;font-weight:700;color:#2b5c3e;text-decoration:none}
+.ko2-mail .ko2-kop{background:#e0e5dc}
+.ko2-druztva{display:flex;gap:10px}
+.ko2-druztva .ko2-ikona{width:44px;height:44px;border-radius:50%;background:#e0e5dc;display:grid;place-items:center}
+.ko2-druztva .fb svg{fill:#2b5c3e;stroke:none}
