@@ -1100,17 +1100,3 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .shop-traka{border-bottom:1px solid #d7e4da}
 .meni-linkovi a[aria-current]{box-shadow:inset 0 0 0 1px #d7e4da}
 .sh-obecanja li+li{border-top-color:#d7e4da}
-
-/* podnožje: svijetlo, kao ostatak stranice */
-.podnozje{background:#f5f4ef;color:var(--tinta-meka);border-top:1px solid #d7e4da}
-.pn-brend p,.pn-donji,.pn-prodavatelj,.pn-pravno a{color:var(--tinta-meka)}
-.pn-stup h3,.pn-donji h3,.podnozje h3{color:#2b5c3e}
-.pn-stup a,.podnozje a{color:#2b5c3e}
-.pn-pravno a:hover{color:#2b5c3e}
-.pn-drustvene a{border-color:#d7e4da;color:#2b5c3e}
-.pn-drustvene a:hover{background:#2b5c3e;border-color:#2b5c3e;color:#fff}
-.pn-donji{border-top-color:#d7e4da}
-.pn-vrh{color:#2b5c3e}
-.pn-donji .izradio img{filter:none;opacity:1}
-.pn-donji .izradio a{background:transparent}
-.pn-cta{border-bottom:1px solid #d7e4da}
