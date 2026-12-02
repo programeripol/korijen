@@ -1039,3 +1039,4 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .hamb .ikn{width:30px;height:30px;color:var(--zelena)}
 .hamb-x .ikn{width:26px;height:26px;color:var(--zelena)}
 .kosarica-ik .ikn{width:34px;height:34px;color:var(--zelena-tamna)}
+.kosarica-ik{color:var(--zelena)}.kosarica-ik .ikn{color:var(--zelena)}
