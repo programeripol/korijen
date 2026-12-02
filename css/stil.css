@@ -1098,37 +1098,37 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .podnozje{background:#2b5c3e}
 
 /* svijetlozelena pozadina vraćena */
-.benefiti i{background:#f4f7f3}
-.karta-okvir{background:#f4f7f3}
-.vz-zasto .vz-br{background:#f4f7f3}
-.vz-kako{background:#f4f7f3}
-.rc-uskoro .rc-slika{background:#f4f7f3}
-.rd-meta li{background:#f4f7f3}
-.popis summary em{background:#f4f7f3}
-.sug li:hover,.sug li.akt{background:#f4f7f3}
-.lista-glava em{background:#f4f7f3}
-.pr-ik{background:#f4f7f3}
-.pr-ikona{background:#f4f7f3}
-.pr-ikona:hover{background:#f4f7f3}
-.pr-spar{background:#f4f7f3;border-color:#f4f7f3}
-.na-vrh:hover{background:#f4f7f3}
-.bilj,.nema{background:#f4f7f3}
-.pr-spar{background:#f4f7f3}
-.shop-traka{background:#f4f7f3}
-.sh-znacke li{background:#f4f7f3}
-.sh-min{background:#f4f7f3}
-.kol button:hover{background:#f4f7f3}
-.ko-ukloni:hover{background:#f4f7f3}
-.opc:has(input:checked){background:#f4f7f3}
-.meni-linkovi a[aria-current]{background:#f4f7f3}
-.sh-kart{background:#f4f7f3}
-.sh-obecanja{background:#f4f7f3}
-.sh-obecanja li+li{border-top:1px solid #f4f7f3}
-.meni-linkovi a[aria-current]:focus-visible{background:#f4f7f3}
-.sekcija.pozadina{background:#f4f7f3}
-.galerija a{background:#f4f7f3}
-.meni-linkovi a[aria-current]:active{background:#f4f7f3}
+.benefiti i{background:#e2ede4}
+.karta-okvir{background:#e2ede4}
+.vz-zasto .vz-br{background:#e2ede4}
+.vz-kako{background:#e2ede4}
+.rc-uskoro .rc-slika{background:#e2ede4}
+.rd-meta li{background:#e2ede4}
+.popis summary em{background:#e2ede4}
+.sug li:hover,.sug li.akt{background:#e2ede4}
+.lista-glava em{background:#e2ede4}
+.pr-ik{background:#e2ede4}
+.pr-ikona{background:#e2ede4}
+.pr-ikona:hover{background:#e2ede4}
+.pr-spar{background:#e2ede4;border-color:#e2ede4}
+.na-vrh:hover{background:#e2ede4}
+.bilj,.nema{background:#e2ede4}
+.pr-spar{background:#e2ede4}
+.shop-traka{background:#e2ede4}
+.sh-znacke li{background:#e2ede4}
+.sh-min{background:#e2ede4}
+.kol button:hover{background:#e2ede4}
+.ko-ukloni:hover{background:#e2ede4}
+.opc:has(input:checked){background:#e2ede4}
+.meni-linkovi a[aria-current]{background:#e2ede4}
+.sh-kart{background:#e2ede4}
+.sh-obecanja{background:#e2ede4}
+.sh-obecanja li+li{border-top:1px solid #e2ede4}
+.meni-linkovi a[aria-current]:focus-visible{background:#e2ede4}
+.sekcija.pozadina{background:#e2ede4}
+.galerija a{background:#e2ede4}
+.meni-linkovi a[aria-current]:active{background:#e2ede4}
 
 @media(hover:hover){
-.meni-linkovi a:hover{background:#f4f7f3}
+.meni-linkovi a:hover{background:#e2ede4}
 }
