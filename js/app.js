@@ -93,7 +93,7 @@
     var a=document.createElement('a');
     a.href='mailto:'+adr+'?subject='+encodeURIComponent('Poruka s weba Korijen')+'&body='+encodeURIComponent(tijelo);
     document.body.appendChild(a);a.click();a.remove();
-    javi.textContent='Otvorili smo tvoju e-poštu s pripremljenom porukom. Pritisni Pošalji u njoj. Ako se ništa ne otvori, kopiraj adresu i piši nam izravno.';
+    javi.textContent='Otvorila se tvoja e-pošta s pripremljenom porukom. Samo pritisni Pošalji u njoj. Ako se ništa ne otvori, kopiraj adresu ispod i piši nam izravno.';
   });
 })();
 
