@@ -2,16 +2,12 @@
   /* hero galerija */
   var sl=document.getElementById('slajder');
   if(sl){
-    var mini=document.getElementById('mini'),br=document.getElementById('brojac'),n=sl.children.length,tr=0;
-    var tipke=mini?mini.querySelectorAll('button'):[];
+    var seg=document.getElementById('segmenti'),n=sl.children.length,tr=0;
+    var tipke=seg?seg.querySelectorAll('button'):[];
     function ide(i){i=(i+n)%n;sl.scrollTo({left:i*sl.clientWidth,behavior:'smooth'})}
     function oznaci(){
       tr=Math.round(sl.scrollLeft/sl.clientWidth);
-      if(br)br.textContent=(tr+1)+' / '+n;
-      [].forEach.call(tipke,function(b,i){
-        var on=i===tr; b.setAttribute('aria-current',on?'true':'false');
-        if(on&&mini){var l=b.offsetLeft-(mini.clientWidth-b.offsetWidth)/2;mini.scrollTo({left:l,behavior:'smooth'})}
-      });
+      [].forEach.call(tipke,function(b,i){b.setAttribute('aria-current',i===tr?'true':'false')});
     }
     [].forEach.call(tipke,function(b,i){b.addEventListener('click',function(){ide(i)})});
     sl.addEventListener('scroll',function(){window.clearTimeout(sl._t);sl._t=window.setTimeout(oznaci,60)});
