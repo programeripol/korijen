@@ -1007,3 +1007,4 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .meni-dno{padding-top:24px}
 .meni-dno a{font-size:.9rem;padding:9px 16px}
 .sh-obecanja li+li{border-top:0}
+.sh-cijena{margin:0 0 12px;gap:10px}.sh-cijena b{font-size:22px}.sh-cijena span{font-size:13px}
