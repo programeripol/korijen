@@ -1416,3 +1416,36 @@ html{overflow-anchor:none}
 .pr-red.pr-spar{padding-left:0;padding-right:0}
 .rd-bez{display:grid;place-items:center;background:#e0e5dc;border-radius:28px;min-height:220px}
 .rc-pravi .rc-slika:has(>.rc-ik:only-child){display:grid;place-items:center;background:#e0e5dc}
+/* O nama: moderniji raspored bez kutija */
+.potpis{height:40px!important;width:auto;margin-top:6px}
+@media(max-width:859px){
+  .pismo{background:none!important;border:0!important;border-radius:0!important;padding:0!important;box-shadow:none!important}
+  .pismo h2{font-size:2rem;line-height:1.15;margin-bottom:0}
+  .pismo h2+p{font-size:1.12rem;line-height:1.65;margin-top:20px}
+  .pismo p{margin-top:22px;line-height:1.7}
+  .foto{transform:none!important;border:0!important;box-shadow:none!important;border-radius:24px;margin:34px 0 10px}
+  .foto img{aspect-ratio:4/3}
+  .prica{gap:0}
+  /* put: vremenska crta umjesto kartica */
+  .put{gap:0;margin-top:32px;position:relative}
+  .put li{background:none!important;border:0!important;border-radius:0!important;padding:0 0 34px 28px!important;position:relative;border-left:2px solid #c9d1c6!important;margin-left:6px}
+  .put li:last-child{padding-bottom:0!important;border-left-color:transparent!important}
+  .put li::before{content:"";position:absolute;left:-8px;top:2px;width:14px;height:14px;border-radius:50%;background:#2b5c3e;box-shadow:0 0 0 4px #f5f4ef}
+  .put li b{font-size:1.25rem;color:#2b5c3e!important;margin-bottom:6px}
+  /* mediji: popis s tankim crtama */
+  .mediji{gap:0}
+  .kupi-red,.mediji a.kupi-red{background:none!important;border:0!important;border-radius:0!important;border-top:1px solid #d6dcd3!important;padding:20px 0!important}
+  .mediji a.kupi-red:last-child{border-bottom:1px solid #d6dcd3!important}
+  .mediji a.kupi-red b{text-decoration:none;font-size:1.05rem}
+}
+@media(min-width:860px){
+  .pismo{background:none!important;border:0!important;padding-left:0!important}
+  .kupi-red,.mediji a.kupi-red{background:none!important;border:0!important;border-top:1px solid #d6dcd3!important;border-radius:0!important;padding-left:0!important}
+}
+/* trgovine: veći razmaci */
+@media(max-width:859px){
+  .pr-red.pr-spar{margin-bottom:12px}
+  #trg-lista>.pr-spar+.pr-red:not(.pr-spar),.pr-spar+.pr-red:not(.pr-spar){margin-top:44px!important}
+  .pr-red.pr-spar+.pr-red.pr-spar{margin-top:20px}
+}
+@media(max-width:859px){#o-nama{padding-bottom:44px}.pismo>.potpis{display:block;margin-top:10px}}
