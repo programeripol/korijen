@@ -6,11 +6,11 @@
     var tipke=seg?seg.querySelectorAll('button'):[];
     function ide(i){i=(i+n)%n;sl.scrollTo({left:i*sl.clientWidth,behavior:'smooth'})}
     function oznaci(){
-      tr=Math.round(sl.scrollLeft/sl.clientWidth);
+      var t2=Math.round(sl.scrollLeft/sl.clientWidth);if(t2===tr&&sl._o)return;tr=t2;sl._o=1;
       [].forEach.call(tipke,function(b,i){b.setAttribute('aria-current',i===tr?'true':'false')});
     }
     [].forEach.call(tipke,function(b,i){b.addEventListener('click',function(){ide(i)})});
-    sl.addEventListener('scroll',function(){window.clearTimeout(sl._t);sl._t=window.setTimeout(oznaci,60)});
+    var raf=0;sl.addEventListener('scroll',function(){if(raf)return;raf=window.requestAnimationFrame(function(){raf=0;oznaci()})},{passive:true});
     var p=document.getElementById('sPrije'),q=document.getElementById('sPoslije');
     if(p)p.onclick=function(){ide(tr-1)}; if(q)q.onclick=function(){ide(tr+1)};
     sl.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')ide(tr-1);if(e.key==='ArrowRight')ide(tr+1)});

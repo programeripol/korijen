@@ -1090,3 +1090,5 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .hamb:focus:not(:hover){background:transparent}
 @media(hover:hover){.hamb:hover{background:rgba(43,92,62,.08)}}
 @media(hover:none){.hamb:hover,.hamb-x:hover{background:transparent}}
+
+.segmenti{transform:translateZ(0);will-change:transform}
