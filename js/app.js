@@ -179,3 +179,7 @@
   }
   window.addEventListener('scroll',function(){if(!cekaj){cekaj=true;requestAnimationFrame(a)}},{passive:true});
 })();
+
+(function(){var o=document.getElementById('pn-okret');if(!o)return;var l=o.querySelector('.pn-lice');
+function t(v){o.classList.toggle('okrenuto',v);l.setAttribute('aria-expanded',v)}
+l.addEventListener('click',function(){t(true)});o.querySelector('.pn-nazad').addEventListener('click',function(){t(false)});})();
