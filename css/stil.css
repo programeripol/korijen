@@ -1303,3 +1303,10 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .ko2-druztva a:active,.ko2-mail .ko2-kop:active{background:#e0e5dc}
 .ko2-dno{display:grid!important}.ko2-mail{width:100%;box-sizing:border-box}.ko2-forma input:focus,.ko2-forma textarea:focus{border-color:#2b5c3e!important;border-width:2px}
 .ko2-dno{grid-template-columns:minmax(0,1fr);justify-content:stretch!important}.ko2 .javi:empty{display:none}.ko2 .javi{margin:12px 0 0}.ko2-dno{margin-top:24px}
+/* kontakt 5: svijetlozelena polja, rub tek kod tipkanja */
+.ko2-forma input,.ko2-forma textarea{background:#e0e5dc;border:1.5px solid transparent}
+.ko2-forma input::placeholder,.ko2-forma textarea::placeholder{color:#6b7a6f}
+.ko2-forma input:focus,.ko2-forma textarea:focus{border-color:#2b5c3e!important;border-width:1.5px!important;background:#e0e5dc}
+.ko2-mail,.ko2-druztva a{background:#e0e5dc;border-color:transparent}
+.ko2-mail .ko2-kop{background:transparent}
+.ko2-druztva a:active,.ko2-mail .ko2-kop:active{background:#d3dacf}
