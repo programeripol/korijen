@@ -250,6 +250,16 @@ p{margin-top:12px;text-wrap:pretty}
 .kupi-red span{color:var(--tinta-meka);font-size:.95rem}
 .kupi-red ul{margin:6px 0 0;padding-left:18px;color:var(--tinta-meka);font-size:.95rem;display:grid;gap:4px}
 @media(min-width:700px){.kupi{grid-template-columns:1fr 1fr}.kupi-red.siroki{grid-column:1/-1}.kupi-red ul{grid-template-columns:1fr 1fr;column-gap:28px}}
+
+.put{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;text-align:left}
+.put li{background:var(--kartica);border:1.5px solid var(--linija);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.put li b{color:var(--narancasta-tamna);font-size:1.05rem}
+.put li span{color:var(--tinta-meka);font-size:.97rem;line-height:1.5}
+.put .startaj{width:150px;height:auto;margin-top:8px;border-radius:8px}
+.mediji{display:grid;gap:10px}
+.mediji a.kupi-red{text-decoration:none;color:inherit}
+.mediji a.kupi-red b{text-decoration:underline;text-underline-offset:3px}
+@media(min-width:700px){.put{grid-template-columns:1fr 1fr}.mediji{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -292,7 +302,8 @@ p{margin-top:12px;text-wrap:pretty}
           <div class="slajd puni"><img src="img/staklenka-zlica.webp" alt="Korijen na žlici iznad otvorene staklenke, uz peršin i papriku" width="720" height="506" loading="lazy"></div>
           <div class="slajd puni"><img src="img/staklenka-kosara.webp" alt="Staklenka Korijena ispred košare s povrćem" width="720" height="506" loading="lazy"></div>
           <div class="slajd puni"><img src="img/korijen-piramida.webp" alt="Piramida teglica Korijena među svježim povrćem" width="1000" height="646" loading="lazy"></div>
-          <div class="slajd puni"><img src="img/tina-vaga.webp" alt="Autorica Korijena u kuhinji uz vagu, svježe povrće i teglice" width="900" height="1040" loading="lazy" style="object-position:50% 22%"></div>
+          <div class="slajd puni"><img src="img/tina-vaga.webp" alt="Tina Popović u kuhinji uz vagu, svježe povrće i teglice Korijena" width="900" height="1040" loading="lazy" style="object-position:50% 22%"></div>
+          <div class="slajd puni"><img src="img/korijen-rezanje.webp" alt="Rezanje mrkve i peršina uz teglicu Korijena" width="1000" height="997" loading="lazy" style="object-position:50% 62%"></div>
         </div>
         <button class="strelica l" id="sPrije" type="button" aria-label="Prethodna slika"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="strelica d" id="sPoslije" type="button" aria-label="Sljedeća slika"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -397,6 +408,26 @@ p{margin-top:12px;text-wrap:pretty}
       </div>
     </div>
   </section>
+
+  <section class="sekcija" id="put" aria-labelledby="put-naslov">
+    <div class="drzac">
+      <h2 id="put-naslov">Put jedne teglice, od bakine kuhinje do police</h2>
+      <p class="uvod">Korijen je hrvatski povrtni dodatak jelima koji skraćuje pripremu obroka i daje punoću okusa, bez bojila, konzervansa i pojačivača okusa. Bez glutena je, pa ga mogu jesti i osobe s intolerancijom na gluten, a veganski je certificiran (certifikat Prijatelji životinja).</p>
+      <ol class="put">
+        <li><b>Hobi</b><span>Receptura stara preko 20 godina, naslijeđena od bake. Baka je Tini bila vječna inspiracija, ljubav i podrška, pa je Korijen nastao kao uspomena na nju. Što je počelo kao hobi, postalo je način života.</span></li>
+        <li><b>2020.</b><span>Bez velikih očekivanja napravljeno je 30 teglica. Nakon mini digitalnog marketinga rasprodane su u jednom danu. Tina Popović, diplomirana ekonomistica, u slobodno vrijeme istraživala je tržište začina i dodataka jelima i zaključila da ljudima fali zdravija alternativa.</span></li>
+        <li><b>Prvi dućani</b><span>Interes je rastao, pa je sva ušteđevina otišla u opremanje manjeg proizvodnog pogona. Prve male trgovine koje su prepoznale Korijen: Veronika delikatese, Mrkvica, Friškoteka, Bio Ragusa i Mesnica Kanurić.</span></li>
+        <li><b>2022.</b><span>Kroz projekt Startaj Hrvatska Korijen je kao jedan od 8 finalista 3. sezone došao na police u više od 60 Spar i Interspar trgovina.</span><img class="startaj" src="img/startaj-hrvatska.webp" alt="Startaj Hrvatska" width="678" height="380" loading="lazy"></li>
+      </ol>
+      <h3 class="kupi-naslov">Iz medija</h3>
+      <div class="mediji">
+        <a class="kupi-red" href="https://novatv.dnevnik.hr/clanak/zanimljivosti/tinu-popovic-nista-nije-pokolebalo-u-tome-da-odlucno-slijedi-svoj-san---750411.html" target="_blank" rel="noopener"><b>Nova TV</b><span>Tinu Popović ništa nije pokolebalo u tome da odlučno slijedi svoj san</span></a>
+        <a class="kupi-red" href="https://dnevnik.hr/vijesti/hrvatska/pamtite-li-miris-mamine-i-bakine-kuhinje-uz-zacin-tine-popovic-lako-cete-ga-se-prisjetiti-moja-ideja-je-da-korijen-ostane-kao-uspomena-na-bliskost-koju-smo-imale---750181.html" target="_blank" rel="noopener"><b>Dnevnik.hr</b><span>Pamtite li miris mamine i bakine kuhinje? Uz začin Tine Popović lako ćete ga se prisjetiti</span></a>
+        <a class="kupi-red" href="https://www.facebook.com/share/v/1LYuMz6gHp/?mibextid=wwXIfr" target="_blank" rel="noopener"><b>Facebook</b><span>Video o Korijenu</span></a>
+      </div>
+    </div>
+  </section>
+
 
   <div class="rub" aria-hidden="true"></div>
 
