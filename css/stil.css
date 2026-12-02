@@ -954,7 +954,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 
 /* prvi ekran završava gumbima */
 @media(max-width:859px){
-  .hero-slika{height:clamp(270px,calc(100svh - var(--zaglavlje) - 212px),640px)}
+  .hero-slika{height:clamp(270px,calc(100svh - var(--zaglavlje) - 246px),640px)}
   .hero-tekst{padding:22px 22px 0}
   .hero-tekst h1{margin:0}
   .hero-tekst .lead{margin:8px 0 0}
