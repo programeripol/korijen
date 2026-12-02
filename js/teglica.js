@@ -120,7 +120,7 @@ var reducedMotion=matchMedia("(prefers-reduced-motion: reduce)");
 var clamp=function(v){return Math.max(0,Math.min(1,v))};
 var smooth=function(v){var t=clamp(v);return t*t*(3-2*t)};
 var interval=function(v,s,e){return smooth((v-s)/(e-s))};
-var framePending=false,progress=0;
+var framePending=false,progress=0,S=1;
 function headerH(){var h=document.querySelector(".zaglavlje");return h?h.getBoundingClientRect().height:0}
 function render(){
 framePending=false;
@@ -128,6 +128,8 @@ var rect=story.getBoundingClientRect();
 var travel=story.offsetHeight-sticky.offsetHeight;
 progress=reducedMotion.matches?.62:clamp((headerH()-rect.top)/travel);
 var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.85)/.145);
+var drop=interval(progress,0,.1);
+scene.style.transform="translate(-50%, calc(-50% - "+(sticky.offsetHeight*.14*(1-drop))+"px)) scale("+S+")";
 jar.style.clipPath="inset("+(48*(1-interval(lidPhase,.18,.205)))+"px 0 0)";
 var unscrew=interval(lidPhase,.06,.18);
 var lift=1-Math.pow(1-clamp((lidPhase-.18)/.14),2);
@@ -194,8 +196,7 @@ note.style.setProperty("--draw",String(1-visible));
 function schedule(){if(!framePending){framePending=true;requestAnimationFrame(render)}}
 function resize(){
 var wrap=story.querySelector(".scene-wrap");
-var s=Math.min(wrap.clientWidth/540,wrap.clientHeight/950,1);
-scene.style.transform="translate(-50%, -50%) scale("+s+")";
+S=Math.min(wrap.clientWidth/540,wrap.clientHeight/950,1);
 schedule();
 }
 addEventListener("scroll",schedule,{passive:true});

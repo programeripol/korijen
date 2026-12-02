@@ -1201,7 +1201,8 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .tg *{box-sizing:border-box}
 .tg-story{height:340svh;position:relative}
 .tg-sticky{height:calc(100svh - var(--zaglavlje));position:sticky;top:var(--zaglavlje);overflow:hidden;display:flex;flex-direction:column;align-items:center}
-.tg-sticky h2{font-size:clamp(26px,6.4vw,40px);text-align:center;margin:0;padding:18px 16px 4px;line-height:1.2;flex:0 0 auto;color:#2b5c3e}
+.tg-tekst{position:absolute;left:0;right:0;top:0;z-index:5;padding-top:44px}
+@media(min-width:860px){.tg-tekst{padding-top:104px}}
 .tg .scene-wrap{width:100%;flex:1;min-height:0;position:relative}
 .tg .scene{width:520px;height:930px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.65);transform-origin:center}
 .tg .sprite{position:absolute;overflow:hidden;will-change:transform,opacity}
@@ -1228,7 +1229,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .tg .salt-note span{left:429px;top:585px;transform:rotate(5deg)}
 .tg .recipe-note span{left:125px;top:865px;transform:rotate(-3deg);white-space:nowrap}
 @media(min-width:800px){.tg .scene-wrap{max-width:1000px}}
-@media(prefers-reduced-motion:reduce){.tg-story{height:auto}.tg-sticky{position:relative;height:calc(100svh - var(--zaglavlje))}}
+@media(prefers-reduced-motion:reduce){.tg-tekst{position:static}.tg-story{height:auto}.tg-sticky{position:relative;height:calc(100svh - var(--zaglavlje))}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* pregled karte na početnoj */
 .mini-karta{position:relative;margin-top:22px;border-radius:22px;overflow:hidden;background:#e0e5dc;height:280px;isolation:isolate}
