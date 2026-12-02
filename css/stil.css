@@ -776,3 +776,6 @@ ul.pr-lista{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
 }
 .sekcija{padding:44px 0}
 .hero-tekst{padding-bottom:22px}
+
+.bilj,.nema{background:#e9f1ea!important;color:var(--zelena-tamna)}
+.pr-spar{background:#e9f1ea}

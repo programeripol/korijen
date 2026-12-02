@@ -31,11 +31,12 @@
     grupa.addLayers(vis);
     var f=!!(fg.value||ft.value||fq.value.trim());fr.hidden=!f;
     var q=nz(fq.value.trim());
-    var sparVis=!fg.value&&!ft.value&&(!q||'spar interspar'.indexOf(q)>-1||q.length&&'spar'.indexOf(q)===0);
+    function sv(n){return !fg.value&&(!ft.value||ft.value===n)&&(!q||nz(n).indexOf(q)>-1||(q.length>1&&nz(n).indexOf(q)===0))}
+    var sparOn={Spar:sv('Spar'),Interspar:sv('Interspar')};var sparVis=sparOn.Spar||sparOn.Interspar;
     document.getElementById('nema').hidden=vis.length>0||sparVis;
     var rows=[].slice.call(document.querySelectorAll('.pr-red')),shown=[];
     rows.forEach(function(c){
-      var o=c.dataset.spar?sparVis:ok(+c.dataset.i);
+      var o=c.dataset.spar?sparOn[c.dataset.spar]:ok(+c.dataset.i);
       c.dataset.o=o?'1':'';c.hidden=!o;if(o)shown.push(c);
     });
     document.getElementById('lista-broj').textContent=shown.length;
@@ -56,8 +57,8 @@
   });
   var heads=Object.keys(uni).map(function(k){var u=uni[k];u.n=nz(u.l);return u});
   var locs=D.map(function(p,i){return {t:'Dućan',l:p.s,sub:(p.a||p.m),k:'l',i:i,n:nz(p.s+' '+p.m+' '+p.a+' '+p.g)}});
-  var spar={t:'Lanac',l:'Spar i Interspar',sub:'Većina centara u Hrvatskoj',k:'p',n:'spar interspar'};
-  var all=heads.concat([spar]).concat(locs);
+  var sp=[{t:'Trgovina',l:'Spar',sub:'Supermarketi',k:'p',v:'Spar',n:'spar'},{t:'Trgovina',l:'Interspar',sub:'Hipermarketi',k:'p',v:'Interspar',n:'interspar spar'}];
+  var all=heads.concat(sp).concat(locs);
   function close(){sug.hidden=true;fq.setAttribute('aria-expanded','false');act=-1}
   function draw(){
     var q=nz(fq.value.trim());
@@ -74,7 +75,7 @@
     var u=items[i];if(!u)return;
     if(u.k==='g'){fg.value=u.v;ft.value='';fq.value=''}
     else if(u.k==='s'){ft.value=u.v;fg.value='';fq.value=''}
-    else if(u.k==='p'){fg.value='';ft.value='';fq.value='spar'}
+    else if(u.k==='p'){fg.value='';ft.value=u.v;fq.value=''}
     else{var p=D[u.i];fg.value=p.g;ft.value=p.s;fq.value=''}
     close();show();
     if(u.k==='l'){var m=markers[u.i];
