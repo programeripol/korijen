@@ -902,3 +902,11 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .pn-donji .pn-pravno{flex:1 1 100%;order:-1}
 .pn-donji .pn-prodavatelj{flex:1 1 320px}
 @media(min-width:860px){.pn-donji .pn-vrh{display:none}}
+
+/* meni: Naruči na vrhu */
+.meni-naruci{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--zelena-tamna);color:#fff;text-decoration:none;border-radius:20px;padding:20px 22px;margin:6px 0 10px;box-shadow:0 10px 24px rgba(29,63,42,.22);transition:transform .12s,background .15s}
+.meni-naruci:active{transform:scale(.98)}
+.meni-naruci:hover{background:var(--zelena)}
+.meni-naruci b{display:block;font-size:1.3rem;line-height:1.2}
+.meni-naruci small{display:block;margin-top:3px;font-size:.9rem;color:#cfe0d3;font-weight:600}
+.meni-naruci svg{flex:none;width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
