@@ -127,8 +127,8 @@ framePending=false;
 var rect=story.getBoundingClientRect();
 var travel=story.offsetHeight-sticky.offsetHeight;
 var raw=reducedMotion.matches?1:clamp((headerH()-rect.top)/travel);
-progress=reducedMotion.matches?.62:clamp((raw-.03)/.97);
-var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.85)/.145);
+progress=reducedMotion.matches?.4:clamp((raw-.03)/1.3);
+var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.55)/.145);
 var drop=0;
 scene.style.transform="translate(-50%, calc(-50% + 50px - "+(sticky.offsetHeight*.23*(1-drop))+"px)) scale("+S+")";
 jar.style.clipPath="inset("+(60*(1-interval(lidPhase,.18,.205)))+"px 0 0)";
@@ -162,7 +162,7 @@ return below+(centerY-below)*clearanceRelease;
 vegetables.forEach(function(item){
 var delay=(item.index%6)*.001+Math.floor(item.index/6)*.0005;
 var reveal=interval(progress,.18+delay,.33+delay);
-var returning=interval(progress,.76+delay,.87+delay);
+var returning=interval(progress,.46+delay,.57+delay);
 var spread=reveal*(1-returning);
 var rise=interval(spread,0,.24);
 var fan=interval(spread,.04,.82)*fanRelease;
@@ -178,7 +178,7 @@ item.element.style.opacity=String(interval(reveal,0,.24)*(1-interval(returning,.
 });
 salt.forEach(function(item){
 var delay=item.index*.0007;
-var spread=interval(progress,.18+delay,.34+delay)*(1-interval(progress,.77+delay,.88+delay));
+var spread=interval(progress,.18+delay,.34+delay)*(1-interval(progress,.47+delay,.58+delay));
 var fan=spread*fanRelease;
 var dx=(260-item.cx)*(1-fan)+Math.sin(fan*Math.PI)*Math.sin(item.index)*9;
 var centerY=578+(item.cy-578)*fan;
@@ -187,7 +187,7 @@ var dy=centerY-item.cy;
 item.grain.style.transform="translate("+dx+"px, "+dy+"px) scale("+(.3+.7*spread)+") rotate("+(item.angle*spread)+"deg)";
 item.grain.style.opacity=String(spread);
 });
-var noteProgress=interval(progress,.30,.345)*(1-interval(progress,.73,.77));
+var noteProgress=interval(progress,.30,.345)*(1-interval(progress,.43,.47));
 notes.forEach(function(note,index){
 var visible=interval(noteProgress,index*.12,.7+index*.12);
 note.style.opacity=String(visible);
