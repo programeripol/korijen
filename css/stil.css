@@ -1189,3 +1189,9 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .podnozje .pn-cta .gumb:hover{background:#e0e5dc}
 .pn-cta .drzac{padding-top:44px;padding-bottom:44px}
 @media(max-width:859px){.pn-cta .drzac{display:flex;flex-direction:column;align-items:stretch;gap:22px}.pn-cta .gumb{width:100%;justify-content:center}.pn-cta h2{margin-bottom:10px}}
+.uvod-link{margin:14px 0 0}
+.uvod-link a{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#2b5c3e;text-decoration:none;border-bottom:2px solid #e0e5dc;padding-bottom:2px}
+.uvod-link a::after{content:"→";transition:transform .15s}
+.uvod-link a:hover::after{transform:translateX(4px)}
+#start-naslov+.uvod+.uvod-link+.vod{margin-top:28px}
+@media(min-width:860px){.vod{grid-template-columns:repeat(3,1fr)}}
