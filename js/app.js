@@ -17,6 +17,17 @@
     oznaci();
   }
 
+  /* gumb na vrh: pojavi se kad se footer pokaže */
+  var nv=document.getElementById('na-vrh'),ft0=document.querySelector('.podnozje');
+  if(nv&&ft0&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      var vid=es[0].isIntersecting;
+      if(vid){nv.hidden=false;requestAnimationFrame(function(){nv.classList.add('vidi')})}
+      else{nv.classList.remove('vidi');setTimeout(function(){if(!nv.classList.contains('vidi'))nv.hidden=true},250)}
+    }).observe(ft0);
+    nv.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+  }
+
   /* hamburger izbornik */
   var hb=document.getElementById('hamb'),mn=document.getElementById('meni');
   if(hb&&mn){
