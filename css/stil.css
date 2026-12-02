@@ -913,3 +913,20 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .sh-znacke{gap:10px 18px;margin:20px 0}
 .sh-znacke li{display:flex;align-items:center;gap:10px;background:none;padding:0;border-radius:0;font-size:15px;color:var(--zelena-tamna)}
 .sh-znacke svg{width:34px;height:34px;flex:none;fill:none;stroke:var(--zelena);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* meni bez crta, moderno */
+.meni-linkovi{margin-top:20px;gap:4px}
+.meni-linkovi a{border:0;padding:14px 18px;margin:0 -18px;border-radius:18px;font-size:1.65rem;letter-spacing:-.01em;transition:background .15s}
+.meni-linkovi a::after{display:none}
+.meni-linkovi a:hover,.meni-linkovi a:active{background:#f1f5f0}
+.meni-linkovi a[aria-current]{background:#e9f1ea;color:var(--zelena-tamna)}
+.meni-dno{display:flex;flex-wrap:wrap;gap:10px;padding-top:30px}
+.meni-dno a{border:1.5px solid #d5d9d1;border-radius:999px;padding:11px 18px;font-size:.95rem;color:var(--zelena-tamna)}
+.meni-dno a:hover{border-color:var(--zelena)}
+
+/* poziv iznad podnožja: svijetlo, ne zeleno na zeleno */
+.pn-cta{background:#fff;border-bottom:0}
+.pn-cta h2{color:var(--zelena-tamna)}
+.pn-cta p{color:var(--tinta-meka)}
+.pn-cta .gumb{background:var(--zelena);color:#fff}
+.pn-cta .gumb:hover{background:var(--zelena-tamna)}
