@@ -94,12 +94,12 @@
   var pr=document.querySelector('.sh-proizvod');
   if(pr){
     var cij=num(pr.dataset.cijena),min=+pr.dataset.min,k=min,out=document.getElementById('sh-kol');
-    function crtaj(){out.textContent=k;document.getElementById('sh-n').textContent=k+(k===1?' teglicu':(k<5?' teglice':' teglica'));document.getElementById('sh-zbroj').textContent=eur(k*cij)}
+    function crtaj(){out.textContent=k;pr.querySelector('[data-kol="-1"]').disabled=k<=min;document.getElementById('sh-n').textContent=k+(k===1?' teglicu':(k<5?' teglice':' teglica'));document.getElementById('sh-zbroj').textContent=eur(k*cij)}
     crtaj();
-    [].forEach.call(pr.querySelectorAll('[data-kol]'),function(b){b.onclick=function(){k=Math.max(1,Math.min(99,k+(+b.dataset.kol)));crtaj()}});
+    [].forEach.call(pr.querySelectorAll('[data-kol]'),function(b){b.onclick=function(){k=Math.max(min,Math.min(99,k+(+b.dataset.kol)));crtaj()}});
     [].forEach.call(pr.querySelectorAll('.sh-mini button'),function(b){b.onclick=function(){document.getElementById('sh-slika').src=b.dataset.src;[].forEach.call(pr.querySelectorAll('.sh-mini button'),function(x){x.classList.toggle('ak',x===b)})}});
     document.getElementById('sh-dodaj').onclick=function(){
-      var ukupno=dohvati()+k;spremi(ukupno);
+      var ukupno=Math.max(min,dohvati()+k);spremi(ukupno);
       var d=document.getElementById('sh-dodano');d.hidden=false;
       if(ukupno<min)d.innerHTML='Dodano. U košarici imaš '+ukupno+', za slanje trebaš najmanje '+min+'. <a href="kosarica.html">Košarica</a>';
       else d.innerHTML='Dodano. <a href="kosarica.html">Idi u košaricu</a>';
@@ -114,11 +114,11 @@
     function ukupnoZa(q){var pro=q*cij2,d=pro>=bes?0:dos,pz=pl()==='Pouzeće'?1.5:0;return{pro:pro,d:d,pz:pz,uk:pro+d+pz}}
     function pl(){var r=form.querySelector('input[name=pl]:checked');return r?r.value:''}
     function crtaj2(){
-      var q=dohvati();
+      var q=dohvati();if(q>0&&q<mn){q=mn;spremi(q)}
       document.getElementById('ko-prazno').hidden=q>0;ks.hidden=q===0;
       if(!q)return;
       var t=ukupnoZa(q);
-      document.getElementById('ko-kol').textContent=q;
+      document.getElementById('ko-kol').textContent=q;ks.querySelector('[data-kol="-1"]').disabled=q<=mn;
       document.getElementById('ko-iznos').textContent=eur(q*cij2);
       document.getElementById('s-proizvodi').textContent=eur(t.pro);
       document.getElementById('s-dostava').textContent=t.d?eur(t.d):'Besplatno';
@@ -130,7 +130,7 @@
       var bs=document.getElementById('ko-bespl');
       bs.textContent=t.pro>=bes?'Imaš besplatnu dostavu.':'Do besplatne dostave fali još '+eur(bes-t.pro)+'.';
     }
-    [].forEach.call(ks.querySelectorAll('[data-kol]'),function(b){b.onclick=function(){var q=dohvati()+(+b.dataset.kol);if(q<1)q=1;spremi(Math.min(q,99));crtaj2()}});
+    [].forEach.call(ks.querySelectorAll('[data-kol]'),function(b){b.onclick=function(){var q=dohvati()+(+b.dataset.kol);if(q<mn)q=mn;spremi(Math.min(q,99));crtaj2()}});
     document.getElementById('ko-ukloni').onclick=function(){spremi(0);crtaj2()};
     [].forEach.call(form.querySelectorAll('input[name=pl]'),function(r){r.onchange=crtaj2});
     form.addEventListener('submit',function(e){
