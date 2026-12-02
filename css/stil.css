@@ -1506,3 +1506,6 @@ html{overflow-anchor:none}
   .mozaik figure:nth-child(5){grid-row:2}
   .mozaik figure:nth-child(6){grid-row:3}
 }
+html{background:#f5f4ef!important}
+.podnozje{box-shadow:0 100vh 0 0 #2b5c3e}
+.pn-gore{top:22px!important;right:22px!important;box-shadow:none!important}
