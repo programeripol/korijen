@@ -33,13 +33,15 @@
     var q=nz(fq.value.trim());
     var sparVis=!fg.value&&!ft.value&&(!q||'spar interspar'.indexOf(q)>-1||q.length&&'spar'.indexOf(q)===0);
     document.getElementById('nema').hidden=vis.length>0||sparVis;
-    if(f&&q)document.getElementById('popis').open=true;
-    document.querySelectorAll('.pr-red').forEach(function(c){
-      if(c.dataset.spar){c.hidden=!sparVis;return}
-      var any=false;
-      c.querySelectorAll('.mjesto').forEach(function(b){var o=ok(+b.dataset.i);var host=b.closest('li')||b;host.hidden=!o;if(o)any=true});
-      c.hidden=!any;
+    var rows=[].slice.call(document.querySelectorAll('.pr-red')),shown=[];
+    rows.forEach(function(c){
+      var o=c.dataset.spar?sparVis:ok(+c.dataset.i);
+      c.dataset.o=o?'1':'';c.hidden=!o;if(o)shown.push(c);
     });
+    document.getElementById('lista-broj').textContent=shown.length;
+    var vise=document.getElementById('lista-vise'),LIM=8;
+    if(shown.length>LIM&&!window._svi&&!f){shown.forEach(function(c,i){if(i>=LIM)c.hidden=true});vise.hidden=false;vise.textContent='Prikaži sve ('+shown.length+')'}
+    else vise.hidden=true;
     if(!vis.length)return;
     var bb=L.latLngBounds(vis.map(function(m){return m.getLatLng()}));
     if(vis.length===1||bb.getSouthWest().equals(bb.getNorthEast()))map.setView(bb.getCenter(),f?12:11);else map.fitBounds(bb,{padding:[40,40],maxZoom:12});
@@ -72,7 +74,7 @@
     var u=items[i];if(!u)return;
     if(u.k==='g'){fg.value=u.v;ft.value='';fq.value=''}
     else if(u.k==='s'){ft.value=u.v;fg.value='';fq.value=''}
-    else if(u.k==='p'){fg.value='';ft.value='';fq.value='spar';document.getElementById('popis').open=true}
+    else if(u.k==='p'){fg.value='';ft.value='';fq.value='spar'}
     else{var p=D[u.i];fg.value=p.g;ft.value=p.s;fq.value=''}
     close();show();
     if(u.k==='l'){var m=markers[u.i];
@@ -93,11 +95,11 @@
   sug.addEventListener('mousedown',function(e){var li=e.target.closest('li');if(li){e.preventDefault();pick(+li.dataset.i)}});
   document.addEventListener('click',function(e){if(!e.target.closest('.trazi-polje'))close()});
   fr.addEventListener('click',function(){fg.value='';ft.value='';fq.value='';show()});
+  document.getElementById('lista-vise').addEventListener('click',function(){window._svi=true;show()});
   document.getElementById('prodavci').addEventListener('click',function(e){
-    var b=e.target.closest('.mjesto');if(!b)return;var m=markers[+b.dataset.i];if(!m)return;
-    if(!ok(+b.dataset.i)){fg.value='';ft.value='';fq.value='';show()}
+    var b=e.target.closest('[data-karta]');if(!b)return;var m=markers[+b.dataset.karta];if(!m)return;
     document.querySelector('.karta-okvir').scrollIntoView({behavior:'smooth',block:'center'});
-    setTimeout(function(){grupa.zoomToShowLayer(m,function(){m.openPopup()})},350);
+    setTimeout(function(){grupa.zoomToShowLayer(m,function(){m.openPopup()})},450);
   });
   show();
   setTimeout(function(){map.invalidateSize();show()},250);
