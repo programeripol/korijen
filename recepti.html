@@ -13,21 +13,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/stil.css?v=1796175448">
+<link rel="stylesheet" href="css/stil.css?v=1796175745">
 </head>
 <body>
 <a class="preskoci" href="#sadrzaj">Preskoči na sadržaj</a>
 <header class="zaglavlje">
   <div class="drzac">
     <a class="logo" href="index.html" aria-label="Korijen, početna"><img src="img/logo.png" alt="Korijen" width="150" height="53"></a>
-    <button class="hamb" id="hamb" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="meni"><span></span><span></span><span></span></button>
+    <div class="zag-desno"><a class="kosarica-ik" href="kosarica.html" aria-label="Košarica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8z"/><path d="M9 8V6.5a3 3 0 016 0V8"/></svg><span class="kos-br" hidden>0</span></a>
+    <button class="hamb" id="hamb" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="meni"><span></span><span></span><span></span></button></div>
   </div>
 </header>
 <div class="meni" id="meni" hidden>
   <div class="meni-pozadina" data-zatvori></div>
   <nav class="meni-ploca" aria-label="Glavni izbornik">
     <div class="meni-gore"><img src="img/logo.png" alt="" width="120" height="42"><button class="hamb-x" type="button" aria-label="Zatvori izbornik" data-zatvori><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <div class="meni-linkovi"><a href="index.html">Početna</a><a href="vise.html">Što je u teglici</a><a href="o-nama.html">O nama</a><a href="recepti.html" aria-current="page">Recepti</a><a href="trgovine.html">Trgovine</a><a href="kontakt.html">Kontakt</a></div>
+    <div class="meni-linkovi"><a href="index.html">Početna</a><a href="vise.html">Što je u teglici</a><a href="webshop.html">Webshop</a><a href="o-nama.html">O nama</a><a href="recepti.html" aria-current="page">Recepti</a><a href="trgovine.html">Trgovine</a><a href="kontakt.html">Kontakt</a></div>
     <div class="meni-dno"><a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener">Instagram</a><a href="mailto:korijenzdravlja@gmail.com">korijenzdravlja@gmail.com</a></div>
   </nav>
 </div>
@@ -106,6 +107,7 @@
     <nav class="pn-stup" aria-labelledby="pn-h2">
       <h3 id="pn-h2">Kupi</h3>
       <ul>
+        <li><a href="webshop.html">Webshop</a></li>
         <li><a href="trgovine.html">Gdje kupiti</a></li>
         <li><a href="https://www.google.com/maps/search/Spar" target="_blank" rel="noopener">Najbliži Spar</a></li>
       </ul>
@@ -121,12 +123,13 @@
   </div>
 
   <div class="drzac pn-donji">
-    <span>© 2026 Korijen. Sva prava pridržana.</span>
+    <div class="pn-pravno"><a href="uvjeti.html">Opći uvjeti kupnje</a><a href="dostava-i-placanje.html">Dostava i plaćanje</a><a href="odustanak.html">Odustanak od ugovora</a><a href="privatnost.html">Privatnost</a></div>
+    <span class="pn-prodavatelj">[Naziv tvrtke / obrta], [Ulica i broj, 10000 Zagreb], OIB [OIB]. Cijene su u eurima s uključenim PDV-om.<br>© 2026 Korijen. Sva prava pridržana.</span>
     <span class="izradio">Web izradio <a href="https://kuzis.hr" target="_blank" rel="noopener" aria-label="Kužiš"><img src="img/kuzis-logo.png" alt="Kužiš" width="52" height="22"></a></span>
   </div>
 </footer>
 <button type="button" class="na-vrh" id="na-vrh" aria-label="Na vrh stranice" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
-<script src="js/app.js?v=1796175448"></script>
+<script src="js/app.js?v=1796175745"></script>
 </body>
 </html>

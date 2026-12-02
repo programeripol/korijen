@@ -79,3 +79,73 @@
     javi.textContent='Otvorili smo tvoju e-poštu s pripremljenom porukom. Pritisni Pošalji u njoj. Ako se ništa ne otvori, kopiraj adresu i piši nam izravno.';
   });
 })();
+
+/* ===== webshop: košarica (localStorage), min 3 teglice ===== */
+(function(){
+  var KEY='korijen-kosarica';
+  function num(s){return parseFloat(String(s).replace(',','.'))}
+  function eur(n){return n.toFixed(2).replace('.',',')+' €'}
+  function dohvati(){try{var q=parseInt(localStorage.getItem(KEY),10);return q>0?q:0}catch(e){return 0}}
+  function spremi(q){try{localStorage.setItem(KEY,String(q))}catch(e){}osvjezi()}
+  function osvjezi(){var q=dohvati();[].forEach.call(document.querySelectorAll('.kos-br'),function(b){b.textContent=q;b.hidden=!q})}
+  osvjezi();
+
+  /* stranica proizvoda */
+  var pr=document.querySelector('.sh-proizvod');
+  if(pr){
+    var cij=num(pr.dataset.cijena),min=+pr.dataset.min,k=min,out=document.getElementById('sh-kol');
+    function crtaj(){out.textContent=k;document.getElementById('sh-n').textContent=k+(k===1?' teglicu':(k<5?' teglice':' teglica'));document.getElementById('sh-zbroj').textContent=eur(k*cij)}
+    crtaj();
+    [].forEach.call(pr.querySelectorAll('[data-kol]'),function(b){b.onclick=function(){k=Math.max(1,Math.min(99,k+(+b.dataset.kol)));crtaj()}});
+    [].forEach.call(pr.querySelectorAll('.sh-mini button'),function(b){b.onclick=function(){document.getElementById('sh-slika').src=b.dataset.src;[].forEach.call(pr.querySelectorAll('.sh-mini button'),function(x){x.classList.toggle('ak',x===b)})}});
+    document.getElementById('sh-dodaj').onclick=function(){
+      var ukupno=dohvati()+k;spremi(ukupno);
+      var d=document.getElementById('sh-dodano');d.hidden=false;
+      if(ukupno<min)d.innerHTML='Dodano. U košarici imaš '+ukupno+', za slanje trebaš najmanje '+min+'. <a href="kosarica.html">Košarica</a>';
+      else d.innerHTML='Dodano. <a href="kosarica.html">Idi u košaricu</a>';
+    };
+  }
+
+  /* košarica */
+  var ks=document.getElementById('ko-sadrzaj');
+  if(ks){
+    var cij2=num(ks.dataset.cijena),dos=num(ks.dataset.dostava),bes=num(ks.dataset.bespl),mn=+ks.dataset.min;
+    var form=document.getElementById('narudzba'),gr=document.getElementById('ko-greska');
+    function ukupnoZa(q){var pro=q*cij2,d=pro>=bes?0:dos,pz=pl()==='Pouzeće'?1.5:0;return{pro:pro,d:d,pz:pz,uk:pro+d+pz}}
+    function pl(){var r=form.querySelector('input[name=pl]:checked');return r?r.value:''}
+    function crtaj2(){
+      var q=dohvati();
+      document.getElementById('ko-prazno').hidden=q>0;ks.hidden=q===0;
+      if(!q)return;
+      var t=ukupnoZa(q);
+      document.getElementById('ko-kol').textContent=q;
+      document.getElementById('ko-iznos').textContent=eur(q*cij2);
+      document.getElementById('s-proizvodi').textContent=eur(t.pro);
+      document.getElementById('s-dostava').textContent=t.d?eur(t.d):'Besplatno';
+      document.getElementById('s-nap-red').hidden=!t.pz;
+      document.getElementById('s-ukupno').textContent=eur(t.uk);
+      var fali=Math.max(0,mn-q),up=document.getElementById('ko-upozori');
+      up.hidden=!fali;document.getElementById('ko-fali').textContent=fali+(fali===1?' teglicu':' teglice');
+      var b=document.getElementById('ko-posalji');b.disabled=fali>0;
+      var bs=document.getElementById('ko-bespl');
+      bs.textContent=t.pro>=bes?'Imaš besplatnu dostavu.':'Do besplatne dostave fali još '+eur(bes-t.pro)+'.';
+    }
+    [].forEach.call(ks.querySelectorAll('[data-kol]'),function(b){b.onclick=function(){var q=dohvati()+(+b.dataset.kol);if(q<1)q=1;spremi(Math.min(q,99));crtaj2()}});
+    document.getElementById('ko-ukloni').onclick=function(){spremi(0);crtaj2()};
+    [].forEach.call(form.querySelectorAll('input[name=pl]'),function(r){r.onchange=crtaj2});
+    form.addEventListener('submit',function(e){
+      e.preventDefault();gr.hidden=true;
+      var q=dohvati();if(q<mn)return;
+      var prazno=[].filter.call(form.querySelectorAll('[required]'),function(f){return f.type==='checkbox'?!f.checked:!f.value.trim()});
+      [].forEach.call(form.querySelectorAll('[required]'),function(f){f.removeAttribute('aria-invalid')});
+      if(prazno.length){prazno.forEach(function(f){f.setAttribute('aria-invalid','true')});gr.hidden=false;gr.textContent=prazno.some(function(f){return f.type==='checkbox'})&&prazno.length===1?'Potvrdi da prihvaćaš uvjete kupnje.':'Ispuni označena polja.';prazno[0].focus();return}
+      var m=form.mail;if(!/^\S+@\S+\.\S+$/.test(m.value)){m.setAttribute('aria-invalid','true');gr.hidden=false;gr.textContent='Provjeri e-adresu.';m.focus();return}
+      var t=ukupnoZa(q),v=function(n){return form[n].value.trim()};
+      var tij=['NARUDŽBA, Korijen webshop','','Proizvod: Korijen, teglica 340 g','Količina: '+q,'Proizvodi: '+eur(t.pro),'Dostava: '+(t.d?eur(t.d):'besplatno')]
+        .concat(t.pz?['Naknada za pouzeće: '+eur(t.pz)]:[]).concat(['UKUPNO: '+eur(t.uk),'Plaćanje: '+pl(),'','Kupac: '+v('ime')+' '+v('prezime'),'Adresa: '+v('adresa')+', '+v('pb')+' '+v('grad'),'E-adresa: '+v('mail'),'Mobitel: '+v('tel'),'Napomena: '+(v('napomena')||'-'),'','Prihvaćeni uvjeti kupnje i politika privatnosti: da']).join('\n');
+      location.href='mailto:korijenzdravlja@gmail.com?subject='+encodeURIComponent('Narudžba Korijen ('+q+' kom)')+'&body='+encodeURIComponent(tij);
+      ks.hidden=true;document.getElementById('ko-gotovo').hidden=false;spremi(0);window.scrollTo({top:0});
+    });
+    crtaj2();
+  }
+})();
