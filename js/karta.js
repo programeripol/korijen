@@ -45,7 +45,45 @@
     if(vis.length===1||bb.getSouthWest().equals(bb.getNorthEast()))map.setView(bb.getCenter(),f?12:11);else map.fitBounds(bb,{padding:[40,40],maxZoom:12});
   }
   [fg,ft].forEach(function(s){s.addEventListener('change',show)});
-  fq.addEventListener('input',show);
+  /* prijedlozi dok upisuješ */
+  var sug=document.getElementById('f-sug'),items=[],act=-1;
+  var uni={};
+  D.forEach(function(p){
+    uni['g|'+p.g]={t:'Grad',l:p.g,k:'g',v:p.g};
+    uni['s|'+p.s]={t:'Trgovina',l:p.s,k:'s',v:p.s};
+    if(p.a)uni['a|'+p.a]={t:'Adresa',l:p.a,k:'a',v:p.a,s:p.s};
+  });
+  var all=Object.keys(uni).map(function(k){var u=uni[k];u.n=nz(u.l+' '+(u.s||''));return u});
+  function close(){sug.hidden=true;fq.setAttribute('aria-expanded','false');act=-1}
+  function draw(){
+    var q=nz(fq.value.trim());
+    if(!q){close();return}
+    items=all.filter(function(u){return u.n.indexOf(q)>-1}).sort(function(a,b){
+      var A=a.n.indexOf(q)===0?0:1,B=b.n.indexOf(q)===0?0:1;return A-B||(a.t<b.t?-1:1)}).slice(0,8);
+    if(!items.length){close();return}
+    sug.innerHTML=items.map(function(u,i){return '<li role="option" id="sug'+i+'" data-i="'+i+'"><span>'+esc(u.l)+(u.s?'<small>'+esc(u.s)+'</small>':'')+'</span><em>'+u.t+'</em></li>'}).join('');
+    sug.hidden=false;fq.setAttribute('aria-expanded','true');act=-1;
+  }
+  function pick(i){
+    var u=items[i];if(!u)return;
+    if(u.k==='g'){fg.value=u.v;fq.value=''}
+    else if(u.k==='s'){ft.value=u.v;fq.value=''}
+    else{fq.value=u.v}
+    close();show();
+  }
+  function mark(){[].forEach.call(sug.children,function(li,i){li.classList.toggle('akt',i===act)});
+    if(act>-1)fq.setAttribute('aria-activedescendant','sug'+act);else fq.removeAttribute('aria-activedescendant')}
+  fq.addEventListener('input',function(){draw();show()});
+  fq.addEventListener('focus',draw);
+  fq.addEventListener('keydown',function(e){
+    if(sug.hidden)return;
+    if(e.key==='ArrowDown'){e.preventDefault();act=(act+1)%items.length;mark()}
+    else if(e.key==='ArrowUp'){e.preventDefault();act=(act<=0?items.length:act)-1;mark()}
+    else if(e.key==='Enter'){if(act>-1){e.preventDefault();pick(act)}else{close()}}
+    else if(e.key==='Escape'){close()}
+  });
+  sug.addEventListener('mousedown',function(e){var li=e.target.closest('li');if(li){e.preventDefault();pick(+li.dataset.i)}});
+  document.addEventListener('click',function(e){if(!e.target.closest('.trazi-polje'))close()});
   fr.addEventListener('click',function(){fg.value='';ft.value='';fq.value='';show()});
   document.getElementById('prodavci').addEventListener('click',function(e){
     var b=e.target.closest('.mjesto');if(!b)return;var m=markers[+b.dataset.i];if(!m)return;
