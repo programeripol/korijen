@@ -20,25 +20,28 @@
     var m=L.marker([p.lat,p.lng],{icon:icon,title:p.s+', '+p.m,keyboard:true}).bindPopup(html,{maxWidth:280,autoPanPadding:[24,24]});
     m._r=p.r;return m});
   map.addLayer(grupa);
-  var reg='sve';
+  var fg=document.getElementById('f-grad'),ft=document.getElementById('f-trg'),fr=document.getElementById('f-reset');
+  function ok(i){var p=D[i];return (!fg.value||p.g===fg.value)&&(!ft.value||p.s===ft.value)}
   function show(){
     grupa.clearLayers();
-    var vis=markers.filter(function(m){return reg==='sve'||m._r===reg});
+    var vis=markers.filter(function(m,i){return ok(i)});
     grupa.addLayers(vis);
+    var f=!!(fg.value||ft.value);fr.hidden=!f;
+    document.getElementById('nema').hidden=vis.length>0;
+    document.querySelectorAll('.pr-red').forEach(function(c){
+      var any=false;
+      c.querySelectorAll('.mjesto').forEach(function(b){var o=ok(+b.dataset.i);var host=b.closest('li')||b;host.hidden=!o;if(o)any=true});
+      c.hidden=!any;
+    });
     if(!vis.length)return;
-    var b=L.latLngBounds(vis.map(function(m){return m.getLatLng()}));
-    if(vis.length===1||b.getSouthWest().equals(b.getNorthEast()))map.setView(b.getCenter(),11);else map.fitBounds(b,{padding:[40,40],maxZoom:11});
+    var bb=L.latLngBounds(vis.map(function(m){return m.getLatLng()}));
+    if(vis.length===1||bb.getSouthWest().equals(bb.getNorthEast()))map.setView(bb.getCenter(),f?12:11);else map.fitBounds(bb,{padding:[40,40],maxZoom:12});
   }
-  function setReg(r){
-    reg=r;
-    document.querySelectorAll('#chipovi .cip').forEach(function(b){var on=b.dataset.reg===r;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
-    document.querySelectorAll('.pr-red').forEach(function(c){c.hidden=!(r==='sve'||c.dataset.reg.split(' ').indexOf(r)>-1)});
-    show();
-  }
-  document.getElementById('chipovi').addEventListener('click',function(e){var b=e.target.closest('.cip');if(b)setReg(b.dataset.reg)});
+  [fg,ft].forEach(function(s){s.addEventListener('change',show)});
+  fr.addEventListener('click',function(){fg.value='';ft.value='';show()});
   document.getElementById('prodavci').addEventListener('click',function(e){
     var b=e.target.closest('.mjesto');if(!b)return;var m=markers[+b.dataset.i];if(!m)return;
-    if(!(reg==='sve'||m._r===reg))setReg('sve');
+    if(!ok(+b.dataset.i)){fg.value='';ft.value='';show()}
     document.querySelector('.karta-okvir').scrollIntoView({behavior:'smooth',block:'center'});
     setTimeout(function(){grupa.zoomToShowLayer(m,function(){m.openPopup()})},350);
   });

@@ -269,7 +269,7 @@ body{background:#fff}
 .strelica{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.94);display:none;place-items:center;color:var(--zelena);box-shadow:0 4px 14px rgba(0,0,0,.22);z-index:2}
 .strelica.l{left:18px}.strelica.d{right:18px}
 .strelica svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.hero-tekst{position:relative;z-index:1;margin-top:-30px;background:var(--papir);border-radius:30px 30px 0 0;padding:28px 18px 4px;min-width:0}
+.hero-tekst{position:relative;z-index:1;margin-top:0;background:var(--papir);border-radius:0;padding:28px 18px 4px;min-width:0}
 .hero-tekst .lead{max-width:40ch;font-size:17px;color:var(--tinta-meka)}
 .hero-tekst .redGumba{margin-top:22px;gap:12px}
 .hero-tekst .redGumba .gumb{flex:1 1 0;min-width:0;padding:0 14px}
@@ -294,7 +294,7 @@ body{background:#fff}
   .hero{padding:0}
   .hero .drzac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center}
   .hero-tekst{order:0;margin:0;background:transparent;border-radius:0;align-self:center;padding:56px 56px 56px max(32px,calc((100vw - 1120px)/2 + 32px))}
-  .hero-slika{order:1;height:clamp(480px,46vw,640px);border-radius:0 0 0 56px;overflow:hidden}
+  .hero-slika{order:1;height:clamp(480px,46vw,640px);border-radius:0;overflow:hidden}
   .hero-tekst .lead{font-size:20px}
   .hero-tekst .redGumba .gumb{flex:0 0 auto;padding:0 26px}
   .cipovi{flex-wrap:wrap;overflow:visible;margin:28px 0 0;padding:0}
@@ -623,3 +623,15 @@ html.meni-otv{overflow:hidden}
   .pr-red:nth-child(odd){border-right:1px solid var(--linija)}
   .popis summary{padding:26px 36px}
 }
+
+/* filtri trgovina */
+.filtri{display:grid;gap:12px;margin-top:6px}
+.filtri label{display:grid;gap:6px;font-weight:700;font-size:.85rem;color:var(--tinta-meka);letter-spacing:.04em;text-transform:uppercase}
+.filtri select{appearance:none;-webkit-appearance:none;height:52px;border:1.5px solid var(--linija);border-radius:14px;padding:0 44px 0 16px;font:inherit;font-size:16px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--zelena-tamna);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b5c3e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px;cursor:pointer}
+.filtri select:focus{outline:2px solid var(--zelena);outline-offset:1px}
+.filtri-reset{justify-self:start;height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--zelena);background:transparent;color:var(--zelena);font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.filtri-reset[hidden]{display:none}
+.nema{margin:14px 0 0;padding:16px 20px;background:#fdecd5;border-radius:16px;color:var(--tinta)}
+.nema[hidden]{display:none}
+.pr-adrese li[hidden],.mjesto[hidden]{display:none}
+@media (min-width:700px){.filtri{grid-template-columns:1fr 1fr auto;align-items:end}.filtri-reset{align-self:end;height:52px}}
