@@ -677,3 +677,17 @@ input:focus,input:focus-visible,select:focus,select:focus-visible,textarea:focus
 .sug li small{font-weight:500;color:var(--tinta-meka);font-size:.85rem}
 .sug li em{flex:none;font-style:normal;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--akcent-tekst)}
 .sug li:hover,.sug li.akt{background:#e9f1ea}
+
+/* polja: neutralan obrub (bez narančastog), fokus = jedan zeleni obrub */
+.filtri select,.filtri input[type=search],input[type=text],input[type=email],input[type=search],textarea,select{border-color:#d5d9d1}
+input:focus,input:focus-visible,select:focus,select:focus-visible,textarea:focus,textarea:focus-visible,.filtri select:focus,.filtri input[type=search]:focus{outline:none!important;border-color:var(--zelena)!important;box-shadow:none!important}
+.filtri input[type=search]{box-shadow:none}
+.sug{border-color:#e3e6df}
+.popis{border-color:#e3e6df}
+.pr-red{border-bottom-color:#e8ebe4}
+.cip{border-color:#d5d9d1}
+/* karta bez ruba, manje zaobljeno */
+.karta-okvir{border:0;border-radius:14px}
+.leaflet-popup-content-wrapper{border-radius:10px}
+.leaflet-popup-tip{border-radius:2px}
+.karta-ne{border:0}

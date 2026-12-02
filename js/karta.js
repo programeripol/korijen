@@ -16,7 +16,7 @@
   var icon=L.divIcon({className:'pin-okvir',iconSize:[34,42],iconAnchor:[17,40],popupAnchor:[0,-36],html:'<span class="pin"><i></i></span>'});
   var markers=D.map(function(p,i){
     var q=p.a?p.a:(p.s+' '+p.m);
-    var html='<div class="skok"><h4>'+esc(p.s)+'</h4><p>'+esc(p.a?p.m:p.m)+(p.a?'<br><small>'+esc(p.a)+'</small>':'')+'</p><a href="'+gm(p.s+' '+(p.a||p.m))+'" target="_blank" rel="noopener">Upute u kartama</a></div>';
+    var html='<div class="skok"><h4>'+esc(p.s)+'</h4><p>'+esc(p.a?p.m:p.m)+(p.a?'<br><small>'+esc(p.a)+'</small>':'')+'</p><a href="'+gm(p.s+' '+(p.a||p.m))+'" target="_blank" rel="noopener">Otvori u Google kartama</a></div>';
     var m=L.marker([p.lat,p.lng],{icon:icon,title:p.s+', '+p.m,keyboard:true}).bindPopup(html,{maxWidth:280,autoPanPadding:[24,24]});
     m._r=p.r;return m});
   map.addLayer(grupa);
