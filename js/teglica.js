@@ -127,7 +127,7 @@ framePending=false;
 var rect=story.getBoundingClientRect();
 var travel=story.offsetHeight-sticky.offsetHeight;
 var raw=reducedMotion.matches?1:clamp((headerH()-rect.top)/travel);
-progress=reducedMotion.matches?.4:clamp((raw-.03)/1.3);
+progress=reducedMotion.matches?.4:clamp((raw-.03)/1.18);
 var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.55)/.145);
 var drop=0;
 scene.style.transform="translate(-50%, calc(-50% + 50px - "+(sticky.offsetHeight*.23*(1-drop))+"px)) scale("+S+")";

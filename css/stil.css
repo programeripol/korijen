@@ -1244,7 +1244,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 #gdje-kupiti .redGumba{margin-top:20px}
 @media(max-width:859px){#gdje-kupiti .redGumba .gumb{width:100%}}
 @media(min-width:860px){.mini-karta{height:380px}}
-.tg{margin-bottom:-17svh;position:relative;z-index:0}
+.tg{margin-bottom:-27svh;position:relative;z-index:0}
 .tg-sticky{pointer-events:none}
 #gdje-kupiti{position:relative;z-index:1;background:#f5f4ef}
 /* kontakt 2 */
