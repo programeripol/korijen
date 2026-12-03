@@ -1879,4 +1879,3 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 /* Gdje kupiti: webshop blok na dnu kao Spar kutija (bijela kartica) */
 #trgovine .lista+.trg-web{background:#fff;border-radius:20px;padding:28px 24px!important;gap:20px!important;margin:44px 0 0!important}
 #trgovine .trg-web p{font-size:18px;font-weight:700;color:#2b5c3e;line-height:1.35}
-#trgovine select option:disabled{color:#a3aaa4}
