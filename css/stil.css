@@ -2046,3 +2046,9 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
   .posalji p{color:#4d6355!important;font-size:18px;margin:0;max-width:560px}
   .posalji a{color:#2b5c3e!important;font-weight:700;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
 }
+@media (min-width:1000px){
+  /* karta ostaje uz lijevi stupac do kraja, pa se ne preklapa s donjim blokovima */
+  #trgovine .drzac>.karta-okvir{grid-row:3/10}
+  #trgovine .drzac>.bilj{grid-column:1!important;grid-row:8;text-align:left;margin-top:40px!important}
+  #trgovine .drzac>.trg-web{grid-column:1!important;grid-row:9;max-width:none;margin:24px 0 0!important}
+}
