@@ -1689,3 +1689,9 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 #gdje-kupiti .gumb.sporedni{background:#f5f4ef}
 #korijenizirajse{padding-top:56px!important}
 #vise .vz-razlozi .vz-razlog{display:grid!important;grid-template-columns:34px 1fr!important;gap:14px!important;align-items:start!important;border:0!important;padding:0!important}
+/* mini potpis Tine u kutu kartice */
+.pn-nalicje .pn-potpis{position:absolute!important;right:30px;bottom:24px;width:76px;height:auto;opacity:.9;transform:rotate(-3deg);pointer-events:none}
+@media(max-width:380px){.pn-nalicje .pn-potpis{right:22px;bottom:18px;width:66px}}
+.pn-nalicje{padding-bottom:70px!important}
+.pn-nalicje .pn-potpis{right:34px;bottom:30px;width:64px}
+@media(max-width:380px){.pn-nalicje{padding-bottom:62px!important}.pn-nalicje .pn-potpis{right:26px;bottom:24px;width:58px}}
