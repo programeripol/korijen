@@ -2084,3 +2084,7 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  .redGumba .insta,.redGumba a[href="mediji.html"]{width:auto!important;min-width:280px;padding-left:32px;padding-right:32px}
  #vise .vz-kako{align-items:center}
 }
+@media(min-width:1000px){
+ .redGumba .insta,.redGumba a[href="mediji.html"]{flex:0 0 auto!important;width:auto!important;max-width:360px}
+ .redGumba:has(>.insta),.redGumba:has(>a[href="mediji.html"]){display:flex!important;justify-content:center!important}
+}
