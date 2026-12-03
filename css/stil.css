@@ -1757,3 +1757,15 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 .pr-red.pr-spar .pr-gumb{width:100%;min-height:46px;padding:0 8px;font-size:.95rem;justify-content:center}
 #prodavci>.pr-spar+.pr-red:not(.pr-spar),#trg-lista>.pr-spar+.pr-red:not(.pr-spar){margin-top:0!important}
 .pr-red.pr-spar .pr-gumb{font-size:.86rem!important;white-space:nowrap;padding:0 6px!important}
+/* podaci o proizvodu: uredna lista */
+.sh-detalji{margin-top:36px}
+.sh-pod-h{font-size:1.15rem;color:#2b5c3e;margin:0 0 6px}
+.sh-dl{margin:0;display:grid}
+.sh-dl>div{display:grid;grid-template-columns:38% 1fr;gap:12px;padding:14px 0;border-top:1px solid #d6dcd3}
+.sh-dl>div:last-child{border-bottom:1px solid #d6dcd3}
+.sh-dl dt{font-size:.9rem;color:#4d6355;font-weight:700}
+.sh-dl dd{margin:0;color:#2b5c3e;line-height:1.45}
+/* video kartice: oznaka reprodukcije */
+.md-video .md-slika{position:relative}
+.md-video .md-slika::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(245,244,239,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.5 7.2v9.6L17 12z' fill='%232b5c3e'/%3E%3C/svg%3E") center/34px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.md-video .md-slika::after{left:16px;top:auto;bottom:16px;width:52px;height:52px;margin:0;background-size:30px}
