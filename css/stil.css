@@ -2088,3 +2088,27 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  .redGumba .insta,.redGumba a[href="mediji.html"]{flex:0 0 auto!important;width:auto!important;max-width:360px}
  .redGumba:has(>.insta),.redGumba:has(>a[href="mediji.html"]){display:flex!important;justify-content:center!important}
 }
+@media(min-width:1000px){
+ #vise .drzac{display:grid!important;grid-template-columns:minmax(0,360px) minmax(0,1fr);column-gap:96px;align-items:start}
+ #vise .drzac>h2#vise-naslov{grid-column:1;grid-row:1;margin:0 0 16px!important}
+ #vise .drzac>.uvod{grid-column:1;grid-row:2;margin:0!important;font-size:18px}
+ #vise .vz-zasto{grid-column:2;grid-row:1/span 2;margin:0!important}
+ #vise .vz-razlozi{display:grid!important;grid-template-columns:1fr!important;gap:0!important;margin-top:0!important}
+ #vise .vz-razlozi .vz-razlog{grid-template-columns:44px 1fr!important;gap:20px!important;align-items:center!important;padding:20px 0!important;border-top:1px solid #d6dcd3!important}
+ #vise .vz-razlozi .vz-razlog:first-child{border-top:0!important;padding-top:0!important}
+ #vise .vz-razlozi .vz-razlog:last-child{padding-bottom:0!important}
+ #vise .vz-razlozi .vz-razlog b{font-size:18px}
+ #vise .vz-razlozi .vz-razlog span{font-size:16px}
+ #vise .vz-kako{grid-column:1/-1;margin-top:72px!important;background:#e4ecda;border-radius:28px;padding:48px 56px;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;align-items:center}
+ #vise .vz-kako .vz-h2{grid-column:1;grid-row:1;margin:0 0 20px!important}
+ #vise .vz-kako .vz-savjeti{grid-column:1;grid-row:2;margin:0!important}
+ #vise .vz-kako .vz-doza{grid-column:2;grid-row:1/span 2;background:#fff!important;border-radius:22px!important;padding:40px 24px!important}
+ #vise .vz-doza .ikn{width:44px;height:44px}
+ #vise .vz-doza b,#vise .vz-doza em{font-size:2rem}
+ #vise .vz-doza p{font-size:1.05rem}
+}
+@media(min-width:1000px){
+ #vise .drzac{grid-template-rows:auto auto 1fr}
+ #vise .vz-zasto{grid-row:1/span 3}
+ #vise .drzac>.vz-kako,#vise .vz-blok.vz-kako{background:#e4ecda!important;border-radius:28px!important;padding:48px 56px!important;grid-row:4}
+}
