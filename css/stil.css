@@ -1665,3 +1665,15 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 #prica-naslovna{padding-top:52px!important;padding-bottom:84px!important}
 #prica-naslovna .pn-okret{margin-top:36px}
 #vise{padding-top:0!important}
+/* Kako ga koristiš: kompaktno, drukčije od "Zašto" */
+#vise .vz-kako{margin-top:44px}
+#vise .vz-doza{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;background:#e0e5dc!important;border-radius:18px!important;padding:16px 12px!important;margin-top:0}
+#vise .vz-doza>div{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;flex:none}
+#vise .vz-doza .ikn{width:32px;height:32px;flex:none;color:#2b5c3e}
+#vise .vz-doza p{margin:0;line-height:1.2;font-size:.95rem;color:#2b5c3e;font-weight:600;text-align:left}
+#vise .vz-doza b{display:block;font-size:1.5rem;line-height:1.1}
+#vise .vz-doza em{font-size:1.5rem;padding:0;color:#2b5c3e}
+#vise .vz-savjeti{margin:16px 0 0!important;gap:8px!important}
+#vise .vz-savjeti li{display:block!important;border:0!important;padding:0 0 0 22px!important;position:relative;font-size:1rem;color:#4d6355;line-height:1.5}
+#vise .vz-savjeti li::before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;border-radius:50%;background:#2b5c3e}
+#vise .vz-savjeti li b{display:inline!important;font-size:1rem;color:#2b5c3e}
