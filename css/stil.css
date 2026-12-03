@@ -1892,3 +1892,6 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 #trgovine .trg-ostale h3{margin:0;font-weight:700;font-size:1.5rem;line-height:1.2;color:#2b5c3e}
 #trgovine .trg-ostale p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#4d6355}
 #trgovine .trg-ostale+.filtri{margin-top:24px!important}
+/* Gdje kupiti: "Ako ne nađeš…" u jednom retku ako stane */
+#trgovine .bilj br{display:none}
+#trgovine .bilj{font-size:16px;padding:0}
