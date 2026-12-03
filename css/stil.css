@@ -1695,3 +1695,11 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 .pn-nalicje{padding-bottom:70px!important}
 .pn-nalicje .pn-potpis{right:34px;bottom:30px;width:64px}
 @media(max-width:380px){.pn-nalicje{padding-bottom:62px!important}.pn-nalicje .pn-potpis{right:26px;bottom:24px;width:58px}}
+/* ritam pozadina: ...vise papir | ideje blijeda | gdje kupiti papir | korijeniziraj blijeda | podnožje zeleno */
+#vise{padding-bottom:52px!important}
+#recepti-naslovna{background:#e0e5dc!important;padding-top:56px!important;padding-bottom:56px!important}
+#recepti-naslovna .gumb.sporedni{background:#f5f4ef}
+#gdje-kupiti{background:#f5f4ef!important}
+#gdje-kupiti .gumb.sporedni{background:transparent}
+#korijenizirajse{background:#e0e5dc!important;padding-top:56px!important;padding-bottom:56px!important}
+#korijenizirajse .gumb.sporedni,#korijenizirajse .gumb.insta{background:#f5f4ef;color:#2b5c3e}
