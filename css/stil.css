@@ -1896,3 +1896,66 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 #trgovine .bilj br{display:none}
 #trgovine .bilj{font-size:16px;padding:0}
 #trgovine .bilj+.trg-web{margin:44px 0 0!important}
+
+/* ===== DESKTOP (od 1000 px): zaglavlje s izbornikom, kontejner 1120, dvostupčani rasporedi ===== */
+.zag-nav,.zag-naruci{display:none}
+@media (min-width:1000px){
+  .zaglavlje .drzac{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:28px}
+  .zag-nav{display:flex;gap:4px;margin:0 0 0 auto}
+  .zag-nav a{padding:10px 14px;border-radius:12px;font-size:16px;font-weight:600;color:#2b5c3e;text-decoration:none;white-space:nowrap}
+  .zag-nav a:hover{background:rgba(43,92,62,.08)}
+  .zag-nav a[aria-current]{background:#e4ecda}
+  .zag-desno{gap:14px}
+  .zag-naruci{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:14px;background:#2b5c3e;color:#fff;font-weight:700;font-size:16px;text-decoration:none}
+  .zag-naruci:hover{background:#244d34}
+  .hamb{display:none!important}
+}
+@media (min-width:1000px){
+  /* hero: sadržaj u kontejneru, slika zaobljena, ne curi preko ruba */
+  .hero{padding:28px 0 20px!important}
+  .hero .drzac{max-width:1120px!important;margin:0 auto;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)!important;gap:64px;align-items:center}
+  .hero-tekst{padding:0!important}
+  .hero-slika{height:clamp(480px,40vw,560px)!important;border-radius:28px!important}
+  /* gdje kupiti: lijevo popis i pretraga, desno karta koja ostaje na ekranu */
+  #trgovine .drzac{display:grid!important;grid-template-columns:minmax(0,440px) minmax(0,1fr);column-gap:48px;align-items:start}
+  #trgovine .drzac>h2,#trgovine .drzac>.uvod{grid-column:1/-1}
+  #trgovine .drzac>.spar-kutija{grid-column:1;grid-row:3}
+  #trgovine .drzac>.trg-ostale{grid-column:1;grid-row:4}
+  #trgovine .drzac>.filtri{grid-column:1;grid-row:5}
+  #trgovine .drzac>.lista-filtri{grid-column:1;grid-row:6}
+  #trgovine .drzac>.lista{grid-column:1;grid-row:7;margin-top:8px!important}
+  #trgovine .drzac>.karta-okvir{grid-column:2;grid-row:3/8;position:sticky;top:96px;height:min(720px,calc(100vh - 128px));margin:0!important}
+  #trgovine .drzac>.karta-okvir #karta{height:100%!important}
+  #trgovine .drzac>.bilj{grid-column:1/-1;grid-row:8}
+  #trgovine .drzac>.trg-web{grid-column:1/-1;grid-row:9;max-width:560px;width:100%;margin:28px auto 0!important}
+  #trgovine .trg-ostale{margin-top:36px;padding-top:28px}
+  #trgovine .lista+*{}
+}
+@media (min-width:1000px){
+  .hero .drzac{padding:0 40px!important;box-sizing:border-box}
+  .sekcija .uvod{font-size:18px;line-height:1.65;max-width:680px}
+  /* početna: recepti kao mreža, ne klizač */
+  #recepti-naslovna .rn-traka{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;overflow:visible!important;margin:0!important;padding:0!important;scroll-snap-type:none}
+  #recepti-naslovna .rn{width:auto!important;max-width:none!important;flex:none!important;aspect-ratio:4/3!important}
+  /* početna: gdje kupiti tekst lijevo, karta desno */
+  #gdje-kupiti .drzac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);column-gap:56px;align-items:center}
+  #gdje-kupiti .drzac>h2{grid-column:1;grid-row:1;align-self:end}
+  #gdje-kupiti .drzac>.uvod{grid-column:1;grid-row:2}
+  #gdje-kupiti .drzac>.redGumba{grid-column:1;grid-row:3;align-self:start;margin-top:8px}
+  #gdje-kupiti .drzac>.mini-karta{grid-column:2;grid-row:1/4;height:380px;margin:0}
+}
+@media (min-width:1000px){#recepti-naslovna .rn-traka{margin-top:32px!important}}
+@media (min-width:1000px){
+  .sh-detalji{max-width:none!important}
+  .sh-detalji .sh-dl{max-width:760px}
+  /* kontakt: tekst lijevo, obrazac desno */
+  .ko2 .drzac{max-width:1120px!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:96px;align-items:start}
+  .ko2 .drzac>h1,.ko2 .drzac>.uvod,.ko2 .drzac>.ko2-izravno{grid-column:1}
+  .ko2 .drzac>.ko2-cap,.ko2 .drzac>.ko2-forma{grid-column:2}
+  .ko2 .drzac>h1{grid-row:1}.ko2 .drzac>.uvod{grid-row:2}.ko2 .drzac>.ko2-izravno{grid-row:3}
+  .ko2 .drzac>.ko2-cap{grid-row:1;align-self:end;margin:0 0 12px}
+  .ko2 .drzac>.ko2-forma{grid-row:2/span 3;margin-top:0}
+  /* košarica: uža kolona */
+  .sh .ko-okvir,#kosarica .drzac{max-width:none}
+}
+@media (min-width:800px){.tg .scene-wrap{margin-left:auto!important;margin-right:auto!important}}
