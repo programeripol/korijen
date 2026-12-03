@@ -25,7 +25,17 @@
   var blob=D.map(function(p){return nz(p.s+' '+p.m+' '+p.a+' '+p.g)});
   var fg=document.getElementById('f-grad'),ft=document.getElementById('f-trg'),fr=document.getElementById('f-reset');
   function ok(i){var p=D[i];var q=nz(fq.value.trim());return (!fg.value||p.g===fg.value)&&(!ft.value||p.s===ft.value)&&(!q||blob[i].indexOf(q)>-1)}
+  function usk(){
+    [[fg,'g',ft,'s'],[ft,'s',fg,'g']].forEach(function(c){
+      var sel=c[0],k=c[1],other=c[2],ko=c[3];
+      Array.prototype.forEach.call(sel.options,function(o){
+        if(!o.value){o.disabled=false;return}
+        o.disabled=!!other.value&&!D.some(function(p){return p[k]===o.value&&p[ko]===other.value});
+      });
+    });
+  }
   function show(){
+    usk();
     grupa.clearLayers();
     var vis=markers.filter(function(m,i){return ok(i)});
     grupa.addLayers(vis);
