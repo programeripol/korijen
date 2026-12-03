@@ -133,7 +133,7 @@ var T0=444,wr=wrapEl.getBoundingClientRect();var jarY=wr.top+(678-T0)*S;var rawI
 var envK=smooth((raw-.14)/.20)*(1-smooth((raw-.70)/.14));var TOPCUT=T0-300*envK;
 wrapEl.style.height=((885-TOPCUT)*S)+"px";
 progress=reducedMotion.matches?.4:clamp((raw-.03)/1.18);
-var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.55)/.145);
+var lidPhase=progress<=.5?(progress<.06?progress*3:progress+.12):.32-.26*clamp((progress-.55)/.145);
 var drop=0;
 scene.style.transform="translate(-50%, calc(-50% - "+(TOPCUT*S/2)+"px + "+kfOffset(raw)+"px)) scale("+S+")";
 jar.style.clipPath="inset("+(80*(1-interval(lidPhase,.172,.182)))+"px 0 0)";
@@ -151,7 +151,7 @@ var halfDepth=15;
 cylinder.style.setProperty("--lid-half-depth",halfDepth+"px");
 var lidHalfHeight=(106*Math.sqrt(Math.max(0,1-normalY*normalY))+halfDepth*Math.abs(normalY))*1.08;
 var closedHalfHeight=(106*Math.cos(85*radians)+15*Math.sin(85*radians))*1.08;
-var seat=26*(1-lidAway);
+var seat=8*(1-lidAway);
 var lidY=seat+Math.min(-244*lidAway-9*threadOffset,closedHalfHeight-lidHalfHeight-9*threadOffset-70*underside);
 lid.style.transform="translate("+lidX+"px, "+lidY+"px)";
 cylinder.style.transform="rotateZ("+(12*underside)+"deg) rotateX("+flipAngle+"deg) rotateY("+(22*Math.sin(Math.PI*freeTurn))+"deg) rotateZ("+(-360*unscrew-18*Math.sin(Math.PI*freeTurn)-12*underside)+"deg)";
