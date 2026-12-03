@@ -2249,3 +2249,8 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #vise .vz-razlozi .vz-razlog>div,#vise .vz-razlozi .vz-razlog b,#vise .vz-razlozi .vz-razlog span{text-align:center!important}
 }
 @media(min-width:1000px){#vise .vz-razlozi .vz-razlog>div>b{line-height:1.3!important;margin-bottom:4px!important}}
+@media(min-width:1000px){
+ #prica-naslovna .pn-nalicje,#prica-naslovna .pn-savij{display:none!important}
+ #prica-naslovna .pn-lice,#prica-naslovna .pn-okret.okrenuto .pn-lice{transform:none!important;cursor:default;pointer-events:none}
+ #vise .vz-razlozi .vz-razlog>div>b{min-height:2.6em;display:flex!important;align-items:flex-start;justify-content:center}
+}
