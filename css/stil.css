@@ -2216,3 +2216,17 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #mediji .md-h+.md-video .md-slika{flex:1 1 auto;aspect-ratio:auto!important;min-height:0}
  #mediji .md-h+.md-video .md-slika img{height:100%}
 }
+@media(min-width:1000px){
+ #vise .drzac{grid-template-rows:1fr auto auto 1fr auto!important}
+ #vise .drzac>h2#vise-naslov{grid-row:2!important;align-self:end}
+ #vise .drzac>.uvod{grid-row:3!important}
+ #vise .vz-zasto{grid-row:1/span 4!important}
+ #vise .vz-kako,#vise .vz-blok.vz-kako{grid-row:5!important}
+ #vise .vz-razlozi .vz-razlog{grid-template-columns:64px 1fr!important}
+ #vise .vz-razlozi .vz-razlog>i{width:56px;height:56px;border-radius:50%;background:#e4ecda;display:grid;place-items:center}
+ #vise .vz-razlozi .vz-razlog>i .ikn{width:30px;height:30px}
+}
+@media(min-width:1000px){
+ #vise .vz-razlozi .vz-ik{width:56px!important;height:56px!important;border-radius:50%!important;background:#e4ecda!important;display:grid!important;place-items:center;margin:0!important}
+ #vise .vz-razlozi .vz-ik .ikn{width:30px!important;height:30px!important}
+}
