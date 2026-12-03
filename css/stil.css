@@ -1588,3 +1588,6 @@ html{background:#f5f4ef!important}
 .put{--h:0px}
 .put::after{content:"";position:absolute;left:6px;top:8px;width:2px;height:var(--h);background:#2b5c3e;z-index:1;pointer-events:none}
 .put-teg{position:absolute;left:-15px;top:0;width:44px;height:44px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #f5f4ef;box-shadow:0 4px 12px -2px rgba(30,40,30,.35);z-index:3;pointer-events:none;will-change:transform}
+/* strelica u footeru: običan položaj unutar zelene površine, ne lijepi se */
+.pn-gore{position:absolute!important;top:22px!important;right:22px!important;left:auto!important;margin:0!important}
+.podnozje{position:relative}
