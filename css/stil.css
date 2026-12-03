@@ -1866,3 +1866,5 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 /* filteri i broj: samo obris */
 #trgovine .lista-filtri select{background-color:transparent!important;border:1px solid #2b5c3e!important}
 #trgovine .lista-glava em{background:transparent!important;border:1px solid #2b5c3e}
+#trgovine .lista+.trg-web{margin:44px 0 0!important}
+#trgovine .trg-web+.bilj{margin-top:28px}
