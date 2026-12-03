@@ -147,6 +147,7 @@
       var bs=document.getElementById('ko-bespl');
       bs.textContent=t.pro>=bes?'Imaš besplatnu dostavu.':'Do besplatne dostave fali još '+eur(bes-t.pro)+'.';
     }
+    var pd=document.getElementById('ko-predlozi');if(pd)pd.onclick=function(){spremi(mn);crtaj2()};
     [].forEach.call(ks.querySelectorAll('[data-kol]'),function(b){b.onclick=function(){var q=dohvati()+(+b.dataset.kol);if(q<mn)q=mn;spremi(Math.min(q,99));crtaj2()}});
     document.getElementById('ko-ukloni').onclick=function(){spremi(0);crtaj2()};
     [].forEach.call(form.querySelectorAll('input[name=pl]'),function(r){r.onchange=crtaj2});

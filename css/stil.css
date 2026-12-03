@@ -1610,3 +1610,16 @@ html{-webkit-tap-highlight-color:transparent}
 .sh-znacke{margin:28px 0 36px!important;gap:18px 12px!important}
 .sh-mini{margin-bottom:8px}
 @media(max-width:899px){main>.sekcija.sh:first-child,main>.sekcija:has(>.drzac>.mrvice:first-child){padding-top:16px!important}}
+
+/* prazna košarica: prijedlog proizvoda */
+.ko-prazno{padding:8px 0 0!important;text-align:left!important}
+.ko-prazno>p{margin:0 0 20px!important;color:#4d6355}
+.ko-pred{display:grid;gap:14px}
+.ko-pred img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block}
+.ko-pred-tekst{display:grid;gap:4px}
+.ko-pred-tekst b{font-size:1.25rem;color:#2b5c3e}
+.ko-pred-tekst span{color:#4d6355;font-size:.95rem}
+.ko-pred .gumb{width:100%}
+
+.ko-pred-red{display:flex;align-items:center;gap:16px}
+.ko-pred img{width:96px!important;height:96px;aspect-ratio:1!important;border-radius:20px!important;flex:none}
