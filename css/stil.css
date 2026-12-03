@@ -2211,3 +2211,8 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  .zag-nav a:hover{text-decoration-color:#2b5c3e}
  .zag-nav a[aria-current]{text-decoration-color:#2b5c3e}
 }
+@media(min-width:1000px){
+ #mediji .md-h+.md-video{align-self:stretch}
+ #mediji .md-h+.md-video .md-slika{flex:1 1 auto;aspect-ratio:auto!important;min-height:0}
+ #mediji .md-h+.md-video .md-slika img{height:100%}
+}
