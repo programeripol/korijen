@@ -156,14 +156,45 @@
       var q=dohvati();if(q<mn)return;
       var prazno=[].filter.call(form.querySelectorAll('[required]'),function(f){return f.type==='checkbox'?!f.checked:!f.value.trim()});
       [].forEach.call(form.querySelectorAll('[required]'),function(f){f.removeAttribute('aria-invalid')});
-      if(prazno.length){prazno.forEach(function(f){f.setAttribute('aria-invalid','true')});gr.hidden=false;gr.textContent=prazno.some(function(f){return f.type==='checkbox'})&&prazno.length===1?'Potvrdi da prihvaćaš uvjete kupnje.':'Ispuni označena polja.';prazno[0].focus();return}
-      var m=form.mail;if(!/^\S+@\S+\.\S+$/.test(m.value)){m.setAttribute('aria-invalid','true');gr.hidden=false;gr.textContent='Provjeri e-adresu.';m.focus();return}
+      if(prazno.length){prazno.forEach(function(f){f.setAttribute('aria-invalid','true')});if(window.koOtvoriZa)koOtvoriZa(prazno[0]);gr.hidden=false;gr.textContent=prazno.some(function(f){return f.type==='checkbox'})&&prazno.length===1?'Potvrdi da prihvaćaš uvjete kupnje.':'Ispuni označena polja.';prazno[0].focus();return}
+      var m=form.mail;if(!/^\S+@\S+\.\S+$/.test(m.value)){m.setAttribute('aria-invalid','true');if(window.koOtvoriZa)koOtvoriZa(m);gr.hidden=false;gr.textContent='Provjeri e-adresu.';m.focus();return}
       var t=ukupnoZa(q),v=function(n){return form[n].value.trim()};
       var tij=['NARUDŽBA, Korijen webshop','','Proizvod: Korijen, teglica 340 g','Količina: '+q,'Proizvodi: '+eur(t.pro),'Dostava: '+(t.d?eur(t.d):'besplatno')]
         .concat(t.pz?['Naknada za pouzeće: '+eur(t.pz)]:[]).concat(['UKUPNO: '+eur(t.uk),'Plaćanje: '+pl(),'','Kupac: '+v('ime')+' '+v('prezime'),'Adresa: '+v('adresa')+', '+v('pb')+' '+v('grad'),'E-adresa: '+v('mail'),'Mobitel: '+v('tel'),'Napomena: '+(v('napomena')||'-'),'','Prihvaćeni uvjeti kupnje i politika privatnosti: da']).join('\n');
       location.href='mailto:korijenzdravlja@gmail.com?subject='+encodeURIComponent('Narudžba Korijen ('+q+' kom)')+'&body='+encodeURIComponent(tij);
       ks.hidden=true;document.getElementById('ko-gotovo').hidden=false;spremi(0);window.scrollTo({top:0});
     });
+    /* narudžba po koracima */
+    var koraci=[].slice.call(form.querySelectorAll('.ko-korak')),dosao=1;
+    function otvoriK(n){koraci.forEach(function(k,i){var o=i===n-1;k.classList.toggle('otvoren',o);k.classList.toggle('gotov',i<dosao-1&&!o);k.querySelector('.ko-kh').setAttribute('aria-expanded',o?'true':'false')});sazmi()}
+    function vr(n){return form[n]?form[n].value.trim():''}
+    function sazmi(){
+      var s1=koraci[0].querySelector('.ko-ks'),s2=koraci[1].querySelector('.ko-ks');
+      s1.textContent=dosao>1?(vr('ime')+' '+vr('prezime')+', '+vr('grad')):'';
+      s2.textContent=dosao>2?pl():'';
+      var pg=document.getElementById('ko-pregled');
+      if(pg)pg.textContent=dosao>2?(vr('ime')+' '+vr('prezime')+' · '+vr('adresa')+', '+vr('pb')+' '+vr('grad')+' · '+vr('mail')+' · plaćanje: '+pl()):'';
+    }
+    function provjeriK1(){
+      var g=koraci[0].querySelector('.ko-kgreska');g.hidden=true;
+      var polja=[].slice.call(koraci[0].querySelectorAll('[required]'));
+      polja.forEach(function(f){f.removeAttribute('aria-invalid')});
+      var prazno=polja.filter(function(f){return !f.value.trim()});
+      if(prazno.length){prazno.forEach(function(f){f.setAttribute('aria-invalid','true')});g.hidden=false;g.textContent='Ispuni označena polja.';prazno[0].focus();return false}
+      if(!/^\S+@\S+\.\S+$/.test(form.mail.value)){form.mail.setAttribute('aria-invalid','true');g.hidden=false;g.textContent='Provjeri e-adresu.';form.mail.focus();return false}
+      return true;
+    }
+    koraci.forEach(function(k,i){
+      k.querySelector('.ko-kh').addEventListener('click',function(){if(i+1<=dosao)otvoriK(i+1)});
+      var d=k.querySelector('.ko-dalje');
+      if(d)d.addEventListener('click',function(){
+        if(i===0&&!provjeriK1())return;
+        dosao=Math.max(dosao,i+2);otvoriK(i+2);
+        var t=koraci[i+1].getBoundingClientRect().top;if(t<80||t>innerHeight*.6)window.scrollTo({top:window.scrollY+t-90,behavior:'smooth'});
+      });
+    });
+    window.koOtvoriZa=function(el){var k=el&&el.closest('.ko-korak');if(!k)return;var n=+k.dataset.k;dosao=Math.max(dosao,n);otvoriK(n)};
+    otvoriK(1);
     crtaj2();
   }
 })();
