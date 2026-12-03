@@ -2117,3 +2117,9 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  .ko2 .drzac>.ko2-forma input,.ko2 .drzac>.ko2-forma textarea{background:#fff!important;border:1px solid #c9d1c6!important}
  .ko2 .drzac>.ko2-forma textarea{min-height:150px!important;height:150px!important}
 }
+@media(min-width:1000px){
+ .sh-proizvod>.sh-galerija{grid-row:1/span 8!important}
+ .sh-proizvod>.sh-info>.sh-obecanja{grid-row:9!important}
+ .sh-proizvod>.sh-detalji{grid-row:10!important;grid-column:1/-1!important}
+}
+@media(min-width:1000px){.sh-proizvod>.sh-galerija{position:static!important}}
