@@ -2254,3 +2254,8 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #prica-naslovna .pn-lice,#prica-naslovna .pn-okret.okrenuto .pn-lice{transform:none!important;cursor:default;pointer-events:none}
  #vise .vz-razlozi .vz-razlog>div>b{min-height:2.6em;display:flex!important;align-items:flex-start;justify-content:center}
 }
+@media(min-width:1000px){
+ .zag-nav a[aria-current],.zag-nav a:hover{text-decoration-thickness:1.5px;text-underline-offset:7px}
+ .zag-nav a:hover{text-decoration-color:rgba(43,92,62,.45)}
+ .zag-nav a[aria-current]{text-decoration-color:rgba(43,92,62,.7)}
+}
