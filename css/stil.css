@@ -2205,3 +2205,9 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #mediji .md:not(.md-video):hover b{text-decoration:underline}
 }
 @media(min-width:1000px){#mediji .md:not(.md-video) .md-tekst b{font-size:1.4rem!important}#mediji .md-h+.md-video .md-tekst b{font-size:1.5rem!important}}
+@media(min-width:1000px){
+ .zag-nav{gap:10px}
+ .zag-nav a,.zag-nav a:hover,.zag-nav a[aria-current]{background:none!important;border-radius:0;padding:10px 12px;color:#2b5c3e;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:8px;transition:text-decoration-color .15s}
+ .zag-nav a:hover{text-decoration-color:#2b5c3e}
+ .zag-nav a[aria-current]{text-decoration-color:#2b5c3e}
+}
