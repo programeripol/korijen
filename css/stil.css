@@ -2163,3 +2163,8 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #o-nama .pismo>.foto{max-width:400px}
  #o-nama .pismo>p{margin:10px 0!important}
 }
+.sh-znacke{margin:28px 0 28px!important;gap:28px 12px!important}
+@media(min-width:1000px){
+ .sh-proizvod>.sh-info>.sh-znacke{margin-top:28px!important;margin-bottom:0!important;row-gap:28px!important}
+ .sh-proizvod>.sh-info>.sh-kupnja{margin-top:28px!important}
+}
