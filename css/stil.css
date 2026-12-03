@@ -2188,3 +2188,20 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #o-nama .pl-tekst>p{margin:0 0 20px!important;break-inside:avoid}
  #o-nama .pl-tekst>.potpis{display:block;break-inside:avoid;margin-top:8px!important}
 }
+.md-h{display:none}
+@media(min-width:1000px){
+ #mediji .md-mreza{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:32px!important;margin-top:48px!important}
+ #mediji .md-h{display:block;grid-column:1/-1;font-size:1.5rem;color:#2b5c3e;margin:0;padding-bottom:12px;border-bottom:1px solid #d6dcd3}
+ #mediji .md-h+.md-video{grid-column:1/9;grid-row:span 2}
+ #mediji .md-video{grid-column:9/13}
+ #mediji .md-h+.md-video .md-tekst b{font-size:1.5rem}
+ #mediji .md-h+.md-video .md-slika{border-radius:28px}
+ #mediji .md-h:nth-of-type(2){margin-top:32px}
+ #mediji .md-h~.md:not(.md-video){grid-column:1/-1;display:grid;grid-template-columns:200px minmax(0,1fr) 200px;column-gap:40px;align-items:center;padding:0 0 32px;border-bottom:1px solid #e0e5dc}
+ #mediji .md:not(.md-video) .md-tekst{display:contents}
+ #mediji .md:not(.md-video) .md-tekst small{grid-column:1;grid-row:1;margin:0}
+ #mediji .md:not(.md-video) .md-tekst b{grid-column:2;grid-row:1;font-size:1.4rem;line-height:1.35}
+ #mediji .md:not(.md-video) .md-slika{grid-column:3;grid-row:1;aspect-ratio:3/2;border-radius:18px}
+ #mediji .md:not(.md-video):hover b{text-decoration:underline}
+}
+@media(min-width:1000px){#mediji .md:not(.md-video) .md-tekst b{font-size:1.4rem!important}#mediji .md-h+.md-video .md-tekst b{font-size:1.5rem!important}}
