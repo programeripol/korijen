@@ -2062,3 +2062,16 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
   #trgovine .drzac>.uvod{margin-bottom:44px!important}
   #trgovine .drzac>.karta-okvir{top:112px!important;height:min(700px,calc(100vh - 144px))!important}
 }
+
+/* desktop: index Upoznaj + Tri generacije */
+.pn-desk{display:none}
+@media(min-width:1000px){
+ #teglica .tg-tekst{text-align:center}
+ #teglica .tg-tekst .uvod{margin-left:auto!important;margin-right:auto!important;max-width:640px!important}
+ #prica-naslovna .drzac{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,620px);column-gap:96px;align-items:center}
+ #prica-naslovna h2{grid-column:1;grid-row:1;align-self:end;margin:0 0 20px!important}
+ #prica-naslovna .pn-desk{display:block;grid-column:1;grid-row:2;align-self:start}
+ #prica-naslovna .pn-desk p{font-size:20px;line-height:1.65;color:#4d6355;margin:0 0 28px;max-width:440px}
+ #prica-naslovna .pn-okret{grid-column:2;grid-row:1/span 2;margin-top:0!important}
+}
+@media(min-width:1000px){#prica-naslovna .pn-desk .gumb{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:14px;background:#2b5c3e;color:#fff;font-weight:700;text-decoration:none}#prica-naslovna .pn-desk .gumb:hover{background:#244d34}}
