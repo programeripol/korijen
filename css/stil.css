@@ -1856,3 +1856,4 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 /* Gdje kupiti: bijela polja */
 #trgovine .trazi-polje{background:#fff!important}
 #trgovine .spar-kutija{background:#fff!important}
+.spar-kutija .spar-logo{display:block;height:44px;width:auto;max-width:100%;object-fit:contain;align-self:flex-start}
