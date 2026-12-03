@@ -2039,3 +2039,10 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
   .pismo p{font-size:17.5px;line-height:1.75}
   .pismo h1+p,.pismo h2+p{font-size:21px;line-height:1.6;color:#2b5c3e}
 }
+@media (min-width:1000px){
+  /* recepti: "Imaš svoj recept?" kao mirna svijetla kartica u sredini */
+  .posalji{background:#e4ecda!important;color:#2b5c3e!important;border-radius:24px!important;padding:56px 40px!important;margin-top:64px!important;display:flex!important;flex-direction:column;align-items:center;text-align:center;gap:10px}
+  .posalji h3{color:#2b5c3e!important;font-size:1.9rem;margin:0}
+  .posalji p{color:#4d6355!important;font-size:18px;margin:0;max-width:560px}
+  .posalji a{color:#2b5c3e!important;font-weight:700;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+}
