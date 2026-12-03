@@ -1853,3 +1853,6 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 #trgovine .filtri{margin-top:36px!important}
 #trgovine .trazi-polje{border-radius:14px!important;margin-bottom:12px}
 #trgovine .karta-okvir,#trgovine #karta{border-radius:18px}
+/* Gdje kupiti: bijela polja */
+#trgovine .trazi-polje{background:#fff!important}
+#trgovine .spar-kutija{background:#fff!important}
