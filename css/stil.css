@@ -1816,3 +1816,6 @@ a.rd-natrag.ko-nat svg{display:block!important;width:20px;height:20px}
 .ko-pred-link{display:block;color:inherit;text-decoration:none}
 .ko-pred>a.ko-pred-link{justify-self:center}
 .ko-vise{margin-top:10px;font-weight:700;color:#2b5c3e;text-decoration:underline;text-underline-offset:4px;font-size:1.02rem}
+.spar-kutija{margin:26px 0 0!important}
+.spar-kutija .pr-akc{grid-template-columns:1fr!important}
+#trgovine .karta-okvir{margin-top:0}
