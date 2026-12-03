@@ -1738,3 +1738,12 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 .rc-tijelo .rc-vise{margin-top:16px}
 .rd-natrag{display:inline-flex!important;align-items:center;justify-content:center;min-height:48px;padding:0 22px!important;border:1px solid #2b5c3e;border-radius:14px;background:transparent;color:#2b5c3e;font-size:17px;font-weight:700;text-decoration:none}
 .rd-natrag svg{display:none!important}
+/* prazna košarica: puno zraka, teglica bez pozadine */
+.ko-prazno{padding:56px 0 88px!important;text-align:center!important}
+.ko-prazno>p{margin:0 0 56px!important;font-size:1.15rem;color:#4d6355}
+.ko-pred{display:grid!important;justify-items:center;gap:6px;text-align:center}
+.ko-pred img{width:120px!important;height:120px!important;border-radius:0!important;object-fit:contain!important;margin-bottom:6px;background:none}
+.ko-pred-tekst{justify-items:center}
+.ko-pred .gumb{width:100%;margin-top:14px}
+.ko-min{color:#4d6355;font-size:.9rem;margin-top:8px}
+.rd-natrag{margin-bottom:22px!important}
