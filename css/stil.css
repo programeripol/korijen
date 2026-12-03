@@ -1713,3 +1713,13 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 #recepti-naslovna .redGumba{margin-top:18px!important}
 #recepti-naslovna .redGumba .gumb.sporedni{width:auto!important;min-height:0;padding:0;border:0;background:transparent!important;justify-content:flex-start;color:#2b5c3e;font-size:1.1rem;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 #recepti-naslovna .redGumba .gumb.sporedni::after{content:"\2192";margin-left:8px;text-decoration:none;display:inline-block}
+/* poleđina kartice: tekst + potpis gore, link na dnu */
+.pn-nalicje{justify-content:flex-start!important;gap:10px!important;padding:32px 30px 30px!important}
+.pn-nalicje p{order:0}
+.pn-nalicje .pn-potpis{position:static!important;order:1;align-self:flex-end;margin:0 4px 0 0;width:70px;transform:rotate(-3deg)}
+.pn-nalicje .pn-cit{order:2;margin-top:auto;align-self:flex-start}
+@media(max-width:380px){.pn-nalicje{padding:24px 22px 24px!important}.pn-nalicje .pn-potpis{width:60px}}
+.pn-nalicje{padding:26px 28px 22px!important;gap:4px!important}
+.pn-nalicje p{font-size:1.5rem!important;line-height:1.25!important}
+.pn-nalicje .pn-potpis{width:62px}
+.pn-nalicje .pn-cit{font-size:1.5rem}
