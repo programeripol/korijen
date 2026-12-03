@@ -1840,3 +1840,6 @@ a.rd-natrag.ko-nat svg{display:block!important;width:20px;height:20px}
 .md-tekst{display:block}
 .md-tekst small{line-height:1.3!important;margin:0 0 4px!important;font-size:.76rem}
 .md-tekst b{line-height:1.3!important;font-size:1.08rem!important}
+/* iPhone: stranica se ne smije micati lijevo-desno */
+html,body{overflow-x:clip!important;max-width:100%;overscroll-behavior-x:none}
+main,.hero,.sekcija,footer,header{overflow-x:clip}
