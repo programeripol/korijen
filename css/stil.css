@@ -1877,3 +1877,6 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 #trgovine .filtri input[type=search]{height:52px!important;border:1px solid #2b5c3e!important;border-radius:14px!important;background:#fff!important}
 #trgovine .lista-filtri select{height:52px!important;border-radius:14px!important;background-color:#fff!important;border:1px solid #2b5c3e!important}
 #trgovine .trazi-polje{margin-bottom:16px!important}
+/* Gdje kupiti: webshop blok na dnu kao Spar kutija (bijela kartica) */
+#trgovine .lista+.trg-web{background:#fff;border-radius:20px;padding:28px 24px!important;gap:20px!important;margin:44px 0 0!important}
+#trgovine .trg-web p{font-size:18px;font-weight:700;color:#2b5c3e;line-height:1.35}
