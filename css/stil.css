@@ -1723,3 +1723,4 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 .pn-nalicje p{font-size:1.5rem!important;line-height:1.25!important}
 .pn-nalicje .pn-potpis{width:62px}
 .pn-nalicje .pn-cit{font-size:1.5rem}
+#recepti-naslovna .redGumba .gumb.sporedni::after{content:none!important;display:none!important}
