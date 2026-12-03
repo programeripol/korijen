@@ -1830,3 +1830,4 @@ a.rd-natrag.ko-nat svg{display:block!important;width:20px;height:20px}
 .ko-stavka img{object-fit:contain!important;border-radius:0!important;background:none!important}
 .redGumba .gumb.sporedni[href="mediji.html"]{display:flex!important;align-items:center;justify-content:center;width:100%!important;min-height:52px;padding:0 18px!important;border:0!important;border-radius:14px!important;background:#e4ecda!important;color:#2b5c3e!important;font-size:17px;font-weight:700;box-sizing:border-box}
 .redGumba:has(>.gumb.sporedni[href="mediji.html"]){margin-top:32px!important;width:100%}
+.md-video:has(img[src*="fb-video"]) .md-slika::after{left:auto;right:16px;bottom:auto;top:16px}
