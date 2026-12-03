@@ -2168,3 +2168,23 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  .sh-proizvod>.sh-info>.sh-znacke{margin-top:28px!important;margin-bottom:0!important;row-gap:28px!important}
  .sh-proizvod>.sh-info>.sh-kupnja{margin-top:28px!important}
 }
+/* O nama desktop: novi koncept */
+@media(min-width:1000px){
+ #o-nama .prica{display:grid!important;grid-template-columns:minmax(0,1fr)!important;row-gap:72px!important;padding-top:10px}
+ #o-nama .pismo{display:contents!important}
+ #o-nama .pl-vrh{grid-column:1;grid-row:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);column-gap:96px;align-items:center}
+ #o-nama .pl-vrh>h1,#o-nama .pl-vrh>p{grid-column:1!important;margin-left:0!important;margin-right:0!important}
+ #o-nama .pl-vrh>h1{margin-bottom:20px!important}
+ #o-nama .pl-vrh>p{margin-top:0!important}
+ #o-nama .pl-vrh>.foto{display:block!important;grid-column:2!important;grid-row:1/span 2!important;margin:0!important;max-width:none!important;width:100%!important}
+ #o-nama .pl-vrh>.foto img{width:100%;height:auto;display:block}
+ #o-nama .fotostup{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;grid-column:1;grid-row:2;position:static!important;padding:0!important;margin:0!important}
+ #o-nama .fotostup .foto:first-child{display:none!important}
+ #o-nama .fotostup .foto img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;display:block}
+ #o-nama .fotostup .foto:nth-child(2){transform:rotate(-1.4deg)}
+ #o-nama .fotostup .foto:nth-child(3){transform:rotate(1deg) translateY(14px)}
+ #o-nama .fotostup .foto:nth-child(4){transform:rotate(-1deg)}
+ #o-nama .pl-tekst{grid-column:1;grid-row:3;column-count:2;column-gap:96px}
+ #o-nama .pl-tekst>p{margin:0 0 20px!important;break-inside:avoid}
+ #o-nama .pl-tekst>.potpis{display:block;break-inside:avoid;margin-top:8px!important}
+}
