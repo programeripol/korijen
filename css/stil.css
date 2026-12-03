@@ -1813,3 +1813,6 @@ a.rd-natrag.ko-nat svg{display:block!important;width:20px;height:20px}
 .spar-kutija .pr-tekst span{font-size:.92rem;line-height:1.45;color:#4d6355}
 .spar-kutija .pr-akc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .spar-kutija .pr-gumb{width:100%;min-height:46px;height:46px;padding:0 6px!important;font-size:.88rem!important;white-space:nowrap;display:flex;align-items:center;justify-content:center}
+.ko-pred-link{display:block;color:inherit;text-decoration:none}
+.ko-pred>a.ko-pred-link{justify-self:center}
+.ko-vise{margin-top:10px;font-weight:700;color:#2b5c3e;text-decoration:underline;text-underline-offset:4px;font-size:1.02rem}
