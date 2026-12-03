@@ -35,7 +35,7 @@
 
     var q=nz(fq.value.trim());
     function sv(n){return !fg.value&&(!ft.value||ft.value===n)&&(!q||nz(n).indexOf(q)>-1||(q.length>1&&nz(n).indexOf(q)===0))}
-    var sparOn={Spar:sv('Spar'),Interspar:sv('Interspar')};var sparVis=sparOn.Spar||sparOn.Interspar;
+    var sparOn={Spar:false,Interspar:false};var sparVis=false;
     document.getElementById('nema').hidden=vis.length>0||sparVis;
     var rows=[].slice.call(document.querySelectorAll('.pr-red')),shown=[];
     rows.forEach(function(c){
