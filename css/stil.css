@@ -1775,3 +1775,29 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 .rd-dobar{text-align:center}
 main>.sekcija.rd:first-child{padding-top:16px!important}
 .rd .rd-uvod{margin-top:0!important}
+/* Trgovine: jedan okvir Spar i Interspar + lakši popis */
+#prodavci,#trg-lista{display:block!important}
+#prodavci>.pr-red,#trg-lista>.pr-red{grid-column:auto}
+#prodavci>.pr-red.pr-spar,#trg-lista>.pr-red.pr-spar{display:flex!important;flex-direction:column;gap:16px;padding:22px 20px!important;margin:0 0 28px!important;background:#e4ecda!important;border:0!important;border-radius:20px;box-shadow:none}
+.pr-red.pr-spar .pr-tekst{gap:4px}
+.pr-red.pr-spar .pr-tekst b{font-size:1.2rem}
+.pr-red.pr-spar .pr-tekst span{font-size:.92rem;line-height:1.45}
+.pr-red.pr-spar .pr-akc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pr-red.pr-spar .pr-akc .pr-gumb{width:100%;min-height:46px;height:46px;padding:0 6px!important;font-size:.88rem!important;white-space:nowrap;justify-content:center;display:flex;align-items:center}
+.pr-red.pr-spar .pr-akc [hidden]{display:none}
+.pr-red.pr-spar .pr-akc:has([hidden]){grid-template-columns:1fr}
+/* ostali redovi: bez kartica, tanka crta, više zraka */
+#prodavci>.pr-red:not(.pr-spar),#trg-lista>.pr-red:not(.pr-spar){background:transparent!important;border:0!important;border-bottom:1px solid #d6dcd3!important;border-radius:0;box-shadow:none!important;padding:18px 0!important;column-gap:16px}
+#prodavci>.pr-red:not(.pr-spar):last-child,#trg-lista>.pr-red:not(.pr-spar):last-child{border-bottom:0!important}
+#trg-lista>.pr-red:not(.pr-spar) .pr-tekst{gap:3px}
+#trg-lista>.pr-red:not(.pr-spar) .pr-tekst b{font-size:1rem}
+#trg-lista>.pr-red:not(.pr-spar) .pr-tekst span{font-size:.88rem;line-height:1.4}
+#trg-lista .pr-akc{gap:10px}
+#trg-lista .pr-gumb.pr-krug{background:transparent!important;color:#2b5c3e!important;border:1.5px solid #c9d1c6!important;width:40px;height:40px}
+#trg-lista .pr-ikona{background:transparent!important;color:#4d6355;width:32px;height:40px}
+#trg-lista .pr-ikona svg{width:18px;height:18px}
+#prodavci>.pr-red.pr-spar{background:#f5f4ef!important}
+#prodavci>.pr-red.pr-spar .pr-akc{display:grid!important;grid-template-columns:1fr 1fr!important;width:100%}
+#prodavci>.pr-red.pr-spar .pr-akc:has([hidden]){grid-template-columns:1fr!important}
+#prodavci .pr-gumb.pr-krug{background:transparent!important;color:#2b5c3e!important;border:1.5px solid #9fb3a5!important;width:40px;height:40px}
+#prodavci .pr-ikona{background:transparent!important;color:#4d6355!important}

@@ -39,7 +39,7 @@
     document.getElementById('nema').hidden=vis.length>0||sparVis;
     var rows=[].slice.call(document.querySelectorAll('.pr-red')),shown=[];
     rows.forEach(function(c){
-      var o=c.dataset.spar?sparOn[c.dataset.spar]:ok(+c.dataset.i);
+      var o;if(c.dataset.sparbox){[].forEach.call(c.querySelectorAll('[data-spar]'),function(a){a.hidden=!sparOn[a.dataset.spar]});o=sparVis}else o=ok(+c.dataset.i);
       c.dataset.o=o?'1':'';c.hidden=!o;if(o)shown.push(c);
     });
     document.getElementById('lista-broj').textContent=shown.length;
