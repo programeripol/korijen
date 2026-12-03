@@ -1637,3 +1637,16 @@ main>.sekcija:first-child{padding-top:16px!important}
 main>#trgovine:first-child{margin-top:16px;padding-top:32px!important;border-radius:28px 28px 0 0}
 }
 @media(max-width:899px){main>.sekcija.sh:first-child,main>.sekcija:has(>.drzac>.mrvice:first-child){padding-top:16px!important}}
+
+/* ručno crtane ikone umjesto generičkih */
+.ikd{width:24px;height:24px}
+.meni-dno .ikd,.podnozje .ikd{width:26px;height:26px}
+.strelica .ikd{width:24px;height:24px}
+.pn-gore .ikd{width:26px;height:26px;color:#2b5c3e}
+.vz-ik .ikn{width:34px;height:34px;color:#2b5c3e}
+.vz-doza .vz-ik-v .ikn{width:42px;height:42px}
+.vz-ik .ikn{width:40px;height:40px}
+.vz-doza .vz-ik-v .ikn{width:50px;height:50px}
+.meni-dno .ikd,.podnozje .ikd{width:30px;height:30px}
+.pn-gore .ikd{width:32px;height:32px}
+.strelica .ikd{width:28px;height:28px}
