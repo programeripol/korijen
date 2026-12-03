@@ -1895,3 +1895,4 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 /* Gdje kupiti: "Ako ne nađeš…" u jednom retku ako stane */
 #trgovine .bilj br{display:none}
 #trgovine .bilj{font-size:16px;padding:0}
+#trgovine .bilj+.trg-web{margin:44px 0 0!important}
