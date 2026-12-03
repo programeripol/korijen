@@ -2127,3 +2127,18 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #o-nama .pismo{padding-top:10px!important}
  #o-nama .fotostup{padding:6px 6px 0 0;margin-top:0!important}
 }
+@media(min-width:1000px){
+ .sh-proizvod{row-gap:0!important;align-items:start}
+ .sh-proizvod>.sh-info>.sh-cijena{margin-top:14px!important}
+ .sh-proizvod>.sh-info>.sh-opis{margin-top:22px!important;font-size:18px!important;line-height:1.65!important}
+ .sh-proizvod>.sh-info>.sh-znacke{margin-top:34px!important;row-gap:22px!important}
+ .sh-proizvod>.sh-info>.sh-kupnja{margin-top:40px!important}
+ .sh-proizvod>.sh-info>.sh-min2{margin-top:16px!important}
+}
+@media(min-width:1000px){
+ .sh-proizvod>.sh-info>.sh-cijena{margin-top:8px!important}
+ .sh-proizvod>.sh-info>.sh-opis{margin-top:6px!important}
+ .sh-proizvod>.sh-info>.sh-znacke{margin-top:20px!important}
+ .sh-proizvod>.sh-info>.sh-kupnja{margin-top:24px!important}
+ .sh-proizvod>.sh-info>.sh-min2{margin-top:12px!important}
+}
