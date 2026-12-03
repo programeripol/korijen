@@ -1650,3 +1650,7 @@ main>#trgovine:first-child{margin-top:16px;padding-top:32px!important;border-rad
 .meni-dno .ikd,.podnozje .ikd{width:30px;height:30px}
 .pn-gore .ikd{width:32px;height:32px}
 .strelica .ikd{width:28px;height:28px}
+@media(max-width:899px){
+main>.hero:first-child{margin-top:16px!important}
+main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
+}
