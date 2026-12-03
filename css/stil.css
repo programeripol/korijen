@@ -1609,3 +1609,4 @@ html{-webkit-tap-highlight-color:transparent}
 .sh-mini button.ak{opacity:1;border:0!important;box-shadow:0 0 0 2px #f5f4ef,0 0 0 3.5px #9fb3a4!important}
 .sh-znacke{margin:28px 0 36px!important;gap:18px 12px!important}
 .sh-mini{margin-bottom:8px}
+@media(max-width:899px){main>.sekcija.sh:first-child,main>.sekcija:has(>.drzac>.mrvice:first-child){padding-top:16px!important}}
