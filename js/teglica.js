@@ -136,7 +136,7 @@ progress=reducedMotion.matches?.4:clamp((raw-.03)/1.18);
 var lidPhase=progress<=.5?progress:.32-.26*clamp((progress-.55)/.145);
 var drop=0;
 scene.style.transform="translate(-50%, calc(-50% - "+(TOPCUT*S/2)+"px + "+kfOffset(raw)+"px)) scale("+S+")";
-jar.style.clipPath="inset("+(60*(1-interval(lidPhase,.10,.16)))+"px 0 0)";
+jar.style.clipPath="inset("+(60*(1-interval(lidPhase,.15,.18)))+"px 0 0)";
 var unscrew=interval(lidPhase,0,.18);
 var lift=1-Math.pow(1-clamp((lidPhase-.18)/.14),2);
 var lidAway=lift,threadOffset=unscrew;
