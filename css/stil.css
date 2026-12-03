@@ -1704,3 +1704,12 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 #korijenizirajse{background:#e0e5dc!important;padding-top:56px!important;padding-bottom:56px!important}
 #korijenizirajse .gumb.sporedni,#korijenizirajse .gumb.insta{background:#f5f4ef;color:#2b5c3e}
 .pn-nalicje .pn-cit{color:#2a7a4b!important;font-weight:700!important;text-decoration-color:#2a7a4b}
+/* ideje: svježija podloga, manja kartica, lakši gumb */
+#recepti-naslovna,#korijenizirajse{background:#e4ecda!important}
+#recepti-naslovna .rn{aspect-ratio:4/3;border-radius:24px;margin-top:24px}
+#recepti-naslovna .rn img{object-position:60% 55%}
+#recepti-naslovna .rn-tekst{left:20px;right:20px;bottom:18px}
+#recepti-naslovna .rn-tekst b{font-size:1.35rem}
+#recepti-naslovna .redGumba{margin-top:18px!important}
+#recepti-naslovna .redGumba .gumb.sporedni{width:auto!important;min-height:0;padding:0;border:0;background:transparent!important;justify-content:flex-start;color:#2b5c3e;font-size:1.1rem;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+#recepti-naslovna .redGumba .gumb.sporedni::after{content:"\2192";margin-left:8px;text-decoration:none;display:inline-block}
