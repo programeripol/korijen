@@ -1596,3 +1596,7 @@ html{background:#f5f4ef!important}
 .pn-gore{top:auto!important;bottom:26px!important;right:22px!important}
 .podnozje{padding-bottom:96px!important}
 .pn-okret{translate:0 var(--sy,0px);rotate:var(--sr,0deg)}
+
+/* strelica: pojavi se kad dođeš do footera, prati ekran dolje desno i staje na kraju footera */
+.podnozje{padding-bottom:28px!important}
+.pn-gore{position:sticky!important;top:auto!important;bottom:calc(22px + env(safe-area-inset-bottom))!important;right:auto!important;left:auto!important;margin:0 22px 0 auto!important;display:grid!important}
