@@ -1591,3 +1591,4 @@ html{background:#f5f4ef!important}
 /* strelica u footeru: običan položaj unutar zelene površine, ne lijepi se */
 .pn-gore{position:absolute!important;top:22px!important;right:22px!important;left:auto!important;margin:0!important}
 .podnozje{position:relative}
+.put-teg{left:-19px!important;width:50px!important;height:50px!important;border-radius:0!important;border:0!important;background:none!important;box-shadow:none!important;object-fit:contain!important;filter:drop-shadow(0 5px 6px rgba(30,40,30,.3))}

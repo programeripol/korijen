@@ -184,10 +184,10 @@
 function t(v){o.classList.toggle('okrenuto',v);l.setAttribute('aria-expanded',v)}
 l.addEventListener('click',function(){t(true)});var n=o.querySelector('.pn-nalicje');n.addEventListener('click',function(e){if(!e.target.closest('a'))t(false)});n.setAttribute('role','button');n.setAttribute('tabindex','0');n.setAttribute('aria-label','Okreni fotografiju natrag');n.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target===n){e.preventDefault();t(false)}});})();
 (function(){var ol=document.querySelector('ol.put');if(!ol)return;
-var g=document.createElement('img');g.className='put-teg';g.src='img/meni-teglica.webp';g.alt='';g.setAttribute('aria-hidden','true');g.width=44;g.height=44;ol.appendChild(g);
+var g=document.createElement('img');g.className='put-teg';g.src='img/teglica-mala.webp';g.alt='';g.setAttribute('aria-hidden','true');g.width=50;g.height=50;ol.appendChild(g);
 var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,tick=false;
-function u(){tick=false;var r=ol.getBoundingClientRect(),vh=innerHeight,H=r.height-44;
+function u(){tick=false;var r=ol.getBoundingClientRect(),vh=innerHeight,H=r.height-50;
 var p=Math.max(0,Math.min(1,(vh*.55-r.top)/Math.max(1,r.height)));
-var y=p*H;g.style.transform='translateY('+y+'px) rotate('+(rm?0:Math.sin(p*14)*7)+'deg)';ol.style.setProperty('--h',Math.max(0,y+22-8)+'px')}
+var y=p*H;g.style.transform='translateY('+y+'px) rotate('+(rm?0:Math.sin(p*14)*7)+'deg)';ol.style.setProperty('--h',Math.max(0,y+25-8)+'px')}
 function q(){if(!tick){tick=true;requestAnimationFrame(u)}}
 addEventListener('scroll',q,{passive:true});addEventListener('resize',q);u();})();
