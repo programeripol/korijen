@@ -2075,3 +2075,12 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #prica-naslovna .pn-okret{grid-column:2;grid-row:1/span 2;margin-top:0!important}
 }
 @media(min-width:1000px){#prica-naslovna .pn-desk .gumb{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:14px;background:#2b5c3e;color:#fff;font-weight:700;text-decoration:none}#prica-naslovna .pn-desk .gumb:hover{background:#244d34}}
+@media(min-width:1000px){
+ .redGumba .gumb{width:auto!important;min-width:0}
+ #gdje-kupiti .redGumba{display:flex;gap:16px}
+ #gdje-kupiti .redGumba .gumb{width:208px!important;justify-content:center;text-align:center}
+ #korijenizirajse .uvod .hashtag{display:block;margin-top:6px}
+ #korijenizirajse .redGumba,#o-nama ~ .redGumba,.redGumba:has(>.insta),.redGumba:has(>a[href="mediji.html"]){display:flex;justify-content:center}
+ .redGumba .insta,.redGumba a[href="mediji.html"]{width:auto!important;min-width:280px;padding-left:32px;padding-right:32px}
+ #vise .vz-kako{align-items:center}
+}
