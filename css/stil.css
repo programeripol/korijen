@@ -1819,3 +1819,11 @@ a.rd-natrag.ko-nat svg{display:block!important;width:20px;height:20px}
 .spar-kutija{margin:26px 0 0!important}
 .spar-kutija .pr-akc{grid-template-columns:1fr!important}
 #trgovine .karta-okvir{margin-top:0}
+/* Gdje kupiti: svijetla pozadina */
+#trgovine,#trgovine.pozadina{background:#f5f4ef!important}
+#trgovine .trazi-polje{background:#e4ecda!important;border-color:transparent!important}
+#trgovine .trazi-polje input{background:transparent!important}
+#trgovine .lista-filtri select{background-color:#e4ecda!important;border-color:transparent!important}
+#trgovine .lista-glava em{background:#e4ecda!important}
+#trgovine .spar-kutija{background:#e4ecda!important}
+#trgovine .karta-ne{background:transparent}
