@@ -1972,3 +1972,8 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
   .podnozje .pn-donji .pn-prodavatelj{grid-column:1;order:0}
   .podnozje .pn-donji .izradio{grid-column:2;justify-self:end}
 }
+@media (min-width:1000px){
+  /* košarica: prazna - uska središnja kolona umjesto rastegnutog gumba */
+  .ko-prazno{max-width:440px;margin:24px auto 0}
+  .ko-prazno .gumb{width:100%}
+}
