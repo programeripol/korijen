@@ -2123,3 +2123,7 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  .sh-proizvod>.sh-detalji{grid-row:10!important;grid-column:1/-1!important}
 }
 @media(min-width:1000px){.sh-proizvod>.sh-galerija{position:static!important}}
+@media(min-width:860px){
+ #o-nama .pismo{padding-top:10px!important}
+ #o-nama .fotostup{padding:6px 6px 0 0;margin-top:0!important}
+}
