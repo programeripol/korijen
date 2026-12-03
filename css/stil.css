@@ -2230,3 +2230,16 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  #vise .vz-razlozi .vz-ik{width:56px!important;height:56px!important;border-radius:50%!important;background:#e4ecda!important;display:grid!important;place-items:center;margin:0!important}
  #vise .vz-razlozi .vz-ik .ikn{width:30px!important;height:30px!important}
 }
+@media(min-width:1000px){
+ #vise .drzac{display:block!important}
+ #vise .drzac>h2#vise-naslov{margin:0 0 14px!important}
+ #vise .drzac>.uvod{margin:0 0 48px!important}
+ #vise .vz-zasto{margin:0!important}
+ #vise .vz-razlozi{grid-template-columns:repeat(5,minmax(0,1fr))!important;column-gap:32px!important}
+ #vise .vz-razlozi .vz-razlog{display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;gap:16px!important;border-top:0!important;padding:0!important}
+ #vise .vz-razlozi .vz-razlog:first-child,#vise .vz-razlozi .vz-razlog:last-child{padding:0!important}
+ #vise .vz-razlozi .vz-razlog>div{flex:none}
+ #vise .vz-razlozi .vz-razlog b{display:block;margin-bottom:6px}
+ #vise .vz-kako{margin-top:64px!important}
+}
+@media(min-width:1000px){#vise .vz-razlozi .vz-razlog b{line-height:1.3!important;font-size:17px!important}#vise .vz-razlozi .vz-razlog span{line-height:1.5}}
