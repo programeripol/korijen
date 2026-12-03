@@ -1959,3 +1959,16 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
   .sh .ko-okvir,#kosarica .drzac{max-width:none}
 }
 @media (min-width:800px){.tg .scene-wrap{margin-left:auto!important;margin-right:auto!important}}
+@media (min-width:1000px){
+  /* podnožje: uredna mreža u kontejneru */
+  .podnozje .pn-mreza{max-width:1120px!important;padding:72px 40px 56px!important;display:grid!important;grid-template-columns:1.25fr 1.35fr 1fr 1.3fr;column-gap:56px;row-gap:0;align-items:start;box-sizing:border-box}
+  .podnozje .pn-brend{max-width:300px}
+  .podnozje .pn-stup h3{margin:6px 0 18px}
+  .podnozje .pn-stup ul{display:grid;gap:2px;margin:0;padding:0;list-style:none}
+  .podnozje .pn-stup a{display:block;padding:7px 0;line-height:1.4}
+  .podnozje .pn-donji{max-width:1120px!important;margin:0 auto;padding:0 40px 40px!important;border-top:0!important;position:relative;box-sizing:border-box;display:grid!important;grid-template-columns:1fr auto;gap:18px 40px;align-items:center}
+  .podnozje .pn-donji::before{content:"";position:absolute;left:40px;right:40px;top:0;height:1px;background:rgba(245,244,239,.18)}
+  .podnozje .pn-donji .pn-pravno{grid-column:1/-1;order:0;padding-top:26px;gap:4px 28px}
+  .podnozje .pn-donji .pn-prodavatelj{grid-column:1;order:0}
+  .podnozje .pn-donji .izradio{grid-column:2;justify-self:end}
+}
