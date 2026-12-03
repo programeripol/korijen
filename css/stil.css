@@ -1677,3 +1677,15 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 #vise .vz-savjeti li{display:block!important;border:0!important;padding:0 0 0 22px!important;position:relative;font-size:1rem;color:#4d6355;line-height:1.5}
 #vise .vz-savjeti li::before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;border-radius:50%;background:#2b5c3e}
 #vise .vz-savjeti li b{display:inline!important;font-size:1rem;color:#2b5c3e}
+/* Zašto: isti ritam kao bulleti u "Kako", ikona kao bullet */
+#vise .vz-razlozi{display:grid!important;gap:14px!important;margin-top:18px}
+#vise .vz-razlog{display:grid!important;grid-template-columns:34px 1fr;gap:14px;align-items:start;border:0!important;padding:0!important;background:none!important}
+#vise .vz-razlog .vz-ik{width:34px!important;height:34px!important;background:none!important;border-radius:0!important;margin:2px 0 0!important}
+#vise .vz-razlog .vz-ik .ikn{width:34px;height:34px}
+#vise .vz-razlog b{display:inline!important;font-size:1rem;color:#2b5c3e}
+#vise .vz-razlog span:not(.ikn){display:block;font-size:1rem;line-height:1.45;color:#4d6355;margin-top:1px}
+/* ritam sekcija: papir / blijeda / papir / zelena (podnožje) */
+#gdje-kupiti{background:#e0e5dc!important;padding-top:56px!important;padding-bottom:56px!important}
+#gdje-kupiti .gumb.sporedni{background:#f5f4ef}
+#korijenizirajse{padding-top:56px!important}
+#vise .vz-razlozi .vz-razlog{display:grid!important;grid-template-columns:34px 1fr!important;gap:14px!important;align-items:start!important;border:0!important;padding:0!important}
