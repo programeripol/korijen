@@ -2002,3 +2002,15 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 .ko-pregled{margin:0 0 18px;font-size:15.5px;line-height:1.6;color:#4d6355}
 .ko-pregled:empty{display:none}
 .ko-kzadnji{margin:16px 0 0;font-size:14.5px;color:#4d6355}
+@media (min-width:1000px){
+  /* webshop proizvod: slika lijevo (ostaje u vidu), podaci desno, jamstva u punoj širini ispod */
+  .sh-proizvod{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;column-gap:64px!important;row-gap:0!important;align-items:start}
+  .sh-proizvod>.sh-info{display:contents}
+  .sh-proizvod>.sh-info>*{grid-column:2}
+  .sh-proizvod>.sh-galerija{grid-column:1;grid-row:1/span 10;position:sticky;top:24px}
+  .sh-proizvod>.sh-info>.sh-obecanja{grid-column:1/-1;margin-top:56px;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;padding:12px 32px!important}
+  .sh-proizvod>.sh-info>.sh-obecanja li{padding:20px 0!important}
+  .sh-proizvod>.sh-info>.sh-obecanja li+li{border-top:0!important}
+  .sh-detalji{margin-top:56px!important}
+  .sh-detalji .sh-dl{max-width:none}
+}
