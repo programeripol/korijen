@@ -1600,3 +1600,6 @@ html{background:#f5f4ef!important}
 /* strelica: pojavi se kad dođeš do footera, prati ekran dolje desno i staje na kraju footera */
 .podnozje{padding-bottom:28px!important}
 .pn-gore{position:sticky!important;top:auto!important;bottom:calc(22px + env(safe-area-inset-bottom))!important;right:auto!important;left:auto!important;margin:0 22px 0 auto!important;display:grid!important}
+/* bez bijele trake pri povlačenju preko vrha/dna */
+html,body{overscroll-behavior-y:none;background-color:#f5f4ef}
+html{-webkit-tap-highlight-color:transparent}
