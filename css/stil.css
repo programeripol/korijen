@@ -1207,7 +1207,7 @@ h1,h2,.kartica h3,.oznaka,.dobar,.kad,.vz-kad p{font-weight:700;letter-spacing:-
 .tg .scene{width:520px;height:930px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.65);transform-origin:center}
 .tg .sprite{position:absolute;overflow:hidden;will-change:transform,opacity}
 .tg .sprite img,.tg .mouth-front img{position:absolute;max-width:none;pointer-events:none}
-.tg .jar{left:120px;top:530px;width:280px;height:296px;z-index:10;clip-path:inset(80px 0 0)}
+.tg .jar{left:120px;top:530px;width:280px;height:296px;z-index:10;clip-path:inset(60px 0 0)}
 .tg .jar-shadow{position:absolute;width:250px;height:18px;border-radius:50%;background:#46341b;filter:blur(16px);opacity:.14;left:135px;top:813px;z-index:0}
 .tg .mouth-front{position:absolute;left:151.1111px;top:582.8889px;width:217.7778px;height:28px;overflow:hidden;z-index:14;pointer-events:none}
 .tg .ingredient{z-index:12;transform-origin:center;opacity:0}
@@ -1872,7 +1872,6 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 #trgovine .filtri+.lista-filtri{margin:0 0 20px!important}
 #trgovine .lista{margin-top:40px}
 /* više prostora između teksta i teglice da poklopac ne prekrije tekst */
-.tg .scene-wrap{margin-top:110px!important}
 /* Gdje kupiti: pretraga i oba filtra ista vrsta polja (bijelo, zeleni obris, isti radijus i visina) */
 #trgovine .filtri input[type=search]{height:52px!important;border:1px solid #2b5c3e!important;border-radius:14px!important;background:#fff!important}
 #trgovine .lista-filtri select{height:52px!important;border-radius:14px!important;background-color:#fff!important;border:1px solid #2b5c3e!important}
