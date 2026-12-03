@@ -2259,3 +2259,8 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
  .zag-nav a:hover{text-decoration-color:rgba(43,92,62,.45)}
  .zag-nav a[aria-current]{text-decoration-color:rgba(43,92,62,.7)}
 }
+@media(min-width:1000px){
+ #vise .vz-razlozi .vz-ik{width:80px!important;height:80px!important}
+ #vise .vz-razlozi .vz-ik .ikn{width:44px!important;height:44px!important}
+ #vise .vz-razlozi .vz-razlog{gap:20px!important}
+}
