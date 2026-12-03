@@ -1654,3 +1654,10 @@ main>#trgovine:first-child{margin-top:16px;padding-top:32px!important;border-rad
 main>.hero:first-child{margin-top:16px!important}
 main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 }
+
+/* naslovnica: Zašto / Kako bez numeriranih zaglavlja */
+#vise .vz-blok{margin-top:36px}
+#vise .vz-zasto{margin-top:28px}
+#vise .vz-h2{margin:0 0 22px}
+#vise .vz-kako{margin-top:56px}
+#vise .vz-zasto{margin-top:6px!important}
