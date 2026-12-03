@@ -2052,3 +2052,13 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
   #trgovine .drzac>.bilj{grid-column:1!important;grid-row:8;text-align:left;margin-top:40px!important}
   #trgovine .drzac>.trg-web{grid-column:1!important;grid-row:9;max-width:none;margin:24px 0 0!important}
 }
+@media (min-width:1000px){
+  /* kontakt: obrazac je bijela kartica poravnana s naslovom */
+  .ko2 .drzac>.ko2-ili{display:none!important}
+  .ko2 .drzac>.ko2-forma{grid-row:1/span 4!important;align-self:start;background:#fff;border-radius:24px;padding:36px 36px 40px!important;margin:0!important}
+  .ko2 .drzac>.ko2-forma input,.ko2 .drzac>.ko2-forma textarea{background:#f5f4ef!important}
+  .ko2 .drzac>.ko2-izravno{border-bottom:0!important;padding-bottom:0!important}
+  /* gdje kupiti: više prostora ispod uvoda, karta ne naliježe na tekst */
+  #trgovine .drzac>.uvod{margin-bottom:44px!important}
+  #trgovine .drzac>.karta-okvir{top:112px!important;height:min(700px,calc(100vh - 144px))!important}
+}
