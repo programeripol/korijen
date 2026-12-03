@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korijen | Domaći povrtni dodatak jelima</title>
+<meta name="description" content="Korijen je domaći povrtni dodatak jelima po bakinom receptu. Od hrvatskog povrća, bez aditiva i glutena, veganski. Zamjena za klasičnu vegetu.">
+<meta name="theme-color" content="#f5f4ef">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korijen | Domaći povrtni dodatak jelima">
+<meta property="og:description" content="Korijen je domaći povrtni dodatak jelima po bakinom receptu. Od hrvatskog povrća, bez aditiva i glutena, veganski. Zamjena za klasičnu vegetu.">
+<meta property="og:image" content="https://programeripol.github.io/korijen/img/og.jpg?v=1796336453">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://programeripol.github.io/korijen/img/og.jpg?v=1796336453">
+<link rel="icon" type="image/png" href="img/favicon.png?v=1796336453">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/stil.css?v=1796336453">
+</head>
+<body>
+<a class="preskoci" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="zaglavlje">
+  <div class="drzac">
+    <a class="logo" href="index.html" aria-label="Korijen, početna"><img src="img/logo.svg" alt="Korijen" width="150" height="53"></a>
+    <nav class="zag-nav" aria-label="Glavni izbornik"><a href="o-nama.html">O nama</a><a href="mediji.html">Pišu o Korijenu</a><a href="recepti.html">Recepti</a><a href="trgovine.html">Trgovine</a><a href="kontakt.html">Kontakt</a></nav>
+    <div class="zag-desno"><a class="zag-naruci" href="webshop.html">Naruči online</a><a class="kosarica-ik" href="kosarica.html" aria-label="Košarica"><span class="ikn" style="--m:url(../img/ik-kolica.png?v=1796336453)" aria-hidden="true"></span><span class="kos-br" hidden>0</span></a>
+    <button class="hamb" id="hamb" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="meni"><span class="ikn" style="--m:url(../img/ik-hamb.png?v=1796336453)" aria-hidden="true"></span></button></div>
+  </div>
+</header>
+<div class="meni" id="meni" hidden>
+  <div class="meni-pozadina" data-zatvori></div>
+  <nav class="meni-ploca" aria-label="Glavni izbornik">
+    <div class="meni-gore"><a class="meni-logo" href="index.html" aria-label="Korijen, početna"><img src="img/logo.svg" alt="" width="120" height="42"></a><button class="hamb-x" type="button" aria-label="Zatvori izbornik" data-zatvori><span class="ikn" style="--m:url(../img/ik-x.png?v=1796336453)" aria-hidden="true"></span></button></div>
+    <a class="meni-naruci" href="webshop.html"><img class="meni-tegl" src="img/meni-teglica.webp?v=1796336453" alt="" width="56" height="56"><span><b>Korijen, 340 g</b><small>4,00 €</small></span><em class="meni-gumb">Naruči</em></a>
+    <div class="meni-linkovi"><a href="index.html" aria-current="page">Početna</a><a href="o-nama.html">O nama</a><a href="mediji.html">Pišu o Korijenu</a><a href="recepti.html">Recepti</a><a href="trgovine.html">Trgovine</a><a href="kontakt.html">Kontakt</a></div>
+    <div class="meni-dno"><a href="https://www.facebook.com/korijenzdravlja/" target="_blank" rel="noopener" aria-label="Facebook"><span class="ikn ikd" style="--m:url(../img/ik-facebook.png?v=1796336453)" aria-hidden="true"></span></a><a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener" aria-label="Instagram"><span class="ikn ikd" style="--m:url(../img/ik-instagram.png?v=1796336453)" aria-hidden="true"></span></a><a href="mailto:korijenzdravlja@gmail.com" aria-label="Pošalji e-poštu"><span class="ikn ikd" style="--m:url(../img/ik-posta.png?v=1796336453)" aria-hidden="true"></span></a></div>
+  </nav>
+</div>
+
+<main id="sadrzaj">
+  <style>
+.hv{display:none}.hv.on{display:block}
+.hvbar{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:60;display:flex;gap:6px;background:#fff;border:1px solid #d6dcd3;border-radius:999px;padding:6px;box-shadow:0 6px 24px rgba(43,92,62,.18)}
+.hvbar button{border:0;background:none;font:inherit;font-weight:700;font-size:15px;color:#2b5c3e;padding:10px 18px;border-radius:999px;cursor:pointer}
+.hvbar button.on{background:#2b5c3e;color:#fff}
+@media(max-width:999px){.hvbar{display:none}.hv:not([data-v="1"]){display:none!important}.hv[data-v="1"]{display:block!important}}
+.hv2 .drzac,.hv3 .drzac,.hv4 .drzac{max-width:1120px;margin:0 auto;padding:40px 40px 56px;box-sizing:border-box}
+.hv h1{margin:0}
+.hv2{text-align:center}.hv2 h1{font-size:clamp(38px,4.2vw,56px);line-height:1.1;color:#2b5c3e}
+.hv2 .lead{max-width:640px;margin:20px auto 0;font-size:19px;line-height:1.65;color:#4d6355}
+.hv2-red{display:grid;grid-template-columns:1fr 340px 1fr;gap:40px;align-items:center;margin-top:40px}
+.hv2-luk{margin:0;height:480px;border-radius:200px 200px 28px 28px;overflow:hidden}.hv2-luk img{width:100%;height:100%;object-fit:cover;object-position:55% 60%;display:block}
+.hv2-ik{list-style:none;margin:0;padding:0;display:grid;gap:36px}
+.hv2-ik li{display:flex;flex-direction:column;align-items:center;gap:12px;font-weight:700;color:#2b5c3e;font-size:15px}
+.hv2-ik li i{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:#e4ecda}.hv2-ik .ikn{width:46px;height:46px}
+.hv2 .redGumba{display:flex;justify-content:center;gap:16px;margin-top:40px}.hv2 .redGumba .gumb{min-width:200px}
+.hv3-foto{position:relative;height:540px;border-radius:32px;overflow:hidden}.hv3-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.hv3-kartica{position:absolute;left:40px;bottom:40px;max-width:460px;background:#f5f4ef;border-radius:24px;padding:36px}
+.hv3 h1{font-size:clamp(34px,3.6vw,46px);line-height:1.12;color:#2b5c3e}.hv3 .lead{margin:16px 0 24px;font-size:18px;line-height:1.6;color:#4d6355}
+.hv3-traka{list-style:none;margin:28px 0 0;padding:28px 32px;background:#fff;border-radius:24px;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.hv3-traka li{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;color:#2b5c3e}.hv3-traka li i{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:#e4ecda}.hv3-traka .ikn{width:30px;height:30px}
+.hv4 .drzac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:center}
+.hv4 h1{font-size:clamp(38px,4vw,54px);line-height:1.1;color:#2b5c3e}.hv4 .lead{margin:20px 0 28px;font-size:19px;line-height:1.65;color:#4d6355}
+.hv4-kolaz{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:230px 230px;gap:16px}
+.hv4-kolaz figure{margin:0;border-radius:24px;overflow:hidden}.hv4-kolaz img{width:100%;height:100%;object-fit:cover;display:block}
+.hv4-kolaz .a{grid-row:1/span 2}.hv4-kolaz .b{grid-column:2;grid-row:1}.hv4-kolaz .c{grid-column:2;grid-row:2}.hv4-kolaz .d{display:none}
+</style><div class="hv" data-v="1"><section class="hero" aria-label="Korijen">
+    <div class="drzac">
+      <div class="hero-tekst">
+        <h1>Promjene počinju iz korijena!</h1>
+        <p class="lead">Savršena zamjena za klasičnu vegetu u jednoj šarenoj teglici.<span class="lead-vise"> Bez aditiva i glutena, samo esencija domaćeg povrća po tajnoj bakinoj recepturi.</span></p>
+        <div class="redGumba">
+          <a class="gumb glavni" href="webshop.html">Naruči online</a>
+        </div>
+        <ul class="benefiti" aria-label="Što je Korijen">
+          <li><i><span class="ikn" style="--m:url(../img/ik-kuca.png?v=1796336453)" aria-hidden="true"></span></i><span>100% domaće</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-povrce.png?v=1796336453)" aria-hidden="true"></span></i><span>Hrvatsko povrće</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-gluten.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez glutena</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-aditivi.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez aditiva i štetnih konzervansa</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-list.png?v=1796336453)" aria-hidden="true"></span></i><span>Veganski</span></li>
+        </ul>
+        <a class="oznaka" href="https://www.instagram.com/explore/tags/korijenizirajse/" target="_blank" rel="noopener">#korijenizirajse</a>
+      </div>
+      <div class="hero-slika">
+        <div class="slajder" id="slajder" tabindex="0" aria-label="Fotografije Korijena, listaj prstom">
+          <div class="slajd"><img style="object-position:45% 50%" fetchpriority="high" src="img/staklenka-zlica.webp?v=1796336453" alt="Korijen na žlici iznad otvorene staklenke, uz peršin i papriku" width="720" height="506"></div>
+          <div class="slajd"><img style="object-position:28% 50%" loading="lazy" src="img/staklenka-kosara.webp?v=1796336453" alt="Staklenka Korijena ispred košare s povrćem" width="720" height="506"></div>
+          <div class="slajd"><img style="object-position:12% 72%" loading="lazy" src="img/korijen-rezanje.webp?v=1796336453" alt="Rezanje mrkve i peršina uz teglicu Korijena" width="1000" height="997"></div>
+          <div class="slajd"><img style="object-position:50% 50%" loading="lazy" src="img/korijen-tirkiz.webp?v=1796336453" alt="Teglica Korijena među rajčicom, paprikom i mrkvom" width="1000" height="563"></div>
+          <div class="slajd"><img style="object-position:45% 50%" loading="lazy" src="img/korijen-piramida.webp?v=1796336453" alt="Piramida teglica Korijena među svježim povrćem" width="1000" height="646"></div>
+        </div>
+        <div class="segmenti" id="segmenti"><button type="button" data-i="0" aria-label="Slika 1 od 5"></button><button type="button" data-i="1" aria-label="Slika 2 od 5"></button><button type="button" data-i="2" aria-label="Slika 3 od 5"></button><button type="button" data-i="3" aria-label="Slika 4 od 5"></button><button type="button" data-i="4" aria-label="Slika 5 od 5"></button></div>
+        <button class="strelica l" id="sPrije" type="button" aria-label="Prethodna slika"><span class="ikn ikd" style="--m:url(../img/ik-lijevo.png?v=1796336453)" aria-hidden="true"></span></button>
+        <button class="strelica d" id="sPoslije" type="button" aria-label="Sljedeća slika"><span class="ikn ikd" style="--m:url(../img/ik-desno.png?v=1796336453)" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </section></div><section class="hv hv2" data-v="2"><div class="drzac">
+<h1>Promjene počinju iz korijena!</h1>
+<p class="lead">Savršena zamjena za klasičnu vegetu u jednoj šarenoj teglici. Bez aditiva i glutena, samo esencija domaćeg povrća po tajnoj bakinoj recepturi.</p>
+<div class="hv2-red"><ul class="hv2-ik l"><li><i><span class="ikn" style="--m:url(../img/ik-kuca.png?v=1796336453)" aria-hidden="true"></span></i><span>100% domaće</span></li><li><i><span class="ikn" style="--m:url(../img/ik-povrce.png?v=1796336453)" aria-hidden="true"></span></i><span>Hrvatsko povrće</span></li></ul><figure class="hv2-luk"><img src="img/korijen-zlica-svjeze.webp?v=1796336453" alt="Korijen na žlici iznad otvorene staklenke"></figure><ul class="hv2-ik d"><li><i><span class="ikn" style="--m:url(../img/ik-gluten.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez glutena</span></li><li><i><span class="ikn" style="--m:url(../img/ik-aditivi.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez aditiva i štetnih konzervansa</span></li><li><i><span class="ikn" style="--m:url(../img/ik-list.png?v=1796336453)" aria-hidden="true"></span></i><span>Veganski</span></li></ul></div>
+<div class="redGumba"><a class="gumb glavni" href="webshop.html">Naruči online</a><a class="gumb sporedni" href="trgovine.html">Gdje kupiti</a></div>
+</div></section><section class="hv hv3" data-v="3"><div class="drzac">
+<div class="hv3-foto"><img src="img/korijen-tirkiz.webp?v=1796336453" alt="Teglica Korijena među rajčicom, paprikom i mrkvom">
+<div class="hv3-kartica"><h1>Promjene počinju iz korijena!</h1><p class="lead">Savršena zamjena za klasičnu vegetu u jednoj šarenoj teglici. Bez aditiva i glutena.</p><div class="redGumba"><a class="gumb glavni" href="webshop.html">Naruči online</a></div></div></div>
+<ul class="hv3-traka"><li><i><span class="ikn" style="--m:url(../img/ik-kuca.png?v=1796336453)" aria-hidden="true"></span></i><span>100% domaće</span></li><li><i><span class="ikn" style="--m:url(../img/ik-povrce.png?v=1796336453)" aria-hidden="true"></span></i><span>Hrvatsko povrće</span></li><li><i><span class="ikn" style="--m:url(../img/ik-gluten.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez glutena</span></li><li><i><span class="ikn" style="--m:url(../img/ik-aditivi.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez aditiva i štetnih konzervansa</span></li><li><i><span class="ikn" style="--m:url(../img/ik-list.png?v=1796336453)" aria-hidden="true"></span></i><span>Veganski</span></li></ul></div></section><section class="hv hv4" data-v="4"><div class="drzac">
+<div class="hv4-tekst"><h1>Promjene počinju iz korijena!</h1><p class="lead">Savršena zamjena za klasičnu vegetu u jednoj šarenoj teglici. Bez aditiva i glutena, samo esencija domaćeg povrća po tajnoj bakinoj recepturi.</p><div class="redGumba"><a class="gumb glavni" href="webshop.html">Naruči online</a></div><ul class="benefiti" aria-label="Što je Korijen">
+          <li><i><span class="ikn" style="--m:url(../img/ik-kuca.png?v=1796336453)" aria-hidden="true"></span></i><span>100% domaće</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-povrce.png?v=1796336453)" aria-hidden="true"></span></i><span>Hrvatsko povrće</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-gluten.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez glutena</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-aditivi.png?v=1796336453)" aria-hidden="true"></span></i><span>Bez aditiva i štetnih konzervansa</span></li>
+          <li><i><span class="ikn" style="--m:url(../img/ik-list.png?v=1796336453)" aria-hidden="true"></span></i><span>Veganski</span></li>
+        </ul></div>
+<div class="hv4-kolaz"><figure class="a"><img src="img/staklenka-zlica.webp?v=1796336453" alt=""></figure><figure class="b"><img src="img/korijen-rezanje.webp?v=1796336453" alt=""></figure><figure class="c"><img src="img/korijen-tirkiz.webp?v=1796336453" alt=""></figure><figure class="d"><img src="img/korijen-piramida.webp?v=1796336453" alt=""></figure></div>
+</div></section>
+
+  <section class="tg" id="teglica" aria-labelledby="tg-naslov">
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="tg-clean-alpha" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="1.05" intercept="-0.025"/></feComponentTransfer></filter></defs></svg>
+    <div class="tg-story" aria-label="Animacija otvaranja teglice pri skrolanju">
+      <div class="drzac tg-tekst"><h2 id="tg-naslov">Upoznaj Korijen</h2>
+        <p class="uvod">Korijen je domaći povrtni dodatak jelima po bakinom tajnom receptu, od hrvatskog povrća, bez aditiva i glutena. Konzervirano je samo uz pomoć soli. Zamjena je za klasičnu vegetu u juhama, varivima, umacima i marinadama.</p></div>
+      <div class="tg-sticky">
+        <div class="scene-wrap">
+          <div class="scene" role="img" aria-label="Teglica Korijena iz koje izlaze povrće i sol.">
+            <div class="jar-shadow"></div>
+            <div class="sprite jar" id="tg-jar"><img src="" alt="" style="width:975.3333px;height:975.3333px;left:-23.3333px;top:-23.3333px"></div>
+            <div class="mouth-front" id="tg-mouth"><img src="" alt="" style="width:975.3333px;height:975.3333px;left:-54.4444px;top:-76.2222px"></div>
+            <div class="lid3d" id="tg-lid"><div class="lid-cylinder" id="tg-lid-cylinder"><div class="lid-top3d" id="tg-lid-top3d"><div class="original-lid-label" id="tg-label"></div></div><div class="lid-bottom3d" id="tg-lid-bottom3d"></div></div></div>
+            <div class="annotation veg-note"><span>Povrće</span><svg viewBox="0 0 520 930" aria-hidden="true"><path d="M142 335C120 331 116 350 110 362M106 350L110 362L121 355"/></svg></div>
+            <div class="annotation salt-note"><span>Sol</span><svg viewBox="0 0 520 930" aria-hidden="true"><path d="M428 529Q448 546 443 577M437 566L443 577L451 568"/></svg></div>
+            <div class="annotation recipe-note"><span>Bakina receptura</span><svg viewBox="0 0 520 930" aria-hidden="true"><path d="M375 832C394 822 392 808 363 792M369 804L363 792L376 795"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sekcija" id="prica-naslovna" aria-labelledby="pn-naslov">
+    <div class="drzac">
+      <h2 id="pn-naslov">Tri generacije, jedna receptura</h2>
+      <div class="pn-desk"><p>Moja je baka imala tajni sastojak za svaku finu juhu. Sad ga dijelim s tobom, da i tvoja juha miriše kao nedjeljni ručak kod bake.</p><a class="gumb" href="o-nama.html">Pročitaj cijelu priču</a></div>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="pn-rub" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".11 .11" numOctaves="1" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="7"/></filter></svg>
+      <div class="pn-okret" id="pn-okret">
+        <button class="pn-lice" type="button" aria-expanded="false" aria-controls="pn-nalicje" aria-label="Okreni fotografiju i pročitaj priču"><span class="pn-foto"><img src="img/tina-i-baka.webp?v=1796336453" alt="Tina i baka" width="484" height="284" loading="lazy"></span></button>
+        <div class="pn-nalicje" id="pn-nalicje">
+          <p>Moja je baka imala tajni sastojak za svaku finu juhu. Sad ga dijelim s tobom, da i tvoja juha miriše kao nedjeljni ručak kod bake.</p>
+          <a class="pn-cit" href="o-nama.html">Pročitaj cijelu priču</a>
+          <img class="pn-potpis" src="img/tina-potpis-meka.png?v=1796336453" alt="Tina" width="90" height="48">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sekcija vz" id="vise" aria-labelledby="vise-naslov">
+    <div class="drzac">
+      <h2 id="vise-naslov">Zašto Korijen</h2>
+      <p class="uvod">Jedna žlica donosi okus bakine kuhinje u svako jelo, bez aditiva i glutena.</p>
+      <div class="vz-blok vz-zasto">
+        
+        <div class="vz-razlozi"><div class="vz-razlog"><i class="vz-ik" aria-hidden="true"><span class="ikn" style="--m:url(../img/ik-svjeze.png?v=1796336453)"></span></i><div><b>Svježe umjesto sušenog</b><span>umjesto sušenog povrća jedete svježe</span></div></div><div class="vz-razlog"><i class="vz-ik" aria-hidden="true"><span class="ikn" style="--m:url(../img/ik-juhe.png?v=1796336453)"></span></i><div><b>Za juhe, variva i marinade</b><span>začin za juhe i variva i marinada za meso i ribu</span></div></div><div class="vz-razlog"><i class="vz-ik" aria-hidden="true"><span class="ikn" style="--m:url(../img/ik-bake.png?v=1796336453)"></span></i><div><b>Za bake i unuke</b><span>jedan okus za cijelu obitelj</span></div></div><div class="vz-razlog"><i class="vz-ik" aria-hidden="true"><span class="ikn" style="--m:url(../img/ik-vegani.png?v=1796336453)"></span></i><div><b>Za vegane i mesojede</b><span>na stolu ga vole svi</span></div></div><div class="vz-razlog"><i class="vz-ik" aria-hidden="true"><span class="ikn" style="--m:url(../img/ik-zdravlje.png?v=1796336453)"></span></i><div><b>Za one koji paze na zdravlje</b><span>ali i za one koji ne paze :)</span></div></div></div>
+      </div>
+
+      <div class="vz-blok vz-kako">
+        <h2 class="vz-h2">Kako ga koristiš</h2>
+        <div class="vz-doza" role="img" aria-label="1 litra hrane je 1 jušna žlica Korijena">
+          <div><span class="ikn" style="--m:url(../img/ik-hrana.png?v=1796336453)"></span><p><b>1 L</b> hrane</p></div>
+          <em>=</em>
+          <div><span class="ikn" style="--m:url(../img/ik-zlica.png?v=1796336453)"></span><p><b>1</b> jušna žlica</p></div>
+        </div>
+        <ul class="vz-savjeti">
+          <li><b>Dodaj po malo</b>, pa prilagodi ukusu</li>
+          <li><b>Marinada:</b> pola čajne žličice na meso</li>
+          <li><b>Nakon otvaranja</b> čuvaj u hladnjaku</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sekcija" id="recepti-naslovna" aria-labelledby="rn-naslov">
+    <div class="drzac">
+      <h2 id="rn-naslov">Korijenovite ideje</h2>
+      <p class="uvod">Jednostavna jela u kojima je dovoljna jedna žlica Korijena.</p>
+      <div class="rn-traka" role="list"><a class="rn" role="listitem" href="recept-slanutak.html"><img src="img/recept-slanutak.webp?v=1796336453" alt="Slanutak u rajčici posut peršinom u crnoj zdjeli, uz staklenku Korijena" width="554" height="400" loading="lazy"><span class="rn-tekst"><small>Glavno jelo</small><b>Korijenovita šalša sa slanutkom</b></span></a><a class="rn" role="listitem" href="recept-juha.html"><img src="img/recept-juha.webp?v=1796336453" alt="Domaća juha od povrća s rezancima" width="554" height="400" loading="lazy"><span class="rn-tekst"><small>Juhe</small><b>Domaća juha od povrća s rezancima</b></span></a><a class="rn" role="listitem" href="recept-grah.html"><img src="img/recept-grah.webp?v=1796336453" alt="Varivo od graha za hladne dane" width="554" height="400" loading="lazy"><span class="rn-tekst"><small>Variva</small><b>Varivo od graha za hladne dane</b></span></a><a class="rn" role="listitem" href="recept-marinada.html"><img src="img/recept-marinada.webp?v=1796336453" alt="Marinada za piletinu s Korijenom" width="554" height="400" loading="lazy"><span class="rn-tekst"><small>Marinade</small><b>Marinada za piletinu s Korijenom</b></span></a><a class="rn" role="listitem" href="recept-riba.html"><img src="img/recept-riba.webp?v=1796336453" alt="Riba iz pećnice s krumpirom" width="554" height="400" loading="lazy"><span class="rn-tekst"><small>Riba</small><b>Riba iz pećnice s krumpirom</b></span></a><a class="rn" role="listitem" href="recept-povrce.html"><img src="img/recept-povrce.webp?v=1796336453" alt="Pećeno povrće s Korijenom" width="554" height="400" loading="lazy"><span class="rn-tekst"><small>Prilozi</small><b>Pećeno povrće s Korijenom</b></span></a></div>
+    </div>
+  </section>
+
+  <section class="sekcija" id="gdje-kupiti" aria-labelledby="gk-naslov">
+    <div class="drzac">
+      <h2 id="gk-naslov">Gdje kupiti</h2>
+      <p class="uvod">Korijen je na policama Spara i trgovina zdrave hrane diljem Hrvatske. Pronađi ga u svom gradu i začini jelo okusom bakine kuhinje.</p>
+      <div class="mini-karta">
+        <div id="karta-pregled" role="img" aria-label="Pregled karte trgovina u kojima se prodaje Korijen"></div>
+        <a class="mini-prekrivac" href="trgovine.html" aria-label="Otvori kartu svih trgovina"></a>
+      </div>
+      <div class="redGumba"><a class="gumb glavni" href="trgovine.html">Pronađi trgovinu</a><a class="gumb sporedni" href="webshop.html">Naruči online</a></div>
+    </div>
+  </section>
+
+
+<section class="sekcija" id="korijenizirajse" aria-labelledby="gal-naslov">
+    <div class="drzac">
+      <h2 id="gal-naslov">Korijeniziraj se</h2>
+      <p class="uvod">Korijen u vašim kuhinjama i na policama. Označite svoju teglicu s <a class="hashtag" href="https://www.instagram.com/explore/tags/korijenizirajse/" target="_blank" rel="noopener">#korijenizirajse</a>.</p>
+      <div class="mozaik">
+        <figure><img src="img/gal-1.webp?v=1796336453" alt="Korijen uz cannelloni i špagete" width="1000" height="1000" loading="lazy"></figure>
+        <figure><img src="img/gal-2.webp?v=1796336453" alt="Korijen na žlici nad otvorenom staklenkom" width="1000" height="1000" loading="lazy"></figure>
+        <figure><img src="img/gal-3.webp?v=1796336453" alt="Staklenka Korijena nad tavom s povrćem" width="1000" height="1000" loading="lazy"></figure>
+        <figure><img src="img/gal-4.webp?v=1796336453" alt="Pide s Korijenom, sirom i bosiljkom" width="1000" height="1000" loading="lazy"></figure>
+        <figure><img src="img/gal-5.webp?v=1796336453" alt="Staklenka Korijena nad tavom s gljivama" width="1000" height="1000" loading="lazy"></figure>
+        <figure><img src="img/gal-6.webp?v=1796336453" alt="Staklenka Korijena uz češnjak i tarionik" width="1000" height="1000" loading="lazy"></figure>
+      </div>
+      <div class="redGumba"><a class="gumb insta" href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener">Pratite nas na Instagramu</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="podnozje">
+  <div class="drzac pn-mreza">
+    <div class="pn-brend">
+      <a class="logo" href="index.html" aria-label="Korijen, na vrh"><img src="img/logo-bijeli.svg" alt="Korijen" width="130" height="46"></a>
+      <p>Domaći povrtni dodatak jelima po bakinom receptu. Od hrvatskog povrća, bez aditiva i glutena.</p>
+      <div class="pn-drustvene">
+        <a href="https://www.facebook.com/korijenzdravlja/" target="_blank" rel="noopener" aria-label="Korijen na Facebooku"><span class="ikn ikd" style="--m:url(../img/ik-facebook.png?v=1796336453)" aria-hidden="true"></span></a>
+        <a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener" aria-label="Korijen na Instagramu"><span class="ikn ikd" style="--m:url(../img/ik-instagram.png?v=1796336453)" aria-hidden="true"></span></a>
+        <a href="kontakt.html" aria-label="Piši nam"><span class="ikn ikd" style="--m:url(../img/ik-posta.png?v=1796336453)" aria-hidden="true"></span></a>
+      </div>
+    </div>
+    <nav class="pn-stup" aria-labelledby="pn-h1">
+      <h3 id="pn-h1">Upoznaj Korijen</h3>
+      <ul>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="o-nama.html#put">Put jedne teglice, od bakine kuhinje do police</a></li>
+        <li><a href="mediji.html">Pišu o Korijenu</a></li>
+        <li><a href="recepti.html">Recepti</a></li>
+        <li><a href="index.html#korijenizirajse">Korijeniziraj se</a></li>
+      </ul>
+    </nav>
+    <nav class="pn-stup" aria-labelledby="pn-h2">
+      <h3 id="pn-h2">Kupi</h3>
+      <ul>
+        <li><a href="webshop.html">Webshop</a></li>
+        <li><a href="trgovine.html">Gdje kupiti</a></li>
+        <li><a href="https://www.google.com/maps/search/Spar" target="_blank" rel="noopener">Najbliži Spar</a></li>
+      </ul>
+    </nav>
+    <div class="pn-stup pn-kontakt">
+      <h3>Piši nam</h3>
+      <ul>
+        <li><a href="https://www.facebook.com/korijenzdravlja/" target="_blank" rel="noopener">Korijen na Facebooku</a></li>
+        <li><a href="https://www.instagram.com/korijen_zdravlja/" target="_blank" rel="noopener">@korijen_zdravlja</a></li>
+        <li><a href="mailto:korijenzdravlja@gmail.com">korijenzdravlja@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="drzac pn-donji">
+    <div class="pn-pravno"><a href="uvjeti.html">Opći uvjeti kupnje</a><a href="dostava-i-placanje.html">Dostava i plaćanje</a><a href="odustanak.html">Odustanak od ugovora</a><a href="privatnost.html">Privatnost</a></div>
+    <span class="pn-prodavatelj">[Naziv tvrtke / obrta], [Ulica i broj, 10000 Zagreb], OIB [OIB]. Cijene su u eurima s uključenim PDV-om.<br>© 2026 Korijen. Sva prava pridržana.</span>
+    <span class="izradio">Web izradio <a href="https://kuzis.hr" target="_blank" rel="noopener" aria-label="Kužiš"><img src="img/kuzis-logo.png?v=1796336453" alt="Kužiš" width="52" height="22"></a></span>
+  </div>
+<a class="pn-gore" href="#sadrzaj" aria-label="Na vrh stranice"><span class="ikn ikd" style="--m:url(../img/ik-gore.png?v=1796336453)" aria-hidden="true"></span></a></footer>
+<button type="button" class="na-vrh" id="na-vrh" aria-label="Na vrh stranice" hidden><span class="ikn ikd" style="--m:url(../img/ik-gore.png?v=1796336453)" aria-hidden="true"></span></button>
+
+<script>window.PT=[[45.815, 15.9819], [45.6711, 15.6489], [45.3271, 14.4422], [45.3556, 14.317], [43.5081, 16.4402], [45.1769, 14.6917], [45.3911, 14.3731], [45.815, 15.9819], [45.815, 15.9819], [45.815, 15.9819], [45.815, 15.9819], [42.6507, 18.0944], [43.0544, 17.649], [43.5081, 16.4402], [43.5189, 16.4286], [43.52, 16.4675], [43.5215, 16.48], [43.53, 16.465], [43.512, 16.4775], [43.5412, 16.483], [43.5445, 16.496], [43.552, 16.412], [43.484, 16.562], [43.3917, 16.2917]];window.KP_V="?v=1796336453";</script>
+<script src="js/karta-pregled.js?v=1796336453"></script>
+<script>window.TG_V="?v=1796336453";</script>
+<script src="js/teglica.js?v=1796336453"></script>
+<script src="js/app.js?v=1796336453"></script>
+<div class="hvbar" role="group" aria-label="Izbor hero verzije"><button data-v="1" class="on">1 Trenutni</button><button data-v="2">2 Teglica u sredini</button><button data-v="3">3 Velika fotka</button><button data-v="4">4 Kolaž</button></div><script>(function(){var b=document.querySelectorAll('.hvbar button'),h=document.querySelectorAll('.hv');function set(v){b.forEach(function(x){x.classList.toggle('on',x.dataset.v==v)});h.forEach(function(x){x.classList.toggle('on',x.dataset.v==v)});try{history.replaceState(null,'','#'+v)}catch(e){}}b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.v)})});set((location.hash||'#1').slice(1)||1)})();</script></body>
+</html>
