@@ -1631,3 +1631,9 @@ html{-webkit-tap-highlight-color:transparent}
 #vise #vise-naslov+.vz-blok{margin-top:32px!important}
 /* isti razmak od zaglavlja do prvog elementa na svim stranicama */
 @media(max-width:899px){main>.sekcija.sh:first-child,main>.sekcija:has(>.drzac>.mrvice:first-child){padding-top:44px!important}}
+/* prvi element svake stranice 16 px ispod zaglavlja, kao putanja na webshopu */
+@media(max-width:899px){
+main>.sekcija:first-child{padding-top:16px!important}
+main>#trgovine:first-child{margin-top:16px;padding-top:32px!important;border-radius:28px 28px 0 0}
+}
+@media(max-width:899px){main>.sekcija.sh:first-child,main>.sekcija:has(>.drzac>.mrvice:first-child){padding-top:16px!important}}
