@@ -1871,3 +1871,5 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 /* filteri odmah ispod pretrage, iznad karte */
 #trgovine .filtri+.lista-filtri{margin:0 0 20px!important}
 #trgovine .lista{margin-top:40px}
+/* više prostora između teksta i teglice da poklopac ne prekrije tekst */
+.tg .scene-wrap{margin-top:110px!important}
