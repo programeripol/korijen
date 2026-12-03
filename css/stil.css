@@ -1629,3 +1629,5 @@ html{-webkit-tap-highlight-color:transparent}
 .dost-teg{width:10.5px!important;height:10.5px!important;margin:-4.6px 0 0 -6.1px!important}
 .dost-teg{width:12.8px!important;height:12.8px!important;margin:-7.9px 0 0 -6.9px!important}
 #vise #vise-naslov+.vz-blok{margin-top:32px!important}
+/* isti razmak od zaglavlja do prvog elementa na svim stranicama */
+@media(max-width:899px){main>.sekcija.sh:first-child,main>.sekcija:has(>.drzac>.mrvice:first-child){padding-top:44px!important}}
