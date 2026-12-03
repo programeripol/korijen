@@ -1887,3 +1887,8 @@ main,.hero,.sekcija,footer,header{overflow-x:clip}
 #trgovine .lista+.bilj{margin:44px 0 0!important}
 #trgovine .bilj+.trg-web{margin:24px 0 0!important}
 #trgovine .trg-web{background:#fff;border-radius:20px;padding:28px 24px!important;gap:20px!important}
+/* Gdje kupiti: odvojen odjeljak Ostale trgovine */
+#trgovine .trg-ostale{margin:48px 0 0;padding-top:36px;border-top:1px solid #d6dcd3}
+#trgovine .trg-ostale h3{margin:0;font-weight:700;font-size:1.5rem;line-height:1.2;color:#2b5c3e}
+#trgovine .trg-ostale p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#4d6355}
+#trgovine .trg-ostale+.filtri{margin-top:24px!important}
