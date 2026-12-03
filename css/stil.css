@@ -1595,3 +1595,4 @@ html{background:#f5f4ef!important}
 .pn-nalicje p{color:#4d6355!important}
 .pn-gore{top:auto!important;bottom:26px!important;right:22px!important}
 .podnozje{padding-bottom:96px!important}
+.pn-okret{translate:0 var(--sy,0px);rotate:var(--sr,0deg)}

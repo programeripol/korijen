@@ -191,3 +191,13 @@ var p=Math.max(0,Math.min(1,(vh*.55-r.top)/Math.max(1,r.height)));
 var y=p*H;g.style.transform='translateY('+y+'px) rotate('+(rm?0:Math.sin(p*14)*7)+'deg)';ol.style.setProperty('--h',Math.max(0,y+25-8)+'px')}
 function q(){if(!tick){tick=true;requestAnimationFrame(u)}}
 addEventListener('scroll',q,{passive:true});addEventListener('resize',q);u();})();
+(function(){var o=document.getElementById('pn-okret');if(!o||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+var last=scrollY,vel=0,sw=0,run=false,vis=false;
+new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis)go()},{rootMargin:'100px'}).observe(o);
+function go(){if(!run){run=true;requestAnimationFrame(f)}}
+function f(){var y=scrollY;vel=vel*.8+(y-last)*.2;last=y;
+sw+=(Math.max(-1,Math.min(1,vel/14))*5-sw)*.12;
+var r=o.getBoundingClientRect(),p=(r.top+r.height/2-innerHeight/2)/innerHeight;
+o.style.setProperty('--sr',sw.toFixed(2)+'deg');o.style.setProperty('--sy',(Math.max(-1,Math.min(1,p))*-14+Math.max(-1,Math.min(1,vel/14))*-8).toFixed(1)+'px');
+if(vis||Math.abs(sw)>.02){requestAnimationFrame(f)}else run=false}
+addEventListener('scroll',go,{passive:true});})();
