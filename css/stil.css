@@ -1727,3 +1727,14 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 .pn-nalicje .pn-potpis{margin:12px 38px 0 0!important}
 .pn-nalicje .pn-potpis{margin:4px 40px 0 0!important}
 .pn-nalicje{padding-top:22px!important;padding-bottom:16px!important}
+/* traka recepata na početnoj */
+#recepti-naslovna .rn-traka{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:22px;margin:24px -22px 0;padding:0 22px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+#recepti-naslovna .rn-traka::-webkit-scrollbar{display:none}
+#recepti-naslovna .rn-traka .rn{flex:0 0 76%;margin:0;aspect-ratio:1/1;scroll-snap-align:start}
+#recepti-naslovna .rn-traka::after{content:"";flex:0 0 8px}
+/* recepti: gumbi isti oblik kao na početnoj, bez strelica */
+.rc-vise{display:flex!important;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:auto;padding:0 18px!important;border:1px solid #2b5c3e;border-radius:14px;background:transparent;color:#2b5c3e;font-size:17px;font-weight:700;box-sizing:border-box}
+.rc-vise::after{content:none!important;display:none!important}
+.rc-tijelo .rc-vise{margin-top:16px}
+.rd-natrag{display:inline-flex!important;align-items:center;justify-content:center;min-height:48px;padding:0 22px!important;border:1px solid #2b5c3e;border-radius:14px;background:transparent;color:#2b5c3e;font-size:17px;font-weight:700;text-decoration:none}
+.rd-natrag svg{display:none!important}
