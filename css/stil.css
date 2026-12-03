@@ -1748,3 +1748,12 @@ main>#trgovine:first-child{margin-top:16px!important;border-radius:0!important}
 .ko-min{color:#4d6355;font-size:.9rem;margin-top:8px}
 .rd-natrag{margin-bottom:22px!important}
 .pn-nalicje .pn-cit{color:#2b5c3e!important;text-decoration-color:#2b5c3e!important}
+/* Spar i Interspar u jednom redu, ostale trgovine ispod preko cijele širine */
+#prodavci,#trg-lista{display:grid!important;grid-template-columns:1fr 1fr;column-gap:12px;row-gap:0}
+#prodavci>.pr-red:not(.pr-spar),#trg-lista>.pr-red:not(.pr-spar){grid-column:1/-1}
+.pr-red.pr-spar{padding:18px 14px!important;margin:0 0 24px!important;background:#f5f4ef;border:0;border-radius:18px;align-content:start;gap:14px}
+.pr-red.pr-spar .pr-tekst b{font-size:1.15rem}
+.pr-red.pr-spar .pr-tekst span{font-size:.9rem;line-height:1.35}
+.pr-red.pr-spar .pr-gumb{width:100%;min-height:46px;padding:0 8px;font-size:.95rem;justify-content:center}
+#prodavci>.pr-spar+.pr-red:not(.pr-spar),#trg-lista>.pr-spar+.pr-red:not(.pr-spar){margin-top:0!important}
+.pr-red.pr-spar .pr-gumb{font-size:.86rem!important;white-space:nowrap;padding:0 6px!important}
